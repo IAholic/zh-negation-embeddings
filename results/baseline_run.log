@@ -1,0 +1,40 @@
+zh_templates               bge-small-zh               n= 118 acc_anchor=0.729 acc_para=0.941 cos(a,p)=0.916 cos(a,n)=0.877 cos(p,n)=0.813
+zh_templates               bge-small-zh-int8          n= 118 acc_anchor=0.720 acc_para=0.941 cos(a,p)=0.912 cos(a,n)=0.874 cos(p,n)=0.812
+zh_templates               lexical-char-jaccard       n= 118 acc_anchor=0.169 acc_para=0.877 cos(a,p)=0.536 cos(a,n)=0.753 cos(p,n)=0.451
+zh_templates               lexical-char-bigram-dice   n= 118 acc_anchor=0.174 acc_para=0.877 cos(a,p)=0.430 cos(a,n)=0.659 cos(p,n)=0.348
+zh_negminpairs_reviewed    bge-small-zh               n= 107 acc_anchor=0.850 acc_para=0.056 cos(a,p)=0.717 cos(a,n)=0.654 cos(p,n)=0.883
+zh_negminpairs_reviewed    bge-small-zh-int8          n= 107 acc_anchor=0.841 acc_para=0.037 cos(a,p)=0.720 cos(a,n)=0.659 cos(p,n)=0.881
+zh_negminpairs_reviewed    lexical-char-jaccard       n= 107 acc_anchor=0.724 acc_para=0.000 cos(a,p)=0.262 cos(a,n)=0.252 cos(p,n)=0.878
+zh_negminpairs_reviewed    lexical-char-bigram-dice   n= 107 acc_anchor=0.720 acc_para=0.000 cos(a,p)=0.213 cos(a,n)=0.202 cos(p,n)=0.831
+en_jina_negation_test      bge-small-en               n= 500 acc_anchor=0.956 acc_para=0.362 cos(a,p)=0.793 cos(a,n)=0.680 cos(p,n)=0.833
+en_jina_negation_test      bge-small-en-int8          n= 500 acc_anchor=0.954 acc_para=0.346 cos(a,p)=0.791 cos(a,n)=0.683 cos(p,n)=0.835
+en_jina_negation_test      lexical-char-jaccard       n= 500 acc_anchor=0.503 acc_para=0.113 cos(a,p)=0.701 cos(a,n)=0.695 cos(p,n)=0.895
+en_jina_negation_test      lexical-char-bigram-dice   n= 500 acc_anchor=0.734 acc_para=0.063 cos(a,p)=0.457 cos(a,n)=0.417 cos(p,n)=0.805
+negquery bge-small-zh
+    query_A__correct_P__distractor_negA           acc=0.729 ci=[0.644,0.805] sim_correct=0.916 sim_distractor=0.877
+    query_A__correct_P__distractor_negP           acc=0.975 ci=[0.941,1.000] sim_correct=0.916 sim_distractor=0.822
+    query_P__correct_A__distractor_negA           acc=0.941 ci=[0.890,0.983] sim_correct=0.916 sim_distractor=0.813
+    query_negA__correct_negP__distractor_P        acc=0.941 ci=[0.898,0.983] sim_correct=0.903 sim_distractor=0.813
+    query_negA__correct_negP__distractor_A        acc=0.712 ci=[0.627,0.788] sim_correct=0.903 sim_distractor=0.877
+    query_negP__correct_negA__distractor_A        acc=0.966 ci=[0.932,0.992] sim_correct=0.903 sim_distractor=0.822
+negquery bge-small-zh-int8
+    query_A__correct_P__distractor_negA           acc=0.720 ci=[0.636,0.797] sim_correct=0.912 sim_distractor=0.874
+    query_A__correct_P__distractor_negP           acc=0.966 ci=[0.932,0.992] sim_correct=0.912 sim_distractor=0.821
+    query_P__correct_A__distractor_negA           acc=0.941 ci=[0.890,0.983] sim_correct=0.912 sim_distractor=0.812
+    query_negA__correct_negP__distractor_P        acc=0.932 ci=[0.881,0.975] sim_correct=0.899 sim_distractor=0.812
+    query_negA__correct_negP__distractor_A        acc=0.695 ci=[0.610,0.780] sim_correct=0.899 sim_distractor=0.874
+    query_negP__correct_negA__distractor_A        acc=0.966 ci=[0.932,0.992] sim_correct=0.899 sim_distractor=0.821
+negquery lexical-char-jaccard
+    query_A__correct_P__distractor_negA           acc=0.169 ci=[0.110,0.237] sim_correct=0.536 sim_distractor=0.753
+    query_A__correct_P__distractor_negP           acc=0.839 ci=[0.771,0.898] sim_correct=0.536 sim_distractor=0.459
+    query_P__correct_A__distractor_negA           acc=0.877 ci=[0.822,0.924] sim_correct=0.536 sim_distractor=0.451
+    query_negA__correct_negP__distractor_P        acc=0.648 ci=[0.564,0.729] sim_correct=0.525 sim_distractor=0.451
+    query_negA__correct_negP__distractor_A        acc=0.144 ci=[0.085,0.208] sim_correct=0.525 sim_distractor=0.753
+    query_negP__correct_negA__distractor_A        acc=0.674 ci=[0.593,0.750] sim_correct=0.525 sim_distractor=0.459
+negquery lexical-char-bigram-dice
+    query_A__correct_P__distractor_negA           acc=0.174 ci=[0.110,0.242] sim_correct=0.430 sim_distractor=0.659
+    query_A__correct_P__distractor_negP           acc=0.907 ci=[0.856,0.949] sim_correct=0.430 sim_distractor=0.352
+    query_P__correct_A__distractor_negA           acc=0.877 ci=[0.831,0.919] sim_correct=0.430 sim_distractor=0.348
+    query_negA__correct_negP__distractor_P        acc=0.559 ci=[0.470,0.644] sim_correct=0.422 sim_distractor=0.348
+    query_negA__correct_negP__distractor_A        acc=0.127 ci=[0.068,0.195] sim_correct=0.422 sim_distractor=0.659
+    query_negP__correct_negA__distractor_A        acc=0.597 ci=[0.517,0.678] sim_correct=0.422 sim_distractor=0.352

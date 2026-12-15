@@ -1,0 +1,803 @@
+{
+  "meta": {
+    "seed": 20261215,
+    "n_boot": 10000,
+    "numpy": "2.5.5",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3"
+  },
+  "results": {
+    "zh_templates": [
+      {
+        "system": "bge-small-zh",
+        "n": 118,
+        "triplet_acc_anchor": 0.7288135593220338,
+        "triplet_acc_anchor_ci95": [
+          0.6440677966101694,
+          0.8050847457627118
+        ],
+        "triplet_acc_para": 0.940677966101695,
+        "triplet_acc_para_ci95": [
+          0.8983050847457628,
+          0.9745762711864406
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.9163033366203308,
+        "mean_cos_anchor_neg": 0.8766641616821289,
+        "mean_cos_para_neg": 0.8131951093673706,
+        "mean_diff_para_minus_neg": 0.0396391898393631,
+        "mean_diff_para_minus_neg_ci95": [
+          0.026113281026482582,
+          0.052683841437101364
+        ],
+        "frac_neg_pair_above_0.8": 0.9745762711864406,
+        "by_group": {
+          "不": {
+            "n": 23,
+            "triplet_acc_anchor": 0.7391304347826086,
+            "mean_cos_anchor_para": 0.9071038961410522,
+            "mean_cos_anchor_neg": 0.8666484951972961
+          },
+          "不是": {
+            "n": 18,
+            "triplet_acc_anchor": 0.6111111111111112,
+            "mean_cos_anchor_para": 0.8928676247596741,
+            "mean_cos_anchor_neg": 0.8845714330673218
+          },
+          "并非": {
+            "n": 12,
+            "triplet_acc_anchor": 0.16666666666666666,
+            "mean_cos_anchor_para": 0.877375066280365,
+            "mean_cos_anchor_neg": 0.9208268523216248
+          },
+          "情态否定": {
+            "n": 15,
+            "triplet_acc_anchor": 0.8666666666666667,
+            "mean_cos_anchor_para": 0.9391476511955261,
+            "mean_cos_anchor_neg": 0.8892855048179626
+          },
+          "无": {
+            "n": 15,
+            "triplet_acc_anchor": 0.8,
+            "mean_cos_anchor_para": 0.9354554414749146,
+            "mean_cos_anchor_neg": 0.8798739314079285
+          },
+          "未": {
+            "n": 15,
+            "triplet_acc_anchor": 0.8,
+            "mean_cos_anchor_para": 0.9214228987693787,
+            "mean_cos_anchor_neg": 0.8580186367034912
+          },
+          "没/没有": {
+            "n": 20,
+            "triplet_acc_anchor": 0.95,
+            "mean_cos_anchor_para": 0.9359951019287109,
+            "mean_cos_anchor_neg": 0.8566792607307434
+          }
+        }
+      },
+      {
+        "system": "bge-small-zh-int8",
+        "n": 118,
+        "triplet_acc_anchor": 0.7203389830508474,
+        "triplet_acc_anchor_ci95": [
+          0.635593220338983,
+          0.7966101694915254
+        ],
+        "triplet_acc_para": 0.940677966101695,
+        "triplet_acc_para_ci95": [
+          0.8983050847457628,
+          0.9745762711864406
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.9119728207588196,
+        "mean_cos_anchor_neg": 0.8736475706100464,
+        "mean_cos_para_neg": 0.8120977878570557,
+        "mean_diff_para_minus_neg": 0.03832520171999931,
+        "mean_diff_para_minus_neg_ci95": [
+          0.025087645277380943,
+          0.051253702491521835
+        ],
+        "frac_neg_pair_above_0.8": 0.9745762711864406,
+        "by_group": {
+          "不": {
+            "n": 23,
+            "triplet_acc_anchor": 0.6956521739130435,
+            "mean_cos_anchor_para": 0.9024211764335632,
+            "mean_cos_anchor_neg": 0.8652825355529785
+          },
+          "不是": {
+            "n": 18,
+            "triplet_acc_anchor": 0.5555555555555556,
+            "mean_cos_anchor_para": 0.8892447352409363,
+            "mean_cos_anchor_neg": 0.8810068368911743
+          },
+          "并非": {
+            "n": 12,
+            "triplet_acc_anchor": 0.25,
+            "mean_cos_anchor_para": 0.873272180557251,
+            "mean_cos_anchor_neg": 0.9139881134033203
+          },
+          "情态否定": {
+            "n": 15,
+            "triplet_acc_anchor": 0.8666666666666667,
+            "mean_cos_anchor_para": 0.9341363310813904,
+            "mean_cos_anchor_neg": 0.886920690536499
+          },
+          "无": {
+            "n": 15,
+            "triplet_acc_anchor": 0.8,
+            "mean_cos_anchor_para": 0.9302475452423096,
+            "mean_cos_anchor_neg": 0.8781351447105408
+          },
+          "未": {
+            "n": 15,
+            "triplet_acc_anchor": 0.8,
+            "mean_cos_anchor_para": 0.9167085289955139,
+            "mean_cos_anchor_neg": 0.8501954674720764
+          },
+          "没/没有": {
+            "n": 20,
+            "triplet_acc_anchor": 0.95,
+            "mean_cos_anchor_para": 0.9327524900436401,
+            "mean_cos_anchor_neg": 0.8567086458206177
+          }
+        }
+      },
+      {
+        "system": "lexical-char-jaccard",
+        "n": 118,
+        "triplet_acc_anchor": 0.1694915254237288,
+        "triplet_acc_anchor_ci95": [
+          0.11016949152542373,
+          0.23728813559322035
+        ],
+        "triplet_acc_para": 0.8771186440677966,
+        "triplet_acc_para_ci95": [
+          0.8261652542372883,
+          0.923728813559322
+        ],
+        "ties_anchor": 8,
+        "mean_cos_anchor_para": 0.5362431050347564,
+        "mean_cos_anchor_neg": 0.752556633850253,
+        "mean_cos_para_neg": 0.4509954582362359,
+        "mean_diff_para_minus_neg": -0.2163135288154966,
+        "mean_diff_para_minus_neg_ci95": [
+          -0.2552571719587777,
+          -0.17761430852858873
+        ],
+        "frac_neg_pair_above_0.8": 0.4406779661016949,
+        "by_group": {
+          "不": {
+            "n": 23,
+            "triplet_acc_anchor": 0.021739130434782608,
+            "mean_cos_anchor_para": 0.5177680092002342,
+            "mean_cos_anchor_neg": 0.8391900370161242
+          },
+          "不是": {
+            "n": 18,
+            "triplet_acc_anchor": 0.05555555555555555,
+            "mean_cos_anchor_para": 0.48960607293940633,
+            "mean_cos_anchor_neg": 0.867636684303351
+          },
+          "并非": {
+            "n": 12,
+            "triplet_acc_anchor": 0.16666666666666666,
+            "mean_cos_anchor_para": 0.44709919709919704,
+            "mean_cos_anchor_neg": 0.7232323232323233
+          },
+          "情态否定": {
+            "n": 15,
+            "triplet_acc_anchor": 0.1,
+            "mean_cos_anchor_para": 0.5869259395575185,
+            "mean_cos_anchor_neg": 0.8025003536768243
+          },
+          "无": {
+            "n": 15,
+            "triplet_acc_anchor": 0.13333333333333333,
+            "mean_cos_anchor_para": 0.5600144300144301,
+            "mean_cos_anchor_neg": 0.7373544973544972
+          },
+          "未": {
+            "n": 15,
+            "triplet_acc_anchor": 0.7666666666666667,
+            "mean_cos_anchor_para": 0.58997113997114,
+            "mean_cos_anchor_neg": 0.5091005291005292
+          },
+          "没/没有": {
+            "n": 20,
+            "triplet_acc_anchor": 0.075,
+            "mean_cos_anchor_para": 0.5568124930624931,
+            "mean_cos_anchor_neg": 0.7234866522366522
+          }
+        }
+      },
+      {
+        "system": "lexical-char-bigram-dice",
+        "n": 118,
+        "triplet_acc_anchor": 0.17372881355932204,
+        "triplet_acc_anchor_ci95": [
+          0.11016949152542373,
+          0.24152542372881355
+        ],
+        "triplet_acc_para": 0.8771186440677966,
+        "triplet_acc_para_ci95": [
+          0.8305084745762712,
+          0.9194915254237288
+        ],
+        "ties_anchor": 3,
+        "mean_cos_anchor_para": 0.4298816154183975,
+        "mean_cos_anchor_neg": 0.65874476207123,
+        "mean_cos_para_neg": 0.3476414427602625,
+        "mean_diff_para_minus_neg": -0.22886314665283256,
+        "mean_diff_para_minus_neg_ci95": [
+          -0.2725626085438077,
+          -0.18612550649743997
+        ],
+        "frac_neg_pair_above_0.8": 0.11864406779661017,
+        "by_group": {
+          "不": {
+            "n": 23,
+            "triplet_acc_anchor": 0.06521739130434782,
+            "mean_cos_anchor_para": 0.4393825301920487,
+            "mean_cos_anchor_neg": 0.7385255790559332
+          },
+          "不是": {
+            "n": 18,
+            "triplet_acc_anchor": 0.05555555555555555,
+            "mean_cos_anchor_para": 0.36266465016465016,
+            "mean_cos_anchor_neg": 0.7685972850678735
+          },
+          "并非": {
+            "n": 12,
+            "triplet_acc_anchor": 0.16666666666666666,
+            "mean_cos_anchor_para": 0.3564312994653553,
+            "mean_cos_anchor_neg": 0.7090097037465458
+          },
+          "情态否定": {
+            "n": 15,
+            "triplet_acc_anchor": 0.06666666666666667,
+            "mean_cos_anchor_para": 0.47620364041416674,
+            "mean_cos_anchor_neg": 0.7312669116229489
+          },
+          "无": {
+            "n": 15,
+            "triplet_acc_anchor": 0.06666666666666667,
+            "mean_cos_anchor_para": 0.41093574181809484,
+            "mean_cos_anchor_neg": 0.6595115995115994
+          },
+          "未": {
+            "n": 15,
+            "triplet_acc_anchor": 0.8666666666666667,
+            "mean_cos_anchor_para": 0.5471512113617377,
+            "mean_cos_anchor_neg": 0.41730158730158734
+          },
+          "没/没有": {
+            "n": 20,
+            "triplet_acc_anchor": 0.05,
+            "mean_cos_anchor_para": 0.4150367112247918,
+            "mean_cos_anchor_neg": 0.5640862276698191
+          }
+        }
+      }
+    ],
+    "zh_negminpairs_reviewed": [
+      {
+        "system": "bge-small-zh",
+        "n": 107,
+        "triplet_acc_anchor": 0.8504672897196262,
+        "triplet_acc_anchor_ci95": [
+          0.7757009345794392,
+          0.9158878504672897
+        ],
+        "triplet_acc_para": 0.056074766355140186,
+        "triplet_acc_para_ci95": [
+          0.018691588785046728,
+          0.102803738317757
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.7172877788543701,
+        "mean_cos_anchor_neg": 0.6540956497192383,
+        "mean_cos_para_neg": 0.8830900192260742,
+        "mean_diff_para_minus_neg": 0.06319206207990646,
+        "mean_diff_para_minus_neg_ci95": [
+          0.051714081317186356,
+          0.07402608543634415
+        ],
+        "frac_neg_pair_above_0.8": 0.056074766355140186,
+        "by_group": {
+          "hypothesis": {
+            "n": 80,
+            "triplet_acc_anchor": 0.9,
+            "mean_cos_anchor_para": 0.7090715169906616,
+            "mean_cos_anchor_neg": 0.6350106000900269
+          },
+          "premise": {
+            "n": 27,
+            "triplet_acc_anchor": 0.7037037037037037,
+            "mean_cos_anchor_para": 0.7416321635246277,
+            "mean_cos_anchor_neg": 0.7106440663337708
+          }
+        }
+      },
+      {
+        "system": "bge-small-zh-int8",
+        "n": 107,
+        "triplet_acc_anchor": 0.8411214953271028,
+        "triplet_acc_anchor_ci95": [
+          0.7663551401869159,
+          0.9065420560747663
+        ],
+        "triplet_acc_para": 0.037383177570093455,
+        "triplet_acc_para_ci95": [
+          0.009345794392523364,
+          0.07476635514018691
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.719817042350769,
+        "mean_cos_anchor_neg": 0.65921550989151,
+        "mean_cos_para_neg": 0.8812110424041748,
+        "mean_diff_para_minus_neg": 0.060601621866226196,
+        "mean_diff_para_minus_neg_ci95": [
+          0.04922899231314659,
+          0.07123524695634842
+        ],
+        "frac_neg_pair_above_0.8": 0.06542056074766354,
+        "by_group": {
+          "hypothesis": {
+            "n": 80,
+            "triplet_acc_anchor": 0.9,
+            "mean_cos_anchor_para": 0.7118236422538757,
+            "mean_cos_anchor_neg": 0.6408759951591492
+          },
+          "premise": {
+            "n": 27,
+            "triplet_acc_anchor": 0.6666666666666666,
+            "mean_cos_anchor_para": 0.7435013651847839,
+            "mean_cos_anchor_neg": 0.713554322719574
+          }
+        }
+      },
+      {
+        "system": "lexical-char-jaccard",
+        "n": 107,
+        "triplet_acc_anchor": 0.7242990654205608,
+        "triplet_acc_anchor_ci95": [
+          0.6401869158878505,
+          0.8037383177570093
+        ],
+        "triplet_acc_para": 0.0,
+        "triplet_acc_para_ci95": [
+          0.0,
+          0.0
+        ],
+        "ties_anchor": 3,
+        "mean_cos_anchor_para": 0.2624453910461935,
+        "mean_cos_anchor_neg": 0.2518321466545482,
+        "mean_cos_para_neg": 0.878336754274715,
+        "mean_diff_para_minus_neg": 0.010613244391645358,
+        "mean_diff_para_minus_neg_ci95": [
+          0.0063601655115395304,
+          0.015344604955466693
+        ],
+        "frac_neg_pair_above_0.8": 0.0,
+        "by_group": {
+          "hypothesis": {
+            "n": 80,
+            "triplet_acc_anchor": 0.7375,
+            "mean_cos_anchor_para": 0.2481952316161271,
+            "mean_cos_anchor_neg": 0.23967358871894312
+          },
+          "premise": {
+            "n": 27,
+            "triplet_acc_anchor": 0.6851851851851852,
+            "mean_cos_anchor_para": 0.30466808565379777,
+            "mean_cos_anchor_neg": 0.2878575035007855
+          }
+        }
+      },
+      {
+        "system": "lexical-char-bigram-dice",
+        "n": 107,
+        "triplet_acc_anchor": 0.719626168224299,
+        "triplet_acc_anchor_ci95": [
+          0.6401869158878505,
+          0.794392523364486
+        ],
+        "triplet_acc_para": 0.0,
+        "triplet_acc_para_ci95": [
+          0.0,
+          0.0
+        ],
+        "ties_anchor": 12,
+        "mean_cos_anchor_para": 0.21336374410349707,
+        "mean_cos_anchor_neg": 0.2019319126478044,
+        "mean_cos_para_neg": 0.8308775346005669,
+        "mean_diff_para_minus_neg": 0.011431831455692652,
+        "mean_diff_para_minus_neg_ci95": [
+          0.006531738996994675,
+          0.016651684219699217
+        ],
+        "frac_neg_pair_above_0.8": 0.0,
+        "by_group": {
+          "hypothesis": {
+            "n": 80,
+            "triplet_acc_anchor": 0.73125,
+            "mean_cos_anchor_para": 0.2108511886917826,
+            "mean_cos_anchor_neg": 0.19973405365541447
+          },
+          "premise": {
+            "n": 27,
+            "triplet_acc_anchor": 0.6851851851851852,
+            "mean_cos_anchor_para": 0.22080835273079935,
+            "mean_cos_anchor_neg": 0.20844408744007092
+          }
+        }
+      }
+    ],
+    "en_jina_negation_test": [
+      {
+        "system": "bge-small-en",
+        "n": 500,
+        "triplet_acc_anchor": 0.956,
+        "triplet_acc_anchor_ci95": [
+          0.938,
+          0.972
+        ],
+        "triplet_acc_para": 0.362,
+        "triplet_acc_para_ci95": [
+          0.32,
+          0.404
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.7925594449043274,
+        "mean_cos_anchor_neg": 0.6804082989692688,
+        "mean_cos_para_neg": 0.8328568339347839,
+        "mean_diff_para_minus_neg": 0.11215115338563919,
+        "mean_diff_para_minus_neg_ci95": [
+          0.10618150979280472,
+          0.11813843250274658
+        ],
+        "frac_neg_pair_above_0.8": 0.102,
+        "by_group": {
+          "en": {
+            "n": 500,
+            "triplet_acc_anchor": 0.956,
+            "mean_cos_anchor_para": 0.7925594449043274,
+            "mean_cos_anchor_neg": 0.6804082989692688
+          }
+        }
+      },
+      {
+        "system": "bge-small-en-int8",
+        "n": 500,
+        "triplet_acc_anchor": 0.954,
+        "triplet_acc_anchor_ci95": [
+          0.934,
+          0.972
+        ],
+        "triplet_acc_para": 0.346,
+        "triplet_acc_para_ci95": [
+          0.304,
+          0.388
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.7910109758377075,
+        "mean_cos_anchor_neg": 0.6828535199165344,
+        "mean_cos_para_neg": 0.8349782824516296,
+        "mean_diff_para_minus_neg": 0.10815751552581787,
+        "mean_diff_para_minus_neg_ci95": [
+          0.10224425792694092,
+          0.11401393264532089
+        ],
+        "frac_neg_pair_above_0.8": 0.106,
+        "by_group": {
+          "en": {
+            "n": 500,
+            "triplet_acc_anchor": 0.954,
+            "mean_cos_anchor_para": 0.7910109758377075,
+            "mean_cos_anchor_neg": 0.6828535199165344
+          }
+        }
+      },
+      {
+        "system": "lexical-char-jaccard",
+        "n": 500,
+        "triplet_acc_anchor": 0.503,
+        "triplet_acc_anchor_ci95": [
+          0.469,
+          0.536
+        ],
+        "triplet_acc_para": 0.113,
+        "triplet_acc_para_ci95": [
+          0.088,
+          0.141
+        ],
+        "ties_anchor": 209,
+        "mean_cos_anchor_para": 0.701391681702632,
+        "mean_cos_anchor_neg": 0.6950673458524246,
+        "mean_cos_para_neg": 0.8945902641905739,
+        "mean_diff_para_minus_neg": 0.0063243358502074335,
+        "mean_diff_para_minus_neg_ci95": [
+          0.00033851658400714627,
+          0.012460387234062356
+        ],
+        "frac_neg_pair_above_0.8": 0.198,
+        "by_group": {
+          "en": {
+            "n": 500,
+            "triplet_acc_anchor": 0.503,
+            "mean_cos_anchor_para": 0.701391681702632,
+            "mean_cos_anchor_neg": 0.6950673458524246
+          }
+        }
+      },
+      {
+        "system": "lexical-char-bigram-dice",
+        "n": 500,
+        "triplet_acc_anchor": 0.734,
+        "triplet_acc_anchor_ci95": [
+          0.696,
+          0.772
+        ],
+        "triplet_acc_para": 0.063,
+        "triplet_acc_para_ci95": [
+          0.042,
+          0.085
+        ],
+        "ties_anchor": 6,
+        "mean_cos_anchor_para": 0.45692510897623845,
+        "mean_cos_anchor_neg": 0.416507491294034,
+        "mean_cos_para_neg": 0.8050133807937557,
+        "mean_diff_para_minus_neg": 0.040417617682204414,
+        "mean_diff_para_minus_neg_ci95": [
+          0.0338470904805015,
+          0.047251358705419105
+        ],
+        "frac_neg_pair_above_0.8": 0.022,
+        "by_group": {
+          "en": {
+            "n": 500,
+            "triplet_acc_anchor": 0.734,
+            "mean_cos_anchor_para": 0.45692510897623845,
+            "mean_cos_anchor_neg": 0.416507491294034
+          }
+        }
+      }
+    ],
+    "zh_templates_negquery": [
+      {
+        "system": "bge-small-zh",
+        "n": 118,
+        "query_A__correct_P__distractor_negA": {
+          "acc": 0.7288135593220338,
+          "ci95": [
+            0.6440677966101694,
+            0.8050847457627118
+          ],
+          "mean_sim_correct": 0.9163033366203308,
+          "mean_sim_distractor": 0.8766641616821289
+        },
+        "query_A__correct_P__distractor_negP": {
+          "acc": 0.9745762711864406,
+          "ci95": [
+            0.940677966101695,
+            1.0
+          ],
+          "mean_sim_correct": 0.9163033366203308,
+          "mean_sim_distractor": 0.8219261765480042
+        },
+        "query_P__correct_A__distractor_negA": {
+          "acc": 0.940677966101695,
+          "ci95": [
+            0.8898305084745762,
+            0.9830508474576272
+          ],
+          "mean_sim_correct": 0.9163033366203308,
+          "mean_sim_distractor": 0.8131951093673706
+        },
+        "query_negA__correct_negP__distractor_P": {
+          "acc": 0.940677966101695,
+          "ci95": [
+            0.8983050847457628,
+            0.9830508474576272
+          ],
+          "mean_sim_correct": 0.9031587839126587,
+          "mean_sim_distractor": 0.8131951093673706
+        },
+        "query_negA__correct_negP__distractor_A": {
+          "acc": 0.711864406779661,
+          "ci95": [
+            0.6271186440677966,
+            0.788135593220339
+          ],
+          "mean_sim_correct": 0.9031587839126587,
+          "mean_sim_distractor": 0.8766641616821289
+        },
+        "query_negP__correct_negA__distractor_A": {
+          "acc": 0.9661016949152542,
+          "ci95": [
+            0.9322033898305084,
+            0.9915254237288136
+          ],
+          "mean_sim_correct": 0.9031587839126587,
+          "mean_sim_distractor": 0.8219261765480042
+        }
+      },
+      {
+        "system": "bge-small-zh-int8",
+        "n": 118,
+        "query_A__correct_P__distractor_negA": {
+          "acc": 0.7203389830508474,
+          "ci95": [
+            0.635593220338983,
+            0.7966101694915254
+          ],
+          "mean_sim_correct": 0.9119728207588196,
+          "mean_sim_distractor": 0.8736475706100464
+        },
+        "query_A__correct_P__distractor_negP": {
+          "acc": 0.9661016949152542,
+          "ci95": [
+            0.9322033898305084,
+            0.9915254237288136
+          ],
+          "mean_sim_correct": 0.9119728207588196,
+          "mean_sim_distractor": 0.8209817409515381
+        },
+        "query_P__correct_A__distractor_negA": {
+          "acc": 0.940677966101695,
+          "ci95": [
+            0.8898305084745762,
+            0.9830508474576272
+          ],
+          "mean_sim_correct": 0.9119728207588196,
+          "mean_sim_distractor": 0.8120977878570557
+        },
+        "query_negA__correct_negP__distractor_P": {
+          "acc": 0.9322033898305084,
+          "ci95": [
+            0.8813559322033898,
+            0.9745762711864406
+          ],
+          "mean_sim_correct": 0.8989434242248535,
+          "mean_sim_distractor": 0.8120977878570557
+        },
+        "query_negA__correct_negP__distractor_A": {
+          "acc": 0.6949152542372882,
+          "ci95": [
+            0.6101694915254238,
+            0.7796610169491526
+          ],
+          "mean_sim_correct": 0.8989434242248535,
+          "mean_sim_distractor": 0.8736475706100464
+        },
+        "query_negP__correct_negA__distractor_A": {
+          "acc": 0.9661016949152542,
+          "ci95": [
+            0.9322033898305084,
+            0.9915254237288136
+          ],
+          "mean_sim_correct": 0.8989434242248535,
+          "mean_sim_distractor": 0.8209817409515381
+        }
+      },
+      {
+        "system": "lexical-char-jaccard",
+        "n": 118,
+        "query_A__correct_P__distractor_negA": {
+          "acc": 0.1694915254237288,
+          "ci95": [
+            0.11016949152542373,
+            0.23728813559322035
+          ],
+          "mean_sim_correct": 0.5362431050347564,
+          "mean_sim_distractor": 0.752556633850253
+        },
+        "query_A__correct_P__distractor_negP": {
+          "acc": 0.8389830508474576,
+          "ci95": [
+            0.7711864406779662,
+            0.8983050847457628
+          ],
+          "mean_sim_correct": 0.5362431050347564,
+          "mean_sim_distractor": 0.45905901661759085
+        },
+        "query_P__correct_A__distractor_negA": {
+          "acc": 0.8771186440677966,
+          "ci95": [
+            0.8220338983050848,
+            0.923728813559322
+          ],
+          "mean_sim_correct": 0.5362431050347564,
+          "mean_sim_distractor": 0.4509954582362359
+        },
+        "query_negA__correct_negP__distractor_P": {
+          "acc": 0.6483050847457628,
+          "ci95": [
+            0.5635593220338984,
+            0.7288135593220338
+          ],
+          "mean_sim_correct": 0.5253620631611658,
+          "mean_sim_distractor": 0.4509954582362359
+        },
+        "query_negA__correct_negP__distractor_A": {
+          "acc": 0.1440677966101695,
+          "ci95": [
+            0.0847457627118644,
+            0.20773305084745608
+          ],
+          "mean_sim_correct": 0.5253620631611658,
+          "mean_sim_distractor": 0.752556633850253
+        },
+        "query_negP__correct_negA__distractor_A": {
+          "acc": 0.673728813559322,
+          "ci95": [
+            0.5932203389830508,
+            0.75
+          ],
+          "mean_sim_correct": 0.5253620631611658,
+          "mean_sim_distractor": 0.45905901661759085
+        }
+      },
+      {
+        "system": "lexical-char-bigram-dice",
+        "n": 118,
+        "query_A__correct_P__distractor_negA": {
+          "acc": 0.17372881355932204,
+          "ci95": [
+            0.11016949152542373,
+            0.24152542372881355
+          ],
+          "mean_sim_correct": 0.4298816154183975,
+          "mean_sim_distractor": 0.65874476207123
+        },
+        "query_A__correct_P__distractor_negP": {
+          "acc": 0.9067796610169492,
+          "ci95": [
+            0.8559322033898306,
+            0.9491525423728814
+          ],
+          "mean_sim_correct": 0.4298816154183975,
+          "mean_sim_distractor": 0.3520170096934152
+        },
+        "query_P__correct_A__distractor_negA": {
+          "acc": 0.8771186440677966,
+          "ci95": [
+            0.8305084745762712,
+            0.9194915254237288
+          ],
+          "mean_sim_correct": 0.4298816154183975,
+          "mean_sim_distractor": 0.3476414427602625
+        },
+        "query_negA__correct_negP__distractor_P": {
+          "acc": 0.559322033898305,
+          "ci95": [
+            0.4703389830508475,
+            0.6440677966101694
+          ],
+          "mean_sim_correct": 0.4219848382207287,
+          "mean_sim_distractor": 0.3476414427602625
+        },
+        "query_negA__correct_negP__distractor_A": {
+          "acc": 0.1271186440677966,
+          "ci95": [
+            0.06779661016949153,
+            0.19491525423728814
+          ],
+          "mean_sim_correct": 0.4219848382207287,
+          "mean_sim_distractor": 0.65874476207123
+        },
+        "query_negP__correct_negA__distractor_A": {
+          "acc": 0.597457627118644,
+          "ci95": [
+            0.5169491525423728,
+            0.6779661016949152
+          ],
+          "mean_sim_correct": 0.4219848382207287,
+          "mean_sim_distractor": 0.3520170096934152
+        }
+      }
+    ]
+  }
+}
