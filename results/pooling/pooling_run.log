@@ -1,0 +1,79 @@
+zh_templates                 bge-small-zh                 pooling=cls  n= 118 acc_anchor=0.729 acc_para=0.941 cos(a,p)=0.916 cos(a,n)=0.877 cos(p,n)=0.813
+zh_templates                 bge-small-zh-mean            pooling=mean n= 118 acc_anchor=0.737 acc_para=0.941 cos(a,p)=0.901 cos(a,n)=0.859 cos(p,n)=0.787
+zh_templates                 bge-base-zh                  pooling=cls  n= 118 acc_anchor=0.958 acc_para=0.975 cos(a,p)=0.937 cos(a,n)=0.798 cos(p,n)=0.762
+zh_templates                 bge-base-zh-mean             pooling=mean n= 118 acc_anchor=0.949 acc_para=0.983 cos(a,p)=0.931 cos(a,n)=0.790 cos(p,n)=0.752
+zh_templates                 multilingual-minilm-cls      pooling=cls  n= 118 acc_anchor=0.924 acc_para=0.966 cos(a,p)=0.955 cos(a,n)=0.826 cos(p,n)=0.810
+zh_templates                 multilingual-minilm          pooling=mean n= 118 acc_anchor=0.966 acc_para=0.966 cos(a,p)=0.924 cos(a,n)=0.615 cos(p,n)=0.579
+zh_templates                 multilingual-e5-small-cls    pooling=cls  n= 118 acc_anchor=0.432 acc_para=0.915 cos(a,p)=0.989 cos(a,n)=0.991 cos(p,n)=0.983
+zh_templates                 multilingual-e5-small        pooling=mean n= 118 acc_anchor=0.729 acc_para=0.941 cos(a,p)=0.973 cos(a,n)=0.963 cos(p,n)=0.947
+  agreement zh_templates bge-small-zh: cos(cls, mean) = 0.905
+  agreement zh_templates bge-base-zh: cos(cls, mean) = 0.849
+  agreement zh_templates multilingual-minilm: cos(cls, mean) = 0.712
+  agreement zh_templates multilingual-e5-small: cos(cls, mean) = 0.903
+zh_negminpairs_reviewed      bge-small-zh                 pooling=cls  n= 107 acc_anchor=0.850 acc_para=0.056 cos(a,p)=0.717 cos(a,n)=0.654 cos(p,n)=0.883
+zh_negminpairs_reviewed      bge-small-zh-mean            pooling=mean n= 107 acc_anchor=0.841 acc_para=0.019 cos(a,p)=0.706 cos(a,n)=0.645 cos(p,n)=0.873
+zh_negminpairs_reviewed      bge-base-zh                  pooling=cls  n= 107 acc_anchor=0.935 acc_para=0.252 cos(a,p)=0.704 cos(a,n)=0.582 cos(p,n)=0.791
+zh_negminpairs_reviewed      bge-base-zh-mean             pooling=mean n= 107 acc_anchor=0.935 acc_para=0.290 cos(a,p)=0.708 cos(a,n)=0.592 cos(p,n)=0.785
+zh_negminpairs_reviewed      multilingual-minilm-cls      pooling=cls  n= 107 acc_anchor=0.879 acc_para=0.280 cos(a,p)=0.792 cos(a,n)=0.726 cos(p,n)=0.879
+zh_negminpairs_reviewed      multilingual-minilm          pooling=mean n= 107 acc_anchor=0.869 acc_para=0.617 cos(a,p)=0.680 cos(a,n)=0.483 cos(p,n)=0.662
+zh_negminpairs_reviewed      multilingual-e5-small-cls    pooling=cls  n= 107 acc_anchor=0.626 acc_para=0.009 cos(a,p)=0.962 cos(a,n)=0.961 cos(p,n)=0.995
+zh_negminpairs_reviewed      multilingual-e5-small        pooling=mean n= 107 acc_anchor=0.832 acc_para=0.037 cos(a,p)=0.925 cos(a,n)=0.917 cos(p,n)=0.977
+  agreement zh_negminpairs_reviewed bge-small-zh: cos(cls, mean) = 0.892
+  agreement zh_negminpairs_reviewed bge-base-zh: cos(cls, mean) = 0.822
+  agreement zh_negminpairs_reviewed multilingual-minilm: cos(cls, mean) = 0.695
+  agreement zh_negminpairs_reviewed multilingual-e5-small: cos(cls, mean) = 0.907
+zh_negminpairs_all_candidates bge-small-zh                 pooling=cls  n= 468 acc_anchor=0.774 acc_para=0.032 cos(a,p)=0.666 cos(a,n)=0.619 cos(p,n)=0.903
+zh_negminpairs_all_candidates bge-small-zh-mean            pooling=mean n= 468 acc_anchor=0.778 acc_para=0.028 cos(a,p)=0.660 cos(a,n)=0.615 cos(p,n)=0.893
+zh_negminpairs_all_candidates bge-base-zh                  pooling=cls  n= 468 acc_anchor=0.816 acc_para=0.132 cos(a,p)=0.640 cos(a,n)=0.559 cos(p,n)=0.823
+zh_negminpairs_all_candidates bge-base-zh-mean             pooling=mean n= 468 acc_anchor=0.818 acc_para=0.141 cos(a,p)=0.648 cos(a,n)=0.571 cos(p,n)=0.814
+zh_negminpairs_all_candidates multilingual-minilm-cls      pooling=cls  n= 468 acc_anchor=0.801 acc_para=0.177 cos(a,p)=0.766 cos(a,n)=0.720 cos(p,n)=0.900
+zh_negminpairs_all_candidates multilingual-minilm          pooling=mean n= 468 acc_anchor=0.797 acc_para=0.368 cos(a,p)=0.592 cos(a,n)=0.446 cos(p,n)=0.708
+zh_negminpairs_all_candidates multilingual-e5-small-cls    pooling=cls  n= 468 acc_anchor=0.643 acc_para=0.013 cos(a,p)=0.957 cos(a,n)=0.956 cos(p,n)=0.995
+zh_negminpairs_all_candidates multilingual-e5-small        pooling=mean n= 468 acc_anchor=0.735 acc_para=0.017 cos(a,p)=0.913 cos(a,n)=0.906 cos(p,n)=0.980
+  agreement zh_negminpairs_all_candidates bge-small-zh: cos(cls, mean) = 0.891
+  agreement zh_negminpairs_all_candidates bge-base-zh: cos(cls, mean) = 0.821
+  agreement zh_negminpairs_all_candidates multilingual-minilm: cos(cls, mean) = 0.669
+  agreement zh_negminpairs_all_candidates multilingual-e5-small: cos(cls, mean) = 0.905
+en_jina_negation_test        multilingual-minilm-cls      pooling=cls  n= 500 acc_anchor=0.942 acc_para=0.404 cos(a,p)=0.723 cos(a,n)=0.586 cos(p,n)=0.768
+en_jina_negation_test        multilingual-minilm          pooling=mean n= 500 acc_anchor=0.946 acc_para=0.616 cos(a,p)=0.717 cos(a,n)=0.518 cos(p,n)=0.667
+en_jina_negation_test        multilingual-e5-small-cls    pooling=cls  n= 500 acc_anchor=0.812 acc_para=0.124 cos(a,p)=0.944 cos(a,n)=0.934 cos(p,n)=0.978
+en_jina_negation_test        multilingual-e5-small        pooling=mean n= 500 acc_anchor=0.956 acc_para=0.166 cos(a,p)=0.878 cos(a,n)=0.839 cos(p,n)=0.933
+  agreement en_jina_negation_test multilingual-minilm: cos(cls, mean) = 0.808
+  agreement en_jina_negation_test multilingual-e5-small: cos(cls, mean) = 0.889
+previous check zh_templates bge-small-zh True
+previous check zh_templates bge-base-zh True
+previous check zh_templates multilingual-e5-small True
+previous check zh_templates multilingual-minilm True
+previous check zh_negminpairs_reviewed bge-small-zh True
+previous check zh_negminpairs_reviewed bge-base-zh True
+previous check zh_negminpairs_reviewed multilingual-e5-small True
+previous check zh_negminpairs_reviewed multilingual-minilm True
+previous check zh_negminpairs_all_candidates bge-small-zh True
+previous check zh_negminpairs_all_candidates bge-base-zh True
+previous check zh_negminpairs_all_candidates multilingual-e5-small True
+previous check zh_negminpairs_all_candidates multilingual-minilm True
+previous check en_jina_negation_test multilingual-e5-small True
+previous check en_jina_negation_test multilingual-minilm True
+negquery bge-small-zh 0.729 0.975 0.941 0.941 0.712 0.966
+negquery bge-small-zh-mean 0.737 0.966 0.941 0.941 0.686 0.949
+negquery bge-base-zh 0.958 0.992 0.975 0.992 0.958 1.000
+negquery bge-base-zh-mean 0.949 0.992 0.983 0.975 0.949 1.000
+negquery multilingual-minilm-cls 0.924 0.983 0.966 0.983 0.966 0.975
+negquery multilingual-minilm 0.966 1.000 0.966 0.992 0.983 0.992
+negquery multilingual-e5-small-cls 0.432 0.932 0.915 0.949 0.415 0.932
+negquery multilingual-e5-small 0.729 0.941 0.941 0.966 0.771 0.949
+paired zh_templates                 bge-small-zh-mean            - bge-small-zh          : d_acc_anchor=+0.008 [-0.025,+0.051] p=0.8201; d_acc_para=+0.000 [+0.000,+0.000] p=1.0000
+paired zh_templates                 bge-base-zh-mean             - bge-base-zh           : d_acc_anchor=-0.008 [-0.025,+0.000] p=0.6296; d_acc_para=+0.008 [+0.000,+0.025] p=0.6371
+paired zh_templates                 multilingual-minilm-cls      - multilingual-minilm   : d_acc_anchor=-0.042 [-0.085,-0.008] p=0.0334; d_acc_para=+0.000 [+0.000,+0.000] p=1.0000
+paired zh_templates                 multilingual-e5-small-cls    - multilingual-e5-small : d_acc_anchor=-0.297 [-0.381,-0.212] p=0.0001; d_acc_para=-0.025 [-0.059,+0.000] p=0.1329
+paired zh_negminpairs_reviewed      bge-small-zh-mean            - bge-small-zh          : d_acc_anchor=-0.009 [-0.028,+0.000] p=0.6371; d_acc_para=-0.037 [-0.075,-0.009] p=0.0686
+paired zh_negminpairs_reviewed      bge-base-zh-mean             - bge-base-zh           : d_acc_anchor=+0.000 [+0.000,+0.000] p=1.0000; d_acc_para=+0.037 [+0.000,+0.084] p=0.1437
+paired zh_negminpairs_reviewed      multilingual-minilm-cls      - multilingual-minilm   : d_acc_anchor=+0.009 [-0.037,+0.056] p=0.8507; d_acc_para=-0.336 [-0.430,-0.243] p=0.0001
+paired zh_negminpairs_reviewed      multilingual-e5-small-cls    - multilingual-e5-small : d_acc_anchor=-0.206 [-0.299,-0.121] p=0.0001; d_acc_para=-0.028 [-0.065,+0.000] p=0.1279
+paired zh_negminpairs_all_candidates bge-small-zh-mean            - bge-small-zh          : d_acc_anchor=+0.004 [-0.015,+0.024] p=0.7322; d_acc_para=-0.004 [-0.015,+0.006] p=0.5261
+paired zh_negminpairs_all_candidates bge-base-zh-mean             - bge-base-zh           : d_acc_anchor=+0.002 [-0.011,+0.017] p=0.8740; d_acc_para=+0.009 [-0.009,+0.026] p=0.3776
+paired zh_negminpairs_all_candidates multilingual-minilm-cls      - multilingual-minilm   : d_acc_anchor=+0.004 [-0.028,+0.036] p=0.8436; d_acc_para=-0.190 [-0.229,-0.154] p=0.0001
+paired zh_negminpairs_all_candidates multilingual-e5-small-cls    - multilingual-e5-small : d_acc_anchor=-0.092 [-0.132,-0.049] p=0.0001; d_acc_para=-0.004 [-0.015,+0.006] p=0.5282
+paired en_jina_negation_test        multilingual-minilm-cls      - multilingual-minilm   : d_acc_anchor=-0.004 [-0.020,+0.012] p=0.7265; d_acc_para=-0.212 [-0.250,-0.174] p=0.0001
+paired en_jina_negation_test        multilingual-e5-small-cls    - multilingual-e5-small : d_acc_anchor=-0.144 [-0.178,-0.110] p=0.0001; d_acc_para=-0.042 [-0.070,-0.014] p=0.0050
+elapsed 106.5 s

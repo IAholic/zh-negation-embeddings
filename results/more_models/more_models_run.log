@@ -1,0 +1,171 @@
+zh_templates                 bge-small-zh                       n= 118 acc_anchor=0.729 acc_para=0.941 cos(a,p)=0.916 cos(a,n)=0.877 cos(p,n)=0.813
+zh_templates                 bge-small-zh-int8                  n= 118 acc_anchor=0.720 acc_para=0.941 cos(a,p)=0.912 cos(a,n)=0.874 cos(p,n)=0.812
+zh_templates                 bge-base-zh                        n= 118 acc_anchor=0.958 acc_para=0.975 cos(a,p)=0.937 cos(a,n)=0.798 cos(p,n)=0.762
+zh_templates                 bge-base-zh-int8                   n= 118 acc_anchor=0.958 acc_para=0.975 cos(a,p)=0.923 cos(a,n)=0.784 cos(p,n)=0.744
+zh_templates                 multilingual-e5-small              n= 118 acc_anchor=0.729 acc_para=0.941 cos(a,p)=0.973 cos(a,n)=0.963 cos(p,n)=0.947
+zh_templates                 multilingual-e5-small-int8         n= 118 acc_anchor=0.712 acc_para=0.941 cos(a,p)=0.971 cos(a,n)=0.962 cos(p,n)=0.946
+zh_templates                 multilingual-e5-small-noprefix     n= 118 acc_anchor=0.856 acc_para=0.941 cos(a,p)=0.974 cos(a,n)=0.954 cos(p,n)=0.940
+zh_templates                 multilingual-minilm                n= 118 acc_anchor=0.966 acc_para=0.966 cos(a,p)=0.924 cos(a,n)=0.615 cos(p,n)=0.579
+zh_templates                 multilingual-minilm-int8           n= 118 acc_anchor=0.975 acc_para=0.966 cos(a,p)=0.920 cos(a,n)=0.608 cos(p,n)=0.573
+zh_templates                 lexical-char-jaccard               n= 118 acc_anchor=0.169 acc_para=0.877 cos(a,p)=0.536 cos(a,n)=0.753 cos(p,n)=0.451
+zh_templates                 lexical-char-bigram-dice           n= 118 acc_anchor=0.174 acc_para=0.877 cos(a,p)=0.430 cos(a,n)=0.659 cos(p,n)=0.348
+zh_negminpairs_reviewed      bge-small-zh                       n= 107 acc_anchor=0.850 acc_para=0.056 cos(a,p)=0.717 cos(a,n)=0.654 cos(p,n)=0.883
+zh_negminpairs_reviewed      bge-small-zh-int8                  n= 107 acc_anchor=0.841 acc_para=0.037 cos(a,p)=0.720 cos(a,n)=0.659 cos(p,n)=0.881
+zh_negminpairs_reviewed      bge-base-zh                        n= 107 acc_anchor=0.935 acc_para=0.252 cos(a,p)=0.704 cos(a,n)=0.582 cos(p,n)=0.791
+zh_negminpairs_reviewed      bge-base-zh-int8                   n= 107 acc_anchor=0.916 acc_para=0.280 cos(a,p)=0.701 cos(a,n)=0.578 cos(p,n)=0.774
+zh_negminpairs_reviewed      multilingual-e5-small              n= 107 acc_anchor=0.832 acc_para=0.037 cos(a,p)=0.925 cos(a,n)=0.917 cos(p,n)=0.977
+zh_negminpairs_reviewed      multilingual-e5-small-int8         n= 107 acc_anchor=0.832 acc_para=0.047 cos(a,p)=0.925 cos(a,n)=0.916 cos(p,n)=0.975
+zh_negminpairs_reviewed      multilingual-e5-small-noprefix     n= 107 acc_anchor=0.822 acc_para=0.093 cos(a,p)=0.922 cos(a,n)=0.908 cos(p,n)=0.965
+zh_negminpairs_reviewed      multilingual-minilm                n= 107 acc_anchor=0.869 acc_para=0.617 cos(a,p)=0.680 cos(a,n)=0.483 cos(p,n)=0.662
+zh_negminpairs_reviewed      multilingual-minilm-int8           n= 107 acc_anchor=0.888 acc_para=0.636 cos(a,p)=0.677 cos(a,n)=0.479 cos(p,n)=0.656
+zh_negminpairs_reviewed      lexical-char-jaccard               n= 107 acc_anchor=0.724 acc_para=0.000 cos(a,p)=0.262 cos(a,n)=0.252 cos(p,n)=0.878
+zh_negminpairs_reviewed      lexical-char-bigram-dice           n= 107 acc_anchor=0.720 acc_para=0.000 cos(a,p)=0.213 cos(a,n)=0.202 cos(p,n)=0.831
+zh_negminpairs_all_candidates bge-small-zh                       n= 468 acc_anchor=0.774 acc_para=0.032 cos(a,p)=0.666 cos(a,n)=0.619 cos(p,n)=0.903
+zh_negminpairs_all_candidates bge-small-zh-int8                  n= 468 acc_anchor=0.776 acc_para=0.030 cos(a,p)=0.669 cos(a,n)=0.625 cos(p,n)=0.900
+zh_negminpairs_all_candidates bge-base-zh                        n= 468 acc_anchor=0.816 acc_para=0.132 cos(a,p)=0.640 cos(a,n)=0.559 cos(p,n)=0.823
+zh_negminpairs_all_candidates bge-base-zh-int8                   n= 468 acc_anchor=0.812 acc_para=0.135 cos(a,p)=0.637 cos(a,n)=0.554 cos(p,n)=0.810
+zh_negminpairs_all_candidates multilingual-e5-small              n= 468 acc_anchor=0.735 acc_para=0.017 cos(a,p)=0.913 cos(a,n)=0.906 cos(p,n)=0.980
+zh_negminpairs_all_candidates multilingual-e5-small-int8         n= 468 acc_anchor=0.737 acc_para=0.021 cos(a,p)=0.912 cos(a,n)=0.906 cos(p,n)=0.978
+zh_negminpairs_all_candidates multilingual-e5-small-noprefix     n= 468 acc_anchor=0.716 acc_para=0.036 cos(a,p)=0.909 cos(a,n)=0.899 cos(p,n)=0.972
+zh_negminpairs_all_candidates multilingual-minilm                n= 468 acc_anchor=0.797 acc_para=0.368 cos(a,p)=0.592 cos(a,n)=0.446 cos(p,n)=0.708
+zh_negminpairs_all_candidates multilingual-minilm-int8           n= 468 acc_anchor=0.806 acc_para=0.370 cos(a,p)=0.588 cos(a,n)=0.441 cos(p,n)=0.703
+zh_negminpairs_all_candidates lexical-char-jaccard               n= 468 acc_anchor=0.702 acc_para=0.002 cos(a,p)=0.202 cos(a,n)=0.194 cos(p,n)=0.881
+zh_negminpairs_all_candidates lexical-char-bigram-dice           n= 468 acc_anchor=0.659 acc_para=0.004 cos(a,p)=0.155 cos(a,n)=0.149 cos(p,n)=0.836
+en_jina_negation_test        bge-small-en                       n= 500 acc_anchor=0.956 acc_para=0.362 cos(a,p)=0.793 cos(a,n)=0.680 cos(p,n)=0.833
+en_jina_negation_test        multilingual-e5-small              n= 500 acc_anchor=0.956 acc_para=0.166 cos(a,p)=0.878 cos(a,n)=0.839 cos(p,n)=0.933
+en_jina_negation_test        multilingual-e5-small-int8         n= 500 acc_anchor=0.956 acc_para=0.180 cos(a,p)=0.880 cos(a,n)=0.841 cos(p,n)=0.931
+en_jina_negation_test        multilingual-e5-small-noprefix     n= 500 acc_anchor=0.970 acc_para=0.394 cos(a,p)=0.905 cos(a,n)=0.856 cos(p,n)=0.916
+en_jina_negation_test        multilingual-minilm                n= 500 acc_anchor=0.946 acc_para=0.616 cos(a,p)=0.717 cos(a,n)=0.518 cos(p,n)=0.667
+en_jina_negation_test        multilingual-minilm-int8           n= 500 acc_anchor=0.942 acc_para=0.618 cos(a,p)=0.713 cos(a,n)=0.513 cos(p,n)=0.660
+en_jina_negation_test        lexical-char-jaccard               n= 500 acc_anchor=0.503 acc_para=0.113 cos(a,p)=0.701 cos(a,n)=0.695 cos(p,n)=0.895
+en_jina_negation_test        lexical-char-bigram-dice           n= 500 acc_anchor=0.734 acc_para=0.063 cos(a,p)=0.457 cos(a,n)=0.417 cos(p,n)=0.805
+baseline check {'dataset': 'zh_templates', 'system': 'bge-small-zh', 'baseline_acc_anchor': 0.7288135593220338, 'rerun_acc_anchor': 0.7288135593220338, 'baseline_acc_para': 0.940677966101695, 'rerun_acc_para': 0.940677966101695, 'match': True}
+baseline check {'dataset': 'zh_templates', 'system': 'bge-small-zh-int8', 'baseline_acc_anchor': 0.7203389830508474, 'rerun_acc_anchor': 0.7203389830508474, 'baseline_acc_para': 0.940677966101695, 'rerun_acc_para': 0.940677966101695, 'match': True}
+baseline check {'dataset': 'zh_templates', 'system': 'lexical-char-jaccard', 'baseline_acc_anchor': 0.1694915254237288, 'rerun_acc_anchor': 0.1694915254237288, 'baseline_acc_para': 0.8771186440677966, 'rerun_acc_para': 0.8771186440677966, 'match': True}
+baseline check {'dataset': 'zh_templates', 'system': 'lexical-char-bigram-dice', 'baseline_acc_anchor': 0.17372881355932204, 'rerun_acc_anchor': 0.17372881355932204, 'baseline_acc_para': 0.8771186440677966, 'rerun_acc_para': 0.8771186440677966, 'match': True}
+baseline check {'dataset': 'zh_negminpairs_reviewed', 'system': 'bge-small-zh', 'baseline_acc_anchor': 0.8504672897196262, 'rerun_acc_anchor': 0.8504672897196262, 'baseline_acc_para': 0.056074766355140186, 'rerun_acc_para': 0.056074766355140186, 'match': True}
+baseline check {'dataset': 'zh_negminpairs_reviewed', 'system': 'bge-small-zh-int8', 'baseline_acc_anchor': 0.8411214953271028, 'rerun_acc_anchor': 0.8411214953271028, 'baseline_acc_para': 0.037383177570093455, 'rerun_acc_para': 0.037383177570093455, 'match': True}
+baseline check {'dataset': 'zh_negminpairs_reviewed', 'system': 'lexical-char-jaccard', 'baseline_acc_anchor': 0.7242990654205608, 'rerun_acc_anchor': 0.7242990654205608, 'baseline_acc_para': 0.0, 'rerun_acc_para': 0.0, 'match': True}
+baseline check {'dataset': 'zh_negminpairs_reviewed', 'system': 'lexical-char-bigram-dice', 'baseline_acc_anchor': 0.719626168224299, 'rerun_acc_anchor': 0.719626168224299, 'baseline_acc_para': 0.0, 'rerun_acc_para': 0.0, 'match': True}
+baseline check {'dataset': 'en_jina_negation_test', 'system': 'bge-small-en', 'baseline_acc_anchor': 0.956, 'rerun_acc_anchor': 0.956, 'baseline_acc_para': 0.362, 'rerun_acc_para': 0.362, 'match': True}
+baseline check {'dataset': 'en_jina_negation_test', 'system': 'lexical-char-jaccard', 'baseline_acc_anchor': 0.503, 'rerun_acc_anchor': 0.503, 'baseline_acc_para': 0.113, 'rerun_acc_para': 0.113, 'match': True}
+baseline check {'dataset': 'en_jina_negation_test', 'system': 'lexical-char-bigram-dice', 'baseline_acc_anchor': 0.734, 'rerun_acc_anchor': 0.734, 'baseline_acc_para': 0.063, 'rerun_acc_para': 0.063, 'match': True}
+negquery bge-small-zh
+    query_A__correct_P__distractor_negA           acc=0.729
+    query_A__correct_P__distractor_negP           acc=0.975
+    query_P__correct_A__distractor_negA           acc=0.941
+    query_negA__correct_negP__distractor_P        acc=0.941
+    query_negA__correct_negP__distractor_A        acc=0.712
+    query_negP__correct_negA__distractor_A        acc=0.966
+negquery bge-small-zh-int8
+    query_A__correct_P__distractor_negA           acc=0.720
+    query_A__correct_P__distractor_negP           acc=0.966
+    query_P__correct_A__distractor_negA           acc=0.941
+    query_negA__correct_negP__distractor_P        acc=0.932
+    query_negA__correct_negP__distractor_A        acc=0.695
+    query_negP__correct_negA__distractor_A        acc=0.966
+negquery bge-base-zh
+    query_A__correct_P__distractor_negA           acc=0.958
+    query_A__correct_P__distractor_negP           acc=0.992
+    query_P__correct_A__distractor_negA           acc=0.975
+    query_negA__correct_negP__distractor_P        acc=0.992
+    query_negA__correct_negP__distractor_A        acc=0.958
+    query_negP__correct_negA__distractor_A        acc=1.000
+negquery bge-base-zh-int8
+    query_A__correct_P__distractor_negA           acc=0.958
+    query_A__correct_P__distractor_negP           acc=0.975
+    query_P__correct_A__distractor_negA           acc=0.975
+    query_negA__correct_negP__distractor_P        acc=0.975
+    query_negA__correct_negP__distractor_A        acc=0.949
+    query_negP__correct_negA__distractor_A        acc=0.992
+negquery multilingual-e5-small
+    query_A__correct_P__distractor_negA           acc=0.729
+    query_A__correct_P__distractor_negP           acc=0.941
+    query_P__correct_A__distractor_negA           acc=0.941
+    query_negA__correct_negP__distractor_P        acc=0.966
+    query_negA__correct_negP__distractor_A        acc=0.771
+    query_negP__correct_negA__distractor_A        acc=0.949
+negquery multilingual-e5-small-int8
+    query_A__correct_P__distractor_negA           acc=0.712
+    query_A__correct_P__distractor_negP           acc=0.958
+    query_P__correct_A__distractor_negA           acc=0.941
+    query_negA__correct_negP__distractor_P        acc=0.958
+    query_negA__correct_negP__distractor_A        acc=0.771
+    query_negP__correct_negA__distractor_A        acc=0.949
+negquery multilingual-e5-small-noprefix
+    query_A__correct_P__distractor_negA           acc=0.856
+    query_A__correct_P__distractor_negP           acc=0.958
+    query_P__correct_A__distractor_negA           acc=0.941
+    query_negA__correct_negP__distractor_P        acc=0.966
+    query_negA__correct_negP__distractor_A        acc=0.881
+    query_negP__correct_negA__distractor_A        acc=0.975
+negquery multilingual-minilm
+    query_A__correct_P__distractor_negA           acc=0.966
+    query_A__correct_P__distractor_negP           acc=1.000
+    query_P__correct_A__distractor_negA           acc=0.966
+    query_negA__correct_negP__distractor_P        acc=0.992
+    query_negA__correct_negP__distractor_A        acc=0.983
+    query_negP__correct_negA__distractor_A        acc=0.992
+negquery multilingual-minilm-int8
+    query_A__correct_P__distractor_negA           acc=0.975
+    query_A__correct_P__distractor_negP           acc=0.992
+    query_P__correct_A__distractor_negA           acc=0.966
+    query_negA__correct_negP__distractor_P        acc=0.983
+    query_negA__correct_negP__distractor_A        acc=0.983
+    query_negP__correct_negA__distractor_A        acc=0.992
+negquery lexical-char-jaccard
+    query_A__correct_P__distractor_negA           acc=0.169
+    query_A__correct_P__distractor_negP           acc=0.839
+    query_P__correct_A__distractor_negA           acc=0.877
+    query_negA__correct_negP__distractor_P        acc=0.648
+    query_negA__correct_negP__distractor_A        acc=0.144
+    query_negP__correct_negA__distractor_A        acc=0.674
+negquery lexical-char-bigram-dice
+    query_A__correct_P__distractor_negA           acc=0.174
+    query_A__correct_P__distractor_negP           acc=0.907
+    query_P__correct_A__distractor_negA           acc=0.877
+    query_negA__correct_negP__distractor_P        acc=0.559
+    query_negA__correct_negP__distractor_A        acc=0.127
+    query_negP__correct_negA__distractor_A        acc=0.597
+paired zh_templates                 bge-small-zh-int8                  - bge-small-zh: d_acc_anchor=-0.008 [-0.034,+0.017] p=0.7658; d_acc_para=+0.000 [+0.000,+0.000]
+paired zh_templates                 bge-base-zh                        - bge-small-zh: d_acc_anchor=+0.229 [+0.153,+0.305] p=0.0001; d_acc_para=+0.034 [+0.000,+0.076]
+paired zh_templates                 bge-base-zh-int8                   - bge-small-zh: d_acc_anchor=+0.229 [+0.153,+0.305] p=0.0001; d_acc_para=+0.034 [+0.000,+0.076]
+paired zh_templates                 multilingual-e5-small              - bge-small-zh: d_acc_anchor=+0.000 [-0.076,+0.076] p=1.0000; d_acc_para=+0.000 [-0.034,+0.034]
+paired zh_templates                 multilingual-e5-small-int8         - bge-small-zh: d_acc_anchor=-0.017 [-0.085,+0.051] p=0.7244; d_acc_para=+0.000 [-0.034,+0.034]
+paired zh_templates                 multilingual-e5-small-noprefix     - bge-small-zh: d_acc_anchor=+0.127 [+0.068,+0.195] p=0.0002; d_acc_para=+0.000 [-0.034,+0.034]
+paired zh_templates                 multilingual-minilm                - bge-small-zh: d_acc_anchor=+0.237 [+0.161,+0.322] p=0.0001; d_acc_para=+0.025 [-0.008,+0.068]
+paired zh_templates                 multilingual-minilm-int8           - bge-small-zh: d_acc_anchor=+0.246 [+0.169,+0.322] p=0.0001; d_acc_para=+0.025 [-0.008,+0.068]
+paired zh_templates                 lexical-char-jaccard               - bge-small-zh: d_acc_anchor=-0.559 [-0.648,-0.466] p=0.0001; d_acc_para=-0.064 [-0.131,+0.000]
+paired zh_templates                 lexical-char-bigram-dice           - bge-small-zh: d_acc_anchor=-0.555 [-0.653,-0.458] p=0.0001; d_acc_para=-0.064 [-0.127,+0.000]
+paired zh_negminpairs_reviewed      bge-small-zh-int8                  - bge-small-zh: d_acc_anchor=-0.009 [-0.028,+0.000] p=0.6340; d_acc_para=-0.019 [-0.047,+0.000]
+paired zh_negminpairs_reviewed      bge-base-zh                        - bge-small-zh: d_acc_anchor=+0.084 [+0.009,+0.159] p=0.0352; d_acc_para=+0.196 [+0.121,+0.271]
+paired zh_negminpairs_reviewed      bge-base-zh-int8                   - bge-small-zh: d_acc_anchor=+0.065 [-0.009,+0.140] p=0.1068; d_acc_para=+0.224 [+0.150,+0.308]
+paired zh_negminpairs_reviewed      multilingual-e5-small              - bge-small-zh: d_acc_anchor=-0.019 [-0.093,+0.056] p=0.7337; d_acc_para=-0.019 [-0.075,+0.037]
+paired zh_negminpairs_reviewed      multilingual-e5-small-int8         - bge-small-zh: d_acc_anchor=-0.019 [-0.103,+0.065] p=0.7390; d_acc_para=-0.009 [-0.075,+0.047]
+paired zh_negminpairs_reviewed      multilingual-e5-small-noprefix     - bge-small-zh: d_acc_anchor=-0.028 [-0.093,+0.037] p=0.4855; d_acc_para=+0.037 [-0.028,+0.103]
+paired zh_negminpairs_reviewed      multilingual-minilm                - bge-small-zh: d_acc_anchor=+0.019 [-0.028,+0.075] p=0.5866; d_acc_para=+0.561 [+0.467,+0.654]
+paired zh_negminpairs_reviewed      multilingual-minilm-int8           - bge-small-zh: d_acc_anchor=+0.037 [-0.019,+0.093] p=0.2512; d_acc_para=+0.579 [+0.486,+0.673]
+paired zh_negminpairs_reviewed      lexical-char-jaccard               - bge-small-zh: d_acc_anchor=-0.126 [-0.210,-0.047] p=0.0023; d_acc_para=-0.056 [-0.103,-0.019]
+paired zh_negminpairs_reviewed      lexical-char-bigram-dice           - bge-small-zh: d_acc_anchor=-0.131 [-0.215,-0.051] p=0.0023; d_acc_para=-0.056 [-0.103,-0.019]
+paired zh_negminpairs_all_candidates bge-small-zh-int8                  - bge-small-zh: d_acc_anchor=+0.002 [-0.013,+0.017] p=0.8847; d_acc_para=-0.002 [-0.011,+0.004]
+paired zh_negminpairs_all_candidates bge-base-zh                        - bge-small-zh: d_acc_anchor=+0.043 [+0.006,+0.079] p=0.0246; d_acc_para=+0.100 [+0.075,+0.128]
+paired zh_negminpairs_all_candidates bge-base-zh-int8                   - bge-small-zh: d_acc_anchor=+0.038 [+0.004,+0.075] p=0.0388; d_acc_para=+0.103 [+0.075,+0.132]
+paired zh_negminpairs_all_candidates multilingual-e5-small              - bge-small-zh: d_acc_anchor=-0.038 [-0.081,+0.004] p=0.0896; d_acc_para=-0.015 [-0.032,+0.002]
+paired zh_negminpairs_all_candidates multilingual-e5-small-int8         - bge-small-zh: d_acc_anchor=-0.036 [-0.079,+0.006] p=0.1109; d_acc_para=-0.011 [-0.030,+0.006]
+paired zh_negminpairs_all_candidates multilingual-e5-small-noprefix     - bge-small-zh: d_acc_anchor=-0.058 [-0.094,-0.021] p=0.0023; d_acc_para=+0.004 [-0.013,+0.021]
+paired zh_negminpairs_all_candidates multilingual-minilm                - bge-small-zh: d_acc_anchor=+0.024 [-0.011,+0.060] p=0.2147; d_acc_para=+0.335 [+0.293,+0.378]
+paired zh_negminpairs_all_candidates multilingual-minilm-int8           - bge-small-zh: d_acc_anchor=+0.032 [-0.004,+0.068] p=0.0869; d_acc_para=+0.338 [+0.295,+0.380]
+paired zh_negminpairs_all_candidates lexical-char-jaccard               - bge-small-zh: d_acc_anchor=-0.072 [-0.114,-0.030] p=0.0013; d_acc_para=-0.030 [-0.047,-0.015]
+paired zh_negminpairs_all_candidates lexical-char-bigram-dice           - bge-small-zh: d_acc_anchor=-0.114 [-0.156,-0.073] p=0.0001; d_acc_para=-0.028 [-0.045,-0.014]
+paired en_jina_negation_test        multilingual-e5-small              - bge-small-en: d_acc_anchor=+0.000 [-0.020,+0.020] p=1.0000; d_acc_para=-0.196 [-0.234,-0.158]
+paired en_jina_negation_test        multilingual-e5-small-int8         - bge-small-en: d_acc_anchor=+0.000 [-0.020,+0.018] p=1.0000; d_acc_para=-0.182 [-0.220,-0.144]
+paired en_jina_negation_test        multilingual-e5-small-noprefix     - bge-small-en: d_acc_anchor=+0.014 [-0.002,+0.032] p=0.1300; d_acc_para=+0.032 [-0.002,+0.064]
+paired en_jina_negation_test        multilingual-minilm                - bge-small-en: d_acc_anchor=-0.010 [-0.028,+0.006] p=0.3017; d_acc_para=+0.254 [+0.212,+0.296]
+paired en_jina_negation_test        multilingual-minilm-int8           - bge-small-en: d_acc_anchor=-0.014 [-0.032,+0.004] p=0.1562; d_acc_para=+0.256 [+0.214,+0.298]
+paired en_jina_negation_test        lexical-char-jaccard               - bge-small-en: d_acc_anchor=-0.453 [-0.491,-0.416] p=0.0001; d_acc_para=-0.249 [-0.294,-0.204]
+paired en_jina_negation_test        lexical-char-bigram-dice           - bge-small-en: d_acc_anchor=-0.222 [-0.262,-0.182] p=0.0001; d_acc_para=-0.299 [-0.340,-0.258]
+elapsed 127.0 s
+
+real	2m10.942s
+user	12m47.820s
+sys	0m19.592s
