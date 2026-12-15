@@ -2,7 +2,7 @@
 
 研究问题：常用的小型中文句子向量模型，能不能区分一个句子和它的否定形式？当查询或候选句本身带否定词时，相似度排序会不会出错？
 
-本仓库记录一个 CPU 上可复现的诊断实验。目前完成的是第一周的基线部分，还没有尝试修正方法。
+本仓库记录一个 CPU 上可复现的诊断实验。目前完成了基线、多模型对比和池化方式对照，还没有尝试修正方法。
 
 ## 背景与已有研究
 
@@ -26,8 +26,9 @@
 
 - BAAI/bge-small-zh-v1.5（MIT），使用 Xenova 转换的 ONNX，fp32 与 int8 动态量化两个版本。
 - BAAI/bge-small-en-v1.5（MIT），同样的 ONNX 版本，用作英文对照。
+- 多模型对比新增：BAAI/bge-base-zh-v1.5（MIT，[CLS] 池化）、intfloat/multilingual-e5-small（MIT，平均池化）、sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2（Apache-2.0，平均池化），均为 Xenova 转换的 ONNX，fp32 与 int8。
 
-推理只用 onnxruntime 和 tokenizers，不需要 torch。句向量取 [CLS]，再做 L2 归一化，不加检索指令。为避免 padding 影响，编码时 batch size 为 1。
+推理只用 onnxruntime 和 tokenizers，不需要 torch。BGE 的句向量取 [CLS]，两个多语言模型按各自模型卡做平均池化，再做 L2 归一化，不加检索指令。e5 例外：模型卡要求对称任务的输入以 “query: ” 开头，默认加上，并另跑不加前缀的版本。为避免 padding 影响，编码时 batch size 为 1。
 
 每条样本是三元组 (anchor, paraphrase, negative)：
 
@@ -72,6 +73,12 @@ bash scripts/download_data.sh
 python scripts/prepare_negminpairs.py
 python scripts/evaluate.py
 python scripts/summarize_results.py
+# 多模型对比
+python scripts/evaluate_more_models.py
+python scripts/summarize_more_models.py
+# 池化方式对照
+python scripts/evaluate_pooling.py
+python scripts/summarize_pooling.py
 ~~~
 
 ## 目前结果
@@ -97,18 +104,68 @@ int8 版本与 fp32 接近：模板 acc_anchor 0.720，审核子集 0.841，英�
 4. 自建模板中，查询为否定句 ¬A、正确候选为 ¬P、干扰为肯定句 A 时，准确率为 0.712，和肯定查询的 0.729 接近。查询为否定句、干扰为 P 时为 0.941。也就是说，否定查询本身不一定更差，关键仍是干扰句与查询的字面重合。
 5. 未审核的 468 条候选上，acc_anchor 为 0.774，acc_para 为 0.032，方向与审核子集一致。
 
+## 多模型对比（2026-12-15）
+
+以下数字来自 2026-12-15 19:47（北京时间）的一次运行，日志为 results/more_models/more_models_run.log，完整表格、配对比较和按否定类型的分解见 results/more_models/more_models_summary.md，说明见 results/more_models/README.md。同一进程重跑的基线系统和词面基线与上面的基线数字逐项一致。
+
+| 数据 | 系统 | acc_anchor | acc_para |
+|---|---|---|---|
+| 自建中文模板（118） | bge-small-zh（基线） | 0.729 | 0.941 |
+| 自建中文模板（118） | bge-base-zh | 0.958 | 0.975 |
+| 自建中文模板（118） | multilingual-e5-small | 0.729 | 0.941 |
+| 自建中文模板（118） | multilingual-minilm | 0.966 | 0.966 |
+| negationminpairs 中文审核子集（107） | bge-small-zh（基线） | 0.850 | 0.056 |
+| negationminpairs 中文审核子集（107） | bge-base-zh | 0.935 | 0.252 |
+| negationminpairs 中文审核子集（107） | multilingual-e5-small | 0.832 | 0.037 |
+| negationminpairs 中文审核子集（107） | multilingual-minilm | 0.869 | 0.617 |
+| negationminpairs 中文全部候选（468） | bge-small-zh | 0.774 | 0.032 |
+| negationminpairs 中文全部候选（468） | bge-base-zh | 0.816 | 0.132 |
+| negationminpairs 中文全部候选（468） | multilingual-e5-small | 0.735 | 0.017 |
+| negationminpairs 中文全部候选（468） | multilingual-minilm | 0.797 | 0.368 |
+| jina 英文 test（500） | bge-small-en（基线） | 0.956 | 0.362 |
+| jina 英文 test（500） | multilingual-e5-small | 0.956 | 0.166 |
+| jina 英文 test（500） | multilingual-minilm | 0.946 | 0.616 |
+
+观察：
+
+1. 否定盲区的程度在模型之间差别很大。审核子集上，paraphrase-multilingual-MiniLM 的 acc_para 为 0.617，bge-small-zh 只有 0.056，配对差 +0.561 [+0.467, +0.654]。英文 jina 上也是 0.616 对 0.362。
+2. 同系列更大的 bge-base-zh 也更好：模板 acc_anchor 0.958，配对差 +0.229 [+0.153, +0.305]；审核子集 acc_anchor 0.935、acc_para 0.252。但 acc_para 仍低于 0.5。
+3. 基线中 “并非” 类 acc_anchor 为 0.167（12 条中 2 条）；bge-base-zh 为 0.917（11/12），multilingual-minilm 为 1.000（12/12）。这个弱点更像 bge-small-zh 自身的问题。
+4. multilingual-e5-small 与基线接近或略差，相似度整体偏高。前缀影响不稳定：不加前缀时模板 acc_anchor 从 0.729 升到 0.856，全部候选上从 0.735 降到 0.716。
+5. 这些比较只针对否定三元组排序，没有测普通检索质量。
+
+## 池化方式对照（2026-12-15 晚）
+
+固定模型权重，只把句向量的池化方式换成另一种（BGE 由 [CLS] 改为平均池化，两个多语言模型由平均池化改为 [CLS]），检查多模型对比中的差异是否来自池化。数字来自 results/pooling/pooling_run.log（CPU，约 2 分钟），完整表格见 results/pooling/pooling_summary.md，说明见 results/pooling/README.md。默认池化的结果与上一节逐项一致。
+
+| 数据 | 模型 | 默认池化 acc_anchor / acc_para | 另一种池化 acc_anchor / acc_para |
+|---|---|---|---|
+| negationminpairs 中文审核子集（107） | bge-small-zh | [CLS] 0.850 / 0.056 | 平均 0.841 / 0.019 |
+| negationminpairs 中文审核子集（107） | bge-base-zh | [CLS] 0.935 / 0.252 | 平均 0.935 / 0.290 |
+| negationminpairs 中文审核子集（107） | multilingual-minilm | 平均 0.869 / 0.617 | [CLS] 0.879 / 0.280 |
+| negationminpairs 中文审核子集（107） | multilingual-e5-small | 平均 0.832 / 0.037 | [CLS] 0.626 / 0.009 |
+| 自建中文模板（118） | bge-small-zh | [CLS] 0.729 / 0.941 | 平均 0.737 / 0.941 |
+| 自建中文模板（118） | multilingual-e5-small | 平均 0.729 / 0.941 | [CLS] 0.432 / 0.915 |
+
+观察：
+
+1. 把 bge-small-zh 改成平均池化没有改善否定盲区：审核子集 acc_para 从 0.056 变为 0.019，模板 acc_anchor 从 0.729 变为 0.737。“并非”类只从 0.167 升到 0.250（12 条）。bge 的否定盲区不是 [CLS] 池化造成的。
+2. multilingual-minilm 改用 [CLS] 后，审核子集 acc_para 从 0.617 降到 0.280（配对差 −0.336 [−0.430, −0.243]），英文 jina 从 0.616 降到 0.404。平均池化与它的否定敏感性有关，但 [CLS] 下的 0.280 仍高于 bge-small-zh 的 0.056，池化只解释一部分差距。
+3. multilingual-e5-small 改用 [CLS] 后变差，模板 acc_anchor 降到 0.432，低于随机水平。
+
 ## 局限
 
-- 只测了 bge-small 的中文和英文版本，没有测多语言或其他大小的模型。
+- 已加入两个多语言小模型和 bge-base-zh，但仍没有测更大的模型或更新的多语言模型。
 - 自建模板是短句，题材有限，审核只有一人。
 - negationminpairs 基于 XNLI 译文，部分句子翻译生硬；审核只覆盖 112 条候选。
 - 中英文数据构造方式不同，不能直接用两列数字比较中英文模型的强弱。
 - 这里只做三元组排序，还没有做真实检索库上的 nDCG 评测。
-- 还没有尝试修正方法，也没有测量修正对普通检索的副作用。
+- 还没有尝试修正方法，也没有测量修正对普通检索的副作用。池化对照中，非默认池化的模型没有按那种池化训练过。
 
 ## 下一步
 
-- 加入多语言小模型，以及更多中文向量模型。
+- 多模型对比已完成第一轮（见上）。可以再加入更新的多语言或多尺寸中文模型，并测量各模型在普通中文检索上的质量，判断否定敏感性是否以牺牲普通检索为代价。
+- 池化方式对照已完成（见上）：换池化不能修复 bge-small-zh，但 multilingual-minilm 的否定敏感性部分依赖平均池化。可以继续比较训练目标，例如同一模型的句子相似度版本与检索版本。
 - 在抽样的中文检索语料上评估否定查询的检索效果。
 - 尝试不训练的修正，例如否定词位置加权、否定方向投影，并检查对普通检索的影响。
 - 请第二位标注者复核自建样本和 negationminpairs 子集。

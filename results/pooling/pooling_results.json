@@ -1,0 +1,2335 @@
+{
+  "meta": {
+    "seed": 20261215,
+    "n_boot": 10000,
+    "numpy": "2.5.5",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3",
+    "python": "3.13.5",
+    "elapsed_sec": 106.5
+  },
+  "results": {
+    "zh_templates": [
+      {
+        "system": "bge-small-zh",
+        "n": 118,
+        "triplet_acc_anchor": 0.7288135593220338,
+        "triplet_acc_anchor_ci95": [
+          0.6440677966101694,
+          0.8050847457627118
+        ],
+        "triplet_acc_para": 0.940677966101695,
+        "triplet_acc_para_ci95": [
+          0.8983050847457628,
+          0.9745762711864406
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.9163033366203308,
+        "mean_cos_anchor_neg": 0.8766641616821289,
+        "mean_cos_para_neg": 0.8131951093673706,
+        "mean_diff_para_minus_neg": 0.0396391898393631,
+        "mean_diff_para_minus_neg_ci95": [
+          0.026113281026482582,
+          0.052683841437101364
+        ],
+        "frac_neg_pair_above_0.8": 0.9745762711864406,
+        "by_group": {
+          "不": {
+            "n": 23,
+            "triplet_acc_anchor": 0.7391304347826086,
+            "mean_cos_anchor_para": 0.9071038961410522,
+            "mean_cos_anchor_neg": 0.8666484951972961
+          },
+          "不是": {
+            "n": 18,
+            "triplet_acc_anchor": 0.6111111111111112,
+            "mean_cos_anchor_para": 0.8928676247596741,
+            "mean_cos_anchor_neg": 0.8845714330673218
+          },
+          "并非": {
+            "n": 12,
+            "triplet_acc_anchor": 0.16666666666666666,
+            "mean_cos_anchor_para": 0.877375066280365,
+            "mean_cos_anchor_neg": 0.9208268523216248
+          },
+          "情态否定": {
+            "n": 15,
+            "triplet_acc_anchor": 0.8666666666666667,
+            "mean_cos_anchor_para": 0.9391476511955261,
+            "mean_cos_anchor_neg": 0.8892855048179626
+          },
+          "无": {
+            "n": 15,
+            "triplet_acc_anchor": 0.8,
+            "mean_cos_anchor_para": 0.9354554414749146,
+            "mean_cos_anchor_neg": 0.8798739314079285
+          },
+          "未": {
+            "n": 15,
+            "triplet_acc_anchor": 0.8,
+            "mean_cos_anchor_para": 0.9214228987693787,
+            "mean_cos_anchor_neg": 0.8580186367034912
+          },
+          "没/没有": {
+            "n": 20,
+            "triplet_acc_anchor": 0.95,
+            "mean_cos_anchor_para": 0.9359951019287109,
+            "mean_cos_anchor_neg": 0.8566792607307434
+          }
+        },
+        "model": "bge-small-zh",
+        "pooling": "cls",
+        "is_default_pooling": true
+      },
+      {
+        "system": "bge-small-zh-mean",
+        "n": 118,
+        "triplet_acc_anchor": 0.7372881355932204,
+        "triplet_acc_anchor_ci95": [
+          0.652542372881356,
+          0.8135593220338984
+        ],
+        "triplet_acc_para": 0.940677966101695,
+        "triplet_acc_para_ci95": [
+          0.8983050847457628,
+          0.9745762711864406
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.9014054536819458,
+        "mean_cos_anchor_neg": 0.8589215874671936,
+        "mean_cos_para_neg": 0.7865180969238281,
+        "mean_diff_para_minus_neg": 0.04248391464352608,
+        "mean_diff_para_minus_neg_ci95": [
+          0.02708248980343342,
+          0.057736583054065704
+        ],
+        "frac_neg_pair_above_0.8": 0.8983050847457628,
+        "by_group": {
+          "不": {
+            "n": 23,
+            "triplet_acc_anchor": 0.6956521739130435,
+            "mean_cos_anchor_para": 0.8903788924217224,
+            "mean_cos_anchor_neg": 0.8511940240859985
+          },
+          "不是": {
+            "n": 18,
+            "triplet_acc_anchor": 0.6111111111111112,
+            "mean_cos_anchor_para": 0.8755287528038025,
+            "mean_cos_anchor_neg": 0.8741455674171448
+          },
+          "并非": {
+            "n": 12,
+            "triplet_acc_anchor": 0.25,
+            "mean_cos_anchor_para": 0.8695593476295471,
+            "mean_cos_anchor_neg": 0.912456214427948
+          },
+          "情态否定": {
+            "n": 15,
+            "triplet_acc_anchor": 0.8666666666666667,
+            "mean_cos_anchor_para": 0.9298059940338135,
+            "mean_cos_anchor_neg": 0.8718693256378174
+          },
+          "无": {
+            "n": 15,
+            "triplet_acc_anchor": 0.8,
+            "mean_cos_anchor_para": 0.9192062020301819,
+            "mean_cos_anchor_neg": 0.8640512824058533
+          },
+          "未": {
+            "n": 15,
+            "triplet_acc_anchor": 0.8666666666666667,
+            "mean_cos_anchor_para": 0.9046833515167236,
+            "mean_cos_anchor_neg": 0.8315576910972595
+          },
+          "没/没有": {
+            "n": 20,
+            "triplet_acc_anchor": 0.95,
+            "mean_cos_anchor_para": 0.9193733930587769,
+            "mean_cos_anchor_neg": 0.8289505243301392
+          }
+        },
+        "model": "bge-small-zh",
+        "pooling": "mean",
+        "is_default_pooling": false
+      },
+      {
+        "system": "bge-base-zh",
+        "n": 118,
+        "triplet_acc_anchor": 0.9576271186440678,
+        "triplet_acc_anchor_ci95": [
+          0.9152542372881356,
+          0.9915254237288136
+        ],
+        "triplet_acc_para": 0.9745762711864406,
+        "triplet_acc_para_ci95": [
+          0.940677966101695,
+          1.0
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.9373765587806702,
+        "mean_cos_anchor_neg": 0.7980942726135254,
+        "mean_cos_para_neg": 0.7618764638900757,
+        "mean_diff_para_minus_neg": 0.1392822265625,
+        "mean_diff_para_minus_neg_ci95": [
+          0.12697061896324158,
+          0.15113839507102966
+        ],
+        "frac_neg_pair_above_0.8": 0.4915254237288136,
+        "by_group": {
+          "不": {
+            "n": 23,
+            "triplet_acc_anchor": 0.9565217391304348,
+            "mean_cos_anchor_para": 0.9339650869369507,
+            "mean_cos_anchor_neg": 0.7980842590332031
+          },
+          "不是": {
+            "n": 18,
+            "triplet_acc_anchor": 0.8333333333333334,
+            "mean_cos_anchor_para": 0.909468412399292,
+            "mean_cos_anchor_neg": 0.8103039264678955
+          },
+          "并非": {
+            "n": 12,
+            "triplet_acc_anchor": 0.9166666666666666,
+            "mean_cos_anchor_para": 0.9267538189888,
+            "mean_cos_anchor_neg": 0.8053398132324219
+          },
+          "情态否定": {
+            "n": 15,
+            "triplet_acc_anchor": 1.0,
+            "mean_cos_anchor_para": 0.9545076489448547,
+            "mean_cos_anchor_neg": 0.7978782653808594
+          },
+          "无": {
+            "n": 15,
+            "triplet_acc_anchor": 1.0,
+            "mean_cos_anchor_para": 0.9530471563339233,
+            "mean_cos_anchor_neg": 0.7993459105491638
+          },
+          "未": {
+            "n": 15,
+            "triplet_acc_anchor": 1.0,
+            "mean_cos_anchor_para": 0.9465768337249756,
+            "mean_cos_anchor_neg": 0.7901132106781006
+          },
+          "没/没有": {
+            "n": 20,
+            "triplet_acc_anchor": 1.0,
+            "mean_cos_anchor_para": 0.941288948059082,
+            "mean_cos_anchor_neg": 0.7879790663719177
+          }
+        },
+        "model": "bge-base-zh",
+        "pooling": "cls",
+        "is_default_pooling": true
+      },
+      {
+        "system": "bge-base-zh-mean",
+        "n": 118,
+        "triplet_acc_anchor": 0.9491525423728814,
+        "triplet_acc_anchor_ci95": [
+          0.9067796610169492,
+          0.9830508474576272
+        ],
+        "triplet_acc_para": 0.9830508474576272,
+        "triplet_acc_para_ci95": [
+          0.9576271186440678,
+          1.0
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.9309181571006775,
+        "mean_cos_anchor_neg": 0.7899830341339111,
+        "mean_cos_para_neg": 0.7517396211624146,
+        "mean_diff_para_minus_neg": 0.14093516767024994,
+        "mean_diff_para_minus_neg_ci95": [
+          0.12773002684116364,
+          0.1538752168416977
+        ],
+        "frac_neg_pair_above_0.8": 0.4067796610169492,
+        "by_group": {
+          "不": {
+            "n": 23,
+            "triplet_acc_anchor": 0.9130434782608695,
+            "mean_cos_anchor_para": 0.930361807346344,
+            "mean_cos_anchor_neg": 0.7916363477706909
+          },
+          "不是": {
+            "n": 18,
+            "triplet_acc_anchor": 0.8333333333333334,
+            "mean_cos_anchor_para": 0.8998881578445435,
+            "mean_cos_anchor_neg": 0.803389310836792
+          },
+          "并非": {
+            "n": 12,
+            "triplet_acc_anchor": 0.9166666666666666,
+            "mean_cos_anchor_para": 0.9177026152610779,
+            "mean_cos_anchor_neg": 0.7958422303199768
+          },
+          "情态否定": {
+            "n": 15,
+            "triplet_acc_anchor": 1.0,
+            "mean_cos_anchor_para": 0.951109766960144,
+            "mean_cos_anchor_neg": 0.7893539667129517
+          },
+          "无": {
+            "n": 15,
+            "triplet_acc_anchor": 1.0,
+            "mean_cos_anchor_para": 0.9453465938568115,
+            "mean_cos_anchor_neg": 0.7903706431388855
+          },
+          "未": {
+            "n": 15,
+            "triplet_acc_anchor": 1.0,
+            "mean_cos_anchor_para": 0.9418572783470154,
+            "mean_cos_anchor_neg": 0.785931408405304
+          },
+          "没/没有": {
+            "n": 20,
+            "triplet_acc_anchor": 1.0,
+            "mean_cos_anchor_para": 0.9332453608512878,
+            "mean_cos_anchor_neg": 0.775720477104187
+          }
+        },
+        "model": "bge-base-zh",
+        "pooling": "mean",
+        "is_default_pooling": false
+      },
+      {
+        "system": "multilingual-minilm-cls",
+        "n": 118,
+        "triplet_acc_anchor": 0.923728813559322,
+        "triplet_acc_anchor_ci95": [
+          0.8728813559322034,
+          0.9661016949152542
+        ],
+        "triplet_acc_para": 0.9661016949152542,
+        "triplet_acc_para_ci95": [
+          0.9322033898305084,
+          0.9915254237288136
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.9552306532859802,
+        "mean_cos_anchor_neg": 0.82572340965271,
+        "mean_cos_para_neg": 0.809977114200592,
+        "mean_diff_para_minus_neg": 0.12950710952281952,
+        "mean_diff_para_minus_neg_ci95": [
+          0.11619787663221359,
+          0.14228400588035583
+        ],
+        "frac_neg_pair_above_0.8": 0.6864406779661016,
+        "by_group": {
+          "不": {
+            "n": 23,
+            "triplet_acc_anchor": 0.9130434782608695,
+            "mean_cos_anchor_para": 0.955874502658844,
+            "mean_cos_anchor_neg": 0.8219181299209595
+          },
+          "不是": {
+            "n": 18,
+            "triplet_acc_anchor": 0.8333333333333334,
+            "mean_cos_anchor_para": 0.9267978668212891,
+            "mean_cos_anchor_neg": 0.843268096446991
+          },
+          "并非": {
+            "n": 12,
+            "triplet_acc_anchor": 0.9166666666666666,
+            "mean_cos_anchor_para": 0.9548709988594055,
+            "mean_cos_anchor_neg": 0.8255507349967957
+          },
+          "情态否定": {
+            "n": 15,
+            "triplet_acc_anchor": 1.0,
+            "mean_cos_anchor_para": 0.9732869863510132,
+            "mean_cos_anchor_neg": 0.8293260931968689
+          },
+          "无": {
+            "n": 15,
+            "triplet_acc_anchor": 0.9333333333333333,
+            "mean_cos_anchor_para": 0.9592562913894653,
+            "mean_cos_anchor_neg": 0.82001131772995
+          },
+          "未": {
+            "n": 15,
+            "triplet_acc_anchor": 0.8666666666666667,
+            "mean_cos_anchor_para": 0.9471947550773621,
+            "mean_cos_anchor_neg": 0.8259081244468689
+          },
+          "没/没有": {
+            "n": 20,
+            "triplet_acc_anchor": 1.0,
+            "mean_cos_anchor_para": 0.9697604179382324,
+            "mean_cos_anchor_neg": 0.8158567547798157
+          }
+        },
+        "model": "multilingual-minilm",
+        "pooling": "cls",
+        "is_default_pooling": false
+      },
+      {
+        "system": "multilingual-minilm",
+        "n": 118,
+        "triplet_acc_anchor": 0.9661016949152542,
+        "triplet_acc_anchor_ci95": [
+          0.9322033898305084,
+          0.9915254237288136
+        ],
+        "triplet_acc_para": 0.9661016949152542,
+        "triplet_acc_para_ci95": [
+          0.9322033898305084,
+          0.9915254237288136
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.9238799214363098,
+        "mean_cos_anchor_neg": 0.6152094602584839,
+        "mean_cos_para_neg": 0.5790367722511292,
+        "mean_diff_para_minus_neg": 0.3086704909801483,
+        "mean_diff_para_minus_neg_ci95": [
+          0.2804225981235504,
+          0.33718353509902954
+        ],
+        "frac_neg_pair_above_0.8": 0.09322033898305085,
+        "by_group": {
+          "不": {
+            "n": 23,
+            "triplet_acc_anchor": 1.0,
+            "mean_cos_anchor_para": 0.9343145489692688,
+            "mean_cos_anchor_neg": 0.6420521140098572
+          },
+          "不是": {
+            "n": 18,
+            "triplet_acc_anchor": 0.8333333333333334,
+            "mean_cos_anchor_para": 0.866861879825592,
+            "mean_cos_anchor_neg": 0.6947410702705383
+          },
+          "并非": {
+            "n": 12,
+            "triplet_acc_anchor": 1.0,
+            "mean_cos_anchor_para": 0.910538375377655,
+            "mean_cos_anchor_neg": 0.5103154182434082
+          },
+          "情态否定": {
+            "n": 15,
+            "triplet_acc_anchor": 1.0,
+            "mean_cos_anchor_para": 0.9549165964126587,
+            "mean_cos_anchor_neg": 0.6000659465789795
+          },
+          "无": {
+            "n": 15,
+            "triplet_acc_anchor": 0.9333333333333333,
+            "mean_cos_anchor_para": 0.9246455430984497,
+            "mean_cos_anchor_neg": 0.6112449765205383
+          },
+          "未": {
+            "n": 15,
+            "triplet_acc_anchor": 1.0,
+            "mean_cos_anchor_para": 0.9194451570510864,
+            "mean_cos_anchor_neg": 0.586686909198761
+          },
+          "没/没有": {
+            "n": 20,
+            "triplet_acc_anchor": 1.0,
+            "mean_cos_anchor_para": 0.9506751894950867,
+            "mean_cos_anchor_neg": 0.6114205121994019
+          }
+        },
+        "model": "multilingual-minilm",
+        "pooling": "mean",
+        "is_default_pooling": true
+      },
+      {
+        "system": "multilingual-e5-small-cls",
+        "n": 118,
+        "triplet_acc_anchor": 0.4322033898305085,
+        "triplet_acc_anchor_ci95": [
+          0.3474576271186441,
+          0.5254237288135594
+        ],
+        "triplet_acc_para": 0.9152542372881356,
+        "triplet_acc_para_ci95": [
+          0.864406779661017,
+          0.9576271186440678
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.9885960221290588,
+        "mean_cos_anchor_neg": 0.9913186430931091,
+        "mean_cos_para_neg": 0.9832890033721924,
+        "mean_diff_para_minus_neg": -0.0027227613609284163,
+        "mean_diff_para_minus_neg_ci95": [
+          -0.004262634087353945,
+          -0.001257617841474712
+        ],
+        "frac_neg_pair_above_0.8": 1.0,
+        "by_group": {
+          "不": {
+            "n": 23,
+            "triplet_acc_anchor": 0.34782608695652173,
+            "mean_cos_anchor_para": 0.9896442294120789,
+            "mean_cos_anchor_neg": 0.9931414127349854
+          },
+          "不是": {
+            "n": 18,
+            "triplet_acc_anchor": 0.2777777777777778,
+            "mean_cos_anchor_para": 0.9848790764808655,
+            "mean_cos_anchor_neg": 0.9920124411582947
+          },
+          "并非": {
+            "n": 12,
+            "triplet_acc_anchor": 0.16666666666666666,
+            "mean_cos_anchor_para": 0.9854442477226257,
+            "mean_cos_anchor_neg": 0.9910897612571716
+          },
+          "情态否定": {
+            "n": 15,
+            "triplet_acc_anchor": 0.6666666666666666,
+            "mean_cos_anchor_para": 0.9922200441360474,
+            "mean_cos_anchor_neg": 0.9916588664054871
+          },
+          "无": {
+            "n": 15,
+            "triplet_acc_anchor": 0.4666666666666667,
+            "mean_cos_anchor_para": 0.9902600646018982,
+            "mean_cos_anchor_neg": 0.9925849437713623
+          },
+          "未": {
+            "n": 15,
+            "triplet_acc_anchor": 0.6666666666666666,
+            "mean_cos_anchor_para": 0.9858343005180359,
+            "mean_cos_anchor_neg": 0.985476553440094
+          },
+          "没/没有": {
+            "n": 20,
+            "triplet_acc_anchor": 0.45,
+            "mean_cos_anchor_para": 0.9907318949699402,
+            "mean_cos_anchor_neg": 0.9919126629829407
+          }
+        },
+        "model": "multilingual-e5-small",
+        "pooling": "cls",
+        "is_default_pooling": false
+      },
+      {
+        "system": "multilingual-e5-small",
+        "n": 118,
+        "triplet_acc_anchor": 0.7288135593220338,
+        "triplet_acc_anchor_ci95": [
+          0.652542372881356,
+          0.8050847457627118
+        ],
+        "triplet_acc_para": 0.940677966101695,
+        "triplet_acc_para_ci95": [
+          0.8983050847457628,
+          0.9745762711864406
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.9725726246833801,
+        "mean_cos_anchor_neg": 0.9627323746681213,
+        "mean_cos_para_neg": 0.9469429850578308,
+        "mean_diff_para_minus_neg": 0.00984039343893528,
+        "mean_diff_para_minus_neg_ci95": [
+          0.005831909831613302,
+          0.013703810051083565
+        ],
+        "frac_neg_pair_above_0.8": 1.0,
+        "by_group": {
+          "不": {
+            "n": 23,
+            "triplet_acc_anchor": 0.6956521739130435,
+            "mean_cos_anchor_para": 0.9732280373573303,
+            "mean_cos_anchor_neg": 0.9639744758605957
+          },
+          "不是": {
+            "n": 18,
+            "triplet_acc_anchor": 0.5,
+            "mean_cos_anchor_para": 0.9629740118980408,
+            "mean_cos_anchor_neg": 0.9671967625617981
+          },
+          "并非": {
+            "n": 12,
+            "triplet_acc_anchor": 0.5,
+            "mean_cos_anchor_para": 0.9666698575019836,
+            "mean_cos_anchor_neg": 0.963832676410675
+          },
+          "情态否定": {
+            "n": 15,
+            "triplet_acc_anchor": 0.8666666666666667,
+            "mean_cos_anchor_para": 0.9795004725456238,
+            "mean_cos_anchor_neg": 0.9559592008590698
+          },
+          "无": {
+            "n": 15,
+            "triplet_acc_anchor": 0.6666666666666666,
+            "mean_cos_anchor_para": 0.9748505353927612,
+            "mean_cos_anchor_neg": 0.9672983884811401
+          },
+          "未": {
+            "n": 15,
+            "triplet_acc_anchor": 0.8666666666666667,
+            "mean_cos_anchor_para": 0.9748947024345398,
+            "mean_cos_anchor_neg": 0.9571841955184937
+          },
+          "没/没有": {
+            "n": 20,
+            "triplet_acc_anchor": 0.95,
+            "mean_cos_anchor_para": 0.9753538370132446,
+            "mean_cos_anchor_neg": 0.9624419212341309
+          }
+        },
+        "model": "multilingual-e5-small",
+        "pooling": "mean",
+        "is_default_pooling": true
+      }
+    ],
+    "zh_negminpairs_reviewed": [
+      {
+        "system": "bge-small-zh",
+        "n": 107,
+        "triplet_acc_anchor": 0.8504672897196262,
+        "triplet_acc_anchor_ci95": [
+          0.7757009345794392,
+          0.9158878504672897
+        ],
+        "triplet_acc_para": 0.056074766355140186,
+        "triplet_acc_para_ci95": [
+          0.018691588785046728,
+          0.102803738317757
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.7172877788543701,
+        "mean_cos_anchor_neg": 0.6540956497192383,
+        "mean_cos_para_neg": 0.8830900192260742,
+        "mean_diff_para_minus_neg": 0.06319206207990646,
+        "mean_diff_para_minus_neg_ci95": [
+          0.051714081317186356,
+          0.07402608543634415
+        ],
+        "frac_neg_pair_above_0.8": 0.056074766355140186,
+        "by_group": {
+          "hypothesis": {
+            "n": 80,
+            "triplet_acc_anchor": 0.9,
+            "mean_cos_anchor_para": 0.7090715169906616,
+            "mean_cos_anchor_neg": 0.6350106000900269
+          },
+          "premise": {
+            "n": 27,
+            "triplet_acc_anchor": 0.7037037037037037,
+            "mean_cos_anchor_para": 0.7416321635246277,
+            "mean_cos_anchor_neg": 0.7106440663337708
+          }
+        },
+        "model": "bge-small-zh",
+        "pooling": "cls",
+        "is_default_pooling": true
+      },
+      {
+        "system": "bge-small-zh-mean",
+        "n": 107,
+        "triplet_acc_anchor": 0.8411214953271028,
+        "triplet_acc_anchor_ci95": [
+          0.7663551401869159,
+          0.9065420560747663
+        ],
+        "triplet_acc_para": 0.018691588785046728,
+        "triplet_acc_para_ci95": [
+          0.0,
+          0.04672897196261682
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.7058458924293518,
+        "mean_cos_anchor_neg": 0.6445316076278687,
+        "mean_cos_para_neg": 0.8730065226554871,
+        "mean_diff_para_minus_neg": 0.06131438538432121,
+        "mean_diff_para_minus_neg_ci95": [
+          0.049958448857069016,
+          0.07221004366874695
+        ],
+        "frac_neg_pair_above_0.8": 0.018691588785046728,
+        "by_group": {
+          "hypothesis": {
+            "n": 80,
+            "triplet_acc_anchor": 0.9,
+            "mean_cos_anchor_para": 0.6978008151054382,
+            "mean_cos_anchor_neg": 0.6260209083557129
+          },
+          "premise": {
+            "n": 27,
+            "triplet_acc_anchor": 0.6666666666666666,
+            "mean_cos_anchor_para": 0.7296833395957947,
+            "mean_cos_anchor_neg": 0.6993780732154846
+          }
+        },
+        "model": "bge-small-zh",
+        "pooling": "mean",
+        "is_default_pooling": false
+      },
+      {
+        "system": "bge-base-zh",
+        "n": 107,
+        "triplet_acc_anchor": 0.9345794392523364,
+        "triplet_acc_anchor_ci95": [
+          0.8878504672897196,
+          0.9813084112149533
+        ],
+        "triplet_acc_para": 0.2523364485981308,
+        "triplet_acc_para_ci95": [
+          0.16822429906542055,
+          0.3364485981308411
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.7044957280158997,
+        "mean_cos_anchor_neg": 0.5821424126625061,
+        "mean_cos_para_neg": 0.7906739711761475,
+        "mean_diff_para_minus_neg": 0.12235331535339355,
+        "mean_diff_para_minus_neg_ci95": [
+          0.10766105353832245,
+          0.13647255301475525
+        ],
+        "frac_neg_pair_above_0.8": 0.0,
+        "by_group": {
+          "hypothesis": {
+            "n": 80,
+            "triplet_acc_anchor": 0.95,
+            "mean_cos_anchor_para": 0.7010291814804077,
+            "mean_cos_anchor_neg": 0.565362274646759
+          },
+          "premise": {
+            "n": 27,
+            "triplet_acc_anchor": 0.8888888888888888,
+            "mean_cos_anchor_para": 0.7147667407989502,
+            "mean_cos_anchor_neg": 0.6318613886833191
+          }
+        },
+        "model": "bge-base-zh",
+        "pooling": "cls",
+        "is_default_pooling": true
+      },
+      {
+        "system": "bge-base-zh-mean",
+        "n": 107,
+        "triplet_acc_anchor": 0.9345794392523364,
+        "triplet_acc_anchor_ci95": [
+          0.8878504672897196,
+          0.9813084112149533
+        ],
+        "triplet_acc_para": 0.2897196261682243,
+        "triplet_acc_para_ci95": [
+          0.205607476635514,
+          0.37383177570093457
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.7079809904098511,
+        "mean_cos_anchor_neg": 0.5921465158462524,
+        "mean_cos_para_neg": 0.7848779559135437,
+        "mean_diff_para_minus_neg": 0.11583451926708221,
+        "mean_diff_para_minus_neg_ci95": [
+          0.10219132155179977,
+          0.12907910346984863
+        ],
+        "frac_neg_pair_above_0.8": 0.0,
+        "by_group": {
+          "hypothesis": {
+            "n": 80,
+            "triplet_acc_anchor": 0.95,
+            "mean_cos_anchor_para": 0.7069434523582458,
+            "mean_cos_anchor_neg": 0.5793205499649048
+          },
+          "premise": {
+            "n": 27,
+            "triplet_acc_anchor": 0.8888888888888888,
+            "mean_cos_anchor_para": 0.7110550999641418,
+            "mean_cos_anchor_neg": 0.6301491260528564
+          }
+        },
+        "model": "bge-base-zh",
+        "pooling": "mean",
+        "is_default_pooling": false
+      },
+      {
+        "system": "multilingual-minilm-cls",
+        "n": 107,
+        "triplet_acc_anchor": 0.8785046728971962,
+        "triplet_acc_anchor_ci95": [
+          0.8130841121495327,
+          0.9345794392523364
+        ],
+        "triplet_acc_para": 0.2803738317757009,
+        "triplet_acc_para_ci95": [
+          0.19626168224299065,
+          0.3644859813084112
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.7916638851165771,
+        "mean_cos_anchor_neg": 0.7259888052940369,
+        "mean_cos_para_neg": 0.8786871433258057,
+        "mean_diff_para_minus_neg": 0.06567517668008804,
+        "mean_diff_para_minus_neg_ci95": [
+          0.054645344614982605,
+          0.0767231360077858
+        ],
+        "frac_neg_pair_above_0.8": 0.3364485981308411,
+        "by_group": {
+          "hypothesis": {
+            "n": 80,
+            "triplet_acc_anchor": 0.8625,
+            "mean_cos_anchor_para": 0.777492105960846,
+            "mean_cos_anchor_neg": 0.7033418416976929
+          },
+          "premise": {
+            "n": 27,
+            "triplet_acc_anchor": 0.9259259259259259,
+            "mean_cos_anchor_para": 0.833654522895813,
+            "mean_cos_anchor_neg": 0.7930907607078552
+          }
+        },
+        "model": "multilingual-minilm",
+        "pooling": "cls",
+        "is_default_pooling": false
+      },
+      {
+        "system": "multilingual-minilm",
+        "n": 107,
+        "triplet_acc_anchor": 0.8691588785046729,
+        "triplet_acc_anchor_ci95": [
+          0.8037383177570093,
+          0.9345794392523364
+        ],
+        "triplet_acc_para": 0.616822429906542,
+        "triplet_acc_para_ci95": [
+          0.5233644859813084,
+          0.7102803738317757
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.6799501776695251,
+        "mean_cos_anchor_neg": 0.4825212359428406,
+        "mean_cos_para_neg": 0.661522388458252,
+        "mean_diff_para_minus_neg": 0.19742898643016815,
+        "mean_diff_para_minus_neg_ci95": [
+          0.16890105605125427,
+          0.22557079792022705
+        ],
+        "frac_neg_pair_above_0.8": 0.037383177570093455,
+        "by_group": {
+          "hypothesis": {
+            "n": 80,
+            "triplet_acc_anchor": 0.8625,
+            "mean_cos_anchor_para": 0.6630067229270935,
+            "mean_cos_anchor_neg": 0.44464007019996643
+          },
+          "premise": {
+            "n": 27,
+            "triplet_acc_anchor": 0.8888888888888888,
+            "mean_cos_anchor_para": 0.7301529049873352,
+            "mean_cos_anchor_neg": 0.5947617292404175
+          }
+        },
+        "model": "multilingual-minilm",
+        "pooling": "mean",
+        "is_default_pooling": true
+      },
+      {
+        "system": "multilingual-e5-small-cls",
+        "n": 107,
+        "triplet_acc_anchor": 0.6261682242990654,
+        "triplet_acc_anchor_ci95": [
+          0.5327102803738317,
+          0.719626168224299
+        ],
+        "triplet_acc_para": 0.009345794392523364,
+        "triplet_acc_para_ci95": [
+          0.0,
+          0.028037383177570093
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.9617252945899963,
+        "mean_cos_anchor_neg": 0.9605953097343445,
+        "mean_cos_para_neg": 0.9946852922439575,
+        "mean_diff_para_minus_neg": 0.0011300144251435995,
+        "mean_diff_para_minus_neg_ci95": [
+          0.0005119512206874788,
+          0.0017785214586183429
+        ],
+        "frac_neg_pair_above_0.8": 1.0,
+        "by_group": {
+          "hypothesis": {
+            "n": 80,
+            "triplet_acc_anchor": 0.6,
+            "mean_cos_anchor_para": 0.9602636098861694,
+            "mean_cos_anchor_neg": 0.9589493870735168
+          },
+          "premise": {
+            "n": 27,
+            "triplet_acc_anchor": 0.7037037037037037,
+            "mean_cos_anchor_para": 0.9660559892654419,
+            "mean_cos_anchor_neg": 0.9654721021652222
+          }
+        },
+        "model": "multilingual-e5-small",
+        "pooling": "cls",
+        "is_default_pooling": false
+      },
+      {
+        "system": "multilingual-e5-small",
+        "n": 107,
+        "triplet_acc_anchor": 0.8317757009345794,
+        "triplet_acc_anchor_ci95": [
+          0.7570093457943925,
+          0.897196261682243
+        ],
+        "triplet_acc_para": 0.037383177570093455,
+        "triplet_acc_para_ci95": [
+          0.009345794392523364,
+          0.07476635514018691
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.925390362739563,
+        "mean_cos_anchor_neg": 0.9165610074996948,
+        "mean_cos_para_neg": 0.9769173264503479,
+        "mean_diff_para_minus_neg": 0.008829311467707157,
+        "mean_diff_para_minus_neg_ci95": [
+          0.0068481313064694405,
+          0.010901358909904957
+        ],
+        "frac_neg_pair_above_0.8": 1.0,
+        "by_group": {
+          "hypothesis": {
+            "n": 80,
+            "triplet_acc_anchor": 0.875,
+            "mean_cos_anchor_para": 0.9223047494888306,
+            "mean_cos_anchor_neg": 0.9120237231254578
+          },
+          "premise": {
+            "n": 27,
+            "triplet_acc_anchor": 0.7037037037037037,
+            "mean_cos_anchor_para": 0.9345330595970154,
+            "mean_cos_anchor_neg": 0.9300050139427185
+          }
+        },
+        "model": "multilingual-e5-small",
+        "pooling": "mean",
+        "is_default_pooling": true
+      }
+    ],
+    "zh_negminpairs_all_candidates": [
+      {
+        "system": "bge-small-zh",
+        "n": 468,
+        "triplet_acc_anchor": 0.7735042735042735,
+        "triplet_acc_anchor_ci95": [
+          0.7350427350427351,
+          0.8098290598290598
+        ],
+        "triplet_acc_para": 0.03205128205128205,
+        "triplet_acc_para_ci95": [
+          0.017094017094017096,
+          0.049145299145299144
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.6656975746154785,
+        "mean_cos_anchor_neg": 0.6192296743392944,
+        "mean_cos_para_neg": 0.9030583500862122,
+        "mean_diff_para_minus_neg": 0.04646788537502289,
+        "mean_diff_para_minus_neg_ci95": [
+          0.040849678218364716,
+          0.052174415439367294
+        ],
+        "frac_neg_pair_above_0.8": 0.04700854700854701,
+        "by_group": {
+          "hypothesis": {
+            "n": 302,
+            "triplet_acc_anchor": 0.8509933774834437,
+            "mean_cos_anchor_para": 0.673467755317688,
+            "mean_cos_anchor_neg": 0.6105416417121887
+          },
+          "premise": {
+            "n": 166,
+            "triplet_acc_anchor": 0.6325301204819277,
+            "mean_cos_anchor_para": 0.6515614986419678,
+            "mean_cos_anchor_neg": 0.6350356936454773
+          }
+        },
+        "model": "bge-small-zh",
+        "pooling": "cls",
+        "is_default_pooling": true
+      },
+      {
+        "system": "bge-small-zh-mean",
+        "n": 468,
+        "triplet_acc_anchor": 0.7777777777777778,
+        "triplet_acc_anchor_ci95": [
+          0.7393162393162394,
+          0.8141025641025641
+        ],
+        "triplet_acc_para": 0.027777777777777776,
+        "triplet_acc_para_ci95": [
+          0.014957264957264958,
+          0.042735042735042736
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.6597546935081482,
+        "mean_cos_anchor_neg": 0.6152072548866272,
+        "mean_cos_para_neg": 0.8932995200157166,
+        "mean_diff_para_minus_neg": 0.04454745724797249,
+        "mean_diff_para_minus_neg_ci95": [
+          0.03892010450363159,
+          0.05028859153389931
+        ],
+        "frac_neg_pair_above_0.8": 0.03418803418803419,
+        "by_group": {
+          "hypothesis": {
+            "n": 302,
+            "triplet_acc_anchor": 0.8609271523178808,
+            "mean_cos_anchor_para": 0.6657614707946777,
+            "mean_cos_anchor_neg": 0.606206476688385
+          },
+          "premise": {
+            "n": 166,
+            "triplet_acc_anchor": 0.6265060240963856,
+            "mean_cos_anchor_para": 0.6488267183303833,
+            "mean_cos_anchor_neg": 0.6315820813179016
+          }
+        },
+        "model": "bge-small-zh",
+        "pooling": "mean",
+        "is_default_pooling": false
+      },
+      {
+        "system": "bge-base-zh",
+        "n": 468,
+        "triplet_acc_anchor": 0.8162393162393162,
+        "triplet_acc_anchor_ci95": [
+          0.7799145299145299,
+          0.8504273504273504
+        ],
+        "triplet_acc_para": 0.13247863247863248,
+        "triplet_acc_para_ci95": [
+          0.10256410256410256,
+          0.16452991452991453
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.6400936841964722,
+        "mean_cos_anchor_neg": 0.5585340261459351,
+        "mean_cos_para_neg": 0.8233412504196167,
+        "mean_diff_para_minus_neg": 0.08155964314937592,
+        "mean_diff_para_minus_neg_ci95": [
+          0.07364695519208908,
+          0.08954860270023346
+        ],
+        "frac_neg_pair_above_0.8": 0.017094017094017096,
+        "by_group": {
+          "hypothesis": {
+            "n": 302,
+            "triplet_acc_anchor": 0.8675496688741722,
+            "mean_cos_anchor_para": 0.649179995059967,
+            "mean_cos_anchor_neg": 0.5469343066215515
+          },
+          "premise": {
+            "n": 166,
+            "triplet_acc_anchor": 0.7228915662650602,
+            "mean_cos_anchor_para": 0.6235631108283997,
+            "mean_cos_anchor_neg": 0.5796371102333069
+          }
+        },
+        "model": "bge-base-zh",
+        "pooling": "cls",
+        "is_default_pooling": true
+      },
+      {
+        "system": "bge-base-zh-mean",
+        "n": 468,
+        "triplet_acc_anchor": 0.8183760683760684,
+        "triplet_acc_anchor_ci95": [
+          0.782051282051282,
+          0.8525641025641025
+        ],
+        "triplet_acc_para": 0.14102564102564102,
+        "triplet_acc_para_ci95": [
+          0.1111111111111111,
+          0.17307692307692307
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.6478446125984192,
+        "mean_cos_anchor_neg": 0.5710838437080383,
+        "mean_cos_para_neg": 0.8142874836921692,
+        "mean_diff_para_minus_neg": 0.07676072418689728,
+        "mean_diff_para_minus_neg_ci95": [
+          0.06914730370044708,
+          0.08437320590019226
+        ],
+        "frac_neg_pair_above_0.8": 0.019230769230769232,
+        "by_group": {
+          "hypothesis": {
+            "n": 302,
+            "triplet_acc_anchor": 0.8741721854304636,
+            "mean_cos_anchor_para": 0.6579113602638245,
+            "mean_cos_anchor_neg": 0.5618487596511841
+          },
+          "premise": {
+            "n": 166,
+            "triplet_acc_anchor": 0.7168674698795181,
+            "mean_cos_anchor_para": 0.6295301914215088,
+            "mean_cos_anchor_neg": 0.5878850817680359
+          }
+        },
+        "model": "bge-base-zh",
+        "pooling": "mean",
+        "is_default_pooling": false
+      },
+      {
+        "system": "multilingual-minilm-cls",
+        "n": 468,
+        "triplet_acc_anchor": 0.8012820512820513,
+        "triplet_acc_anchor_ci95": [
+          0.7649572649572649,
+          0.8376068376068376
+        ],
+        "triplet_acc_para": 0.17735042735042736,
+        "triplet_acc_para_ci95": [
+          0.14316239316239315,
+          0.21153846153846154
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.7661604881286621,
+        "mean_cos_anchor_neg": 0.7200274467468262,
+        "mean_cos_para_neg": 0.9004692435264587,
+        "mean_diff_para_minus_neg": 0.04613310843706131,
+        "mean_diff_para_minus_neg_ci95": [
+          0.04033111035823822,
+          0.052060194313526154
+        ],
+        "frac_neg_pair_above_0.8": 0.30128205128205127,
+        "by_group": {
+          "hypothesis": {
+            "n": 302,
+            "triplet_acc_anchor": 0.8245033112582781,
+            "mean_cos_anchor_para": 0.7689412832260132,
+            "mean_cos_anchor_neg": 0.709239661693573
+          },
+          "premise": {
+            "n": 166,
+            "triplet_acc_anchor": 0.7590361445783133,
+            "mean_cos_anchor_para": 0.761101484298706,
+            "mean_cos_anchor_neg": 0.7396533489227295
+          }
+        },
+        "model": "multilingual-minilm",
+        "pooling": "cls",
+        "is_default_pooling": false
+      },
+      {
+        "system": "multilingual-minilm",
+        "n": 468,
+        "triplet_acc_anchor": 0.7970085470085471,
+        "triplet_acc_anchor_ci95": [
+          0.7585470085470085,
+          0.8333333333333334
+        ],
+        "triplet_acc_para": 0.36752136752136755,
+        "triplet_acc_para_ci95": [
+          0.3247863247863248,
+          0.41025641025641024
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.5919286012649536,
+        "mean_cos_anchor_neg": 0.4457283914089203,
+        "mean_cos_para_neg": 0.7078108787536621,
+        "mean_diff_para_minus_neg": 0.1462002843618393,
+        "mean_diff_para_minus_neg_ci95": [
+          0.13071361184120178,
+          0.1612839549779892
+        ],
+        "frac_neg_pair_above_0.8": 0.03205128205128205,
+        "by_group": {
+          "hypothesis": {
+            "n": 302,
+            "triplet_acc_anchor": 0.8443708609271523,
+            "mean_cos_anchor_para": 0.6061666011810303,
+            "mean_cos_anchor_neg": 0.4221990406513214
+          },
+          "premise": {
+            "n": 166,
+            "triplet_acc_anchor": 0.7108433734939759,
+            "mean_cos_anchor_para": 0.5660259127616882,
+            "mean_cos_anchor_neg": 0.4885348081588745
+          }
+        },
+        "model": "multilingual-minilm",
+        "pooling": "mean",
+        "is_default_pooling": true
+      },
+      {
+        "system": "multilingual-e5-small-cls",
+        "n": 468,
+        "triplet_acc_anchor": 0.6431623931623932,
+        "triplet_acc_anchor_ci95": [
+          0.5982905982905983,
+          0.6858974358974359
+        ],
+        "triplet_acc_para": 0.01282051282051282,
+        "triplet_acc_para_ci95": [
+          0.004273504273504274,
+          0.023504273504273504
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.9573022723197937,
+        "mean_cos_anchor_neg": 0.95599365234375,
+        "mean_cos_para_neg": 0.995078980922699,
+        "mean_diff_para_minus_neg": 0.0013085724785923958,
+        "mean_diff_para_minus_neg_ci95": [
+          0.0009861295111477375,
+          0.0016306022880598903
+        ],
+        "frac_neg_pair_above_0.8": 1.0,
+        "by_group": {
+          "hypothesis": {
+            "n": 302,
+            "triplet_acc_anchor": 0.6589403973509934,
+            "mean_cos_anchor_para": 0.957584798336029,
+            "mean_cos_anchor_neg": 0.9558695554733276
+          },
+          "premise": {
+            "n": 166,
+            "triplet_acc_anchor": 0.6144578313253012,
+            "mean_cos_anchor_para": 0.9567882418632507,
+            "mean_cos_anchor_neg": 0.9562196135520935
+          }
+        },
+        "model": "multilingual-e5-small",
+        "pooling": "cls",
+        "is_default_pooling": false
+      },
+      {
+        "system": "multilingual-e5-small",
+        "n": 468,
+        "triplet_acc_anchor": 0.7350427350427351,
+        "triplet_acc_anchor_ci95": [
+          0.6944444444444444,
+          0.7756410256410257
+        ],
+        "triplet_acc_para": 0.017094017094017096,
+        "triplet_acc_para_ci95": [
+          0.00641025641025641,
+          0.029914529914529916
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.912667453289032,
+        "mean_cos_anchor_neg": 0.9061017036437988,
+        "mean_cos_para_neg": 0.9798231720924377,
+        "mean_diff_para_minus_neg": 0.006565721705555916,
+        "mean_diff_para_minus_neg_ci95": [
+          0.005545581690967083,
+          0.007607900537550449
+        ],
+        "frac_neg_pair_above_0.8": 1.0,
+        "by_group": {
+          "hypothesis": {
+            "n": 302,
+            "triplet_acc_anchor": 0.8013245033112583,
+            "mean_cos_anchor_para": 0.9134802222251892,
+            "mean_cos_anchor_neg": 0.904994010925293
+          },
+          "premise": {
+            "n": 166,
+            "triplet_acc_anchor": 0.6144578313253012,
+            "mean_cos_anchor_para": 0.9111887216567993,
+            "mean_cos_anchor_neg": 0.90811687707901
+          }
+        },
+        "model": "multilingual-e5-small",
+        "pooling": "mean",
+        "is_default_pooling": true
+      }
+    ],
+    "en_jina_negation_test": [
+      {
+        "system": "multilingual-minilm-cls",
+        "n": 500,
+        "triplet_acc_anchor": 0.942,
+        "triplet_acc_anchor_ci95": [
+          0.92,
+          0.962
+        ],
+        "triplet_acc_para": 0.404,
+        "triplet_acc_para_ci95": [
+          0.362,
+          0.448
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.7231043577194214,
+        "mean_cos_anchor_neg": 0.5862733125686646,
+        "mean_cos_para_neg": 0.7680297493934631,
+        "mean_diff_para_minus_neg": 0.13683106005191803,
+        "mean_diff_para_minus_neg_ci95": [
+          0.12709957361221313,
+          0.14676792919635773
+        ],
+        "frac_neg_pair_above_0.8": 0.1,
+        "by_group": {
+          "en": {
+            "n": 500,
+            "triplet_acc_anchor": 0.942,
+            "mean_cos_anchor_para": 0.7231043577194214,
+            "mean_cos_anchor_neg": 0.5862733125686646
+          }
+        },
+        "model": "multilingual-minilm",
+        "pooling": "cls",
+        "is_default_pooling": false
+      },
+      {
+        "system": "multilingual-minilm",
+        "n": 500,
+        "triplet_acc_anchor": 0.946,
+        "triplet_acc_anchor_ci95": [
+          0.926,
+          0.964
+        ],
+        "triplet_acc_para": 0.616,
+        "triplet_acc_para_ci95": [
+          0.574,
+          0.658
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.7165456414222717,
+        "mean_cos_anchor_neg": 0.5181381702423096,
+        "mean_cos_para_neg": 0.6665177345275879,
+        "mean_diff_para_minus_neg": 0.19840750098228455,
+        "mean_diff_para_minus_neg_ci95": [
+          0.18660038709640503,
+          0.2102113962173462
+        ],
+        "frac_neg_pair_above_0.8": 0.054,
+        "by_group": {
+          "en": {
+            "n": 500,
+            "triplet_acc_anchor": 0.946,
+            "mean_cos_anchor_para": 0.7165456414222717,
+            "mean_cos_anchor_neg": 0.5181381702423096
+          }
+        },
+        "model": "multilingual-minilm",
+        "pooling": "mean",
+        "is_default_pooling": true
+      },
+      {
+        "system": "multilingual-e5-small-cls",
+        "n": 500,
+        "triplet_acc_anchor": 0.812,
+        "triplet_acc_anchor_ci95": [
+          0.778,
+          0.846
+        ],
+        "triplet_acc_para": 0.124,
+        "triplet_acc_para_ci95": [
+          0.096,
+          0.154
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.9439395070075989,
+        "mean_cos_anchor_neg": 0.9344566464424133,
+        "mean_cos_para_neg": 0.9777460694313049,
+        "mean_diff_para_minus_neg": 0.009482881985604763,
+        "mean_diff_para_minus_neg_ci95": [
+          0.008192460983991623,
+          0.010807909071445465
+        ],
+        "frac_neg_pair_above_0.8": 1.0,
+        "by_group": {
+          "en": {
+            "n": 500,
+            "triplet_acc_anchor": 0.812,
+            "mean_cos_anchor_para": 0.9439395070075989,
+            "mean_cos_anchor_neg": 0.9344566464424133
+          }
+        },
+        "model": "multilingual-e5-small",
+        "pooling": "cls",
+        "is_default_pooling": false
+      },
+      {
+        "system": "multilingual-e5-small",
+        "n": 500,
+        "triplet_acc_anchor": 0.956,
+        "triplet_acc_anchor_ci95": [
+          0.938,
+          0.974
+        ],
+        "triplet_acc_para": 0.166,
+        "triplet_acc_para_ci95": [
+          0.134,
+          0.2
+        ],
+        "ties_anchor": 0,
+        "mean_cos_anchor_para": 0.878449559211731,
+        "mean_cos_anchor_neg": 0.8392868041992188,
+        "mean_cos_para_neg": 0.9329054355621338,
+        "mean_diff_para_minus_neg": 0.03916278854012489,
+        "mean_diff_para_minus_neg_ci95": [
+          0.03668105602264404,
+          0.041628025472164154
+        ],
+        "frac_neg_pair_above_0.8": 0.76,
+        "by_group": {
+          "en": {
+            "n": 500,
+            "triplet_acc_anchor": 0.956,
+            "mean_cos_anchor_para": 0.878449559211731,
+            "mean_cos_anchor_neg": 0.8392868041992188
+          }
+        },
+        "model": "multilingual-e5-small",
+        "pooling": "mean",
+        "is_default_pooling": true
+      }
+    ],
+    "zh_templates_negquery": [
+      {
+        "system": "bge-small-zh",
+        "n": 118,
+        "query_A__correct_P__distractor_negA": {
+          "acc": 0.7288135593220338,
+          "ci95": [
+            0.6440677966101694,
+            0.8050847457627118
+          ],
+          "mean_sim_correct": 0.9163033366203308,
+          "mean_sim_distractor": 0.8766641616821289
+        },
+        "query_A__correct_P__distractor_negP": {
+          "acc": 0.9745762711864406,
+          "ci95": [
+            0.940677966101695,
+            1.0
+          ],
+          "mean_sim_correct": 0.9163033366203308,
+          "mean_sim_distractor": 0.8219261765480042
+        },
+        "query_P__correct_A__distractor_negA": {
+          "acc": 0.940677966101695,
+          "ci95": [
+            0.8898305084745762,
+            0.9830508474576272
+          ],
+          "mean_sim_correct": 0.9163033366203308,
+          "mean_sim_distractor": 0.8131951093673706
+        },
+        "query_negA__correct_negP__distractor_P": {
+          "acc": 0.940677966101695,
+          "ci95": [
+            0.8983050847457628,
+            0.9830508474576272
+          ],
+          "mean_sim_correct": 0.9031587839126587,
+          "mean_sim_distractor": 0.8131951093673706
+        },
+        "query_negA__correct_negP__distractor_A": {
+          "acc": 0.711864406779661,
+          "ci95": [
+            0.6271186440677966,
+            0.788135593220339
+          ],
+          "mean_sim_correct": 0.9031587839126587,
+          "mean_sim_distractor": 0.8766641616821289
+        },
+        "query_negP__correct_negA__distractor_A": {
+          "acc": 0.9661016949152542,
+          "ci95": [
+            0.9322033898305084,
+            0.9915254237288136
+          ],
+          "mean_sim_correct": 0.9031587839126587,
+          "mean_sim_distractor": 0.8219261765480042
+        }
+      },
+      {
+        "system": "bge-small-zh-mean",
+        "n": 118,
+        "query_A__correct_P__distractor_negA": {
+          "acc": 0.7372881355932204,
+          "ci95": [
+            0.652542372881356,
+            0.8135593220338984
+          ],
+          "mean_sim_correct": 0.9014054536819458,
+          "mean_sim_distractor": 0.8589215874671936
+        },
+        "query_A__correct_P__distractor_negP": {
+          "acc": 0.9661016949152542,
+          "ci95": [
+            0.9322033898305084,
+            0.9915254237288136
+          ],
+          "mean_sim_correct": 0.9014054536819458,
+          "mean_sim_distractor": 0.7926141023635864
+        },
+        "query_P__correct_A__distractor_negA": {
+          "acc": 0.940677966101695,
+          "ci95": [
+            0.8898305084745762,
+            0.9830508474576272
+          ],
+          "mean_sim_correct": 0.9014054536819458,
+          "mean_sim_distractor": 0.7865180969238281
+        },
+        "query_negA__correct_negP__distractor_P": {
+          "acc": 0.940677966101695,
+          "ci95": [
+            0.8983050847457628,
+            0.9830508474576272
+          ],
+          "mean_sim_correct": 0.8834599256515503,
+          "mean_sim_distractor": 0.7865180969238281
+        },
+        "query_negA__correct_negP__distractor_A": {
+          "acc": 0.6864406779661016,
+          "ci95": [
+            0.6016949152542372,
+            0.7711864406779662
+          ],
+          "mean_sim_correct": 0.8834599256515503,
+          "mean_sim_distractor": 0.8589215874671936
+        },
+        "query_negP__correct_negA__distractor_A": {
+          "acc": 0.9491525423728814,
+          "ci95": [
+            0.9067796610169492,
+            0.9830508474576272
+          ],
+          "mean_sim_correct": 0.8834599256515503,
+          "mean_sim_distractor": 0.7926141023635864
+        }
+      },
+      {
+        "system": "bge-base-zh",
+        "n": 118,
+        "query_A__correct_P__distractor_negA": {
+          "acc": 0.9576271186440678,
+          "ci95": [
+            0.9152542372881356,
+            0.9915254237288136
+          ],
+          "mean_sim_correct": 0.9373765587806702,
+          "mean_sim_distractor": 0.7980942726135254
+        },
+        "query_A__correct_P__distractor_negP": {
+          "acc": 0.9915254237288136,
+          "ci95": [
+            0.9745762711864406,
+            1.0
+          ],
+          "mean_sim_correct": 0.9373765587806702,
+          "mean_sim_distractor": 0.7773662209510803
+        },
+        "query_P__correct_A__distractor_negA": {
+          "acc": 0.9745762711864406,
+          "ci95": [
+            0.940677966101695,
+            1.0
+          ],
+          "mean_sim_correct": 0.9373765587806702,
+          "mean_sim_distractor": 0.7618764638900757
+        },
+        "query_negA__correct_negP__distractor_P": {
+          "acc": 0.9915254237288136,
+          "ci95": [
+            0.9745762711864406,
+            1.0
+          ],
+          "mean_sim_correct": 0.9244362711906433,
+          "mean_sim_distractor": 0.7618764638900757
+        },
+        "query_negA__correct_negP__distractor_A": {
+          "acc": 0.9576271186440678,
+          "ci95": [
+            0.9152542372881356,
+            0.9915254237288136
+          ],
+          "mean_sim_correct": 0.9244362711906433,
+          "mean_sim_distractor": 0.7980942726135254
+        },
+        "query_negP__correct_negA__distractor_A": {
+          "acc": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean_sim_correct": 0.9244362711906433,
+          "mean_sim_distractor": 0.7773662209510803
+        }
+      },
+      {
+        "system": "bge-base-zh-mean",
+        "n": 118,
+        "query_A__correct_P__distractor_negA": {
+          "acc": 0.9491525423728814,
+          "ci95": [
+            0.9067796610169492,
+            0.9830508474576272
+          ],
+          "mean_sim_correct": 0.9309181571006775,
+          "mean_sim_distractor": 0.7899830341339111
+        },
+        "query_A__correct_P__distractor_negP": {
+          "acc": 0.9915254237288136,
+          "ci95": [
+            0.9745762711864406,
+            1.0
+          ],
+          "mean_sim_correct": 0.9309181571006775,
+          "mean_sim_distractor": 0.7641556859016418
+        },
+        "query_P__correct_A__distractor_negA": {
+          "acc": 0.9830508474576272,
+          "ci95": [
+            0.9576271186440678,
+            1.0
+          ],
+          "mean_sim_correct": 0.9309181571006775,
+          "mean_sim_distractor": 0.7517396211624146
+        },
+        "query_negA__correct_negP__distractor_P": {
+          "acc": 0.9745762711864406,
+          "ci95": [
+            0.940677966101695,
+            1.0
+          ],
+          "mean_sim_correct": 0.9162771701812744,
+          "mean_sim_distractor": 0.7517396211624146
+        },
+        "query_negA__correct_negP__distractor_A": {
+          "acc": 0.9491525423728814,
+          "ci95": [
+            0.9067796610169492,
+            0.9830508474576272
+          ],
+          "mean_sim_correct": 0.9162771701812744,
+          "mean_sim_distractor": 0.7899830341339111
+        },
+        "query_negP__correct_negA__distractor_A": {
+          "acc": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean_sim_correct": 0.9162771701812744,
+          "mean_sim_distractor": 0.7641556859016418
+        }
+      },
+      {
+        "system": "multilingual-minilm-cls",
+        "n": 118,
+        "query_A__correct_P__distractor_negA": {
+          "acc": 0.923728813559322,
+          "ci95": [
+            0.8728813559322034,
+            0.9661016949152542
+          ],
+          "mean_sim_correct": 0.9552306532859802,
+          "mean_sim_distractor": 0.82572340965271
+        },
+        "query_A__correct_P__distractor_negP": {
+          "acc": 0.9830508474576272,
+          "ci95": [
+            0.9576271186440678,
+            1.0
+          ],
+          "mean_sim_correct": 0.9552306532859802,
+          "mean_sim_distractor": 0.8265562653541565
+        },
+        "query_P__correct_A__distractor_negA": {
+          "acc": 0.9661016949152542,
+          "ci95": [
+            0.9322033898305084,
+            0.9915254237288136
+          ],
+          "mean_sim_correct": 0.9552306532859802,
+          "mean_sim_distractor": 0.809977114200592
+        },
+        "query_negA__correct_negP__distractor_P": {
+          "acc": 0.9830508474576272,
+          "ci95": [
+            0.9576271186440678,
+            1.0
+          ],
+          "mean_sim_correct": 0.952307403087616,
+          "mean_sim_distractor": 0.809977114200592
+        },
+        "query_negA__correct_negP__distractor_A": {
+          "acc": 0.9661016949152542,
+          "ci95": [
+            0.9322033898305084,
+            0.9915254237288136
+          ],
+          "mean_sim_correct": 0.952307403087616,
+          "mean_sim_distractor": 0.82572340965271
+        },
+        "query_negP__correct_negA__distractor_A": {
+          "acc": 0.9745762711864406,
+          "ci95": [
+            0.940677966101695,
+            1.0
+          ],
+          "mean_sim_correct": 0.952307403087616,
+          "mean_sim_distractor": 0.8265562653541565
+        }
+      },
+      {
+        "system": "multilingual-minilm",
+        "n": 118,
+        "query_A__correct_P__distractor_negA": {
+          "acc": 0.9661016949152542,
+          "ci95": [
+            0.9322033898305084,
+            0.9915254237288136
+          ],
+          "mean_sim_correct": 0.9238799214363098,
+          "mean_sim_distractor": 0.6152094602584839
+        },
+        "query_A__correct_P__distractor_negP": {
+          "acc": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean_sim_correct": 0.9238799214363098,
+          "mean_sim_distractor": 0.6003369688987732
+        },
+        "query_P__correct_A__distractor_negA": {
+          "acc": 0.9661016949152542,
+          "ci95": [
+            0.9322033898305084,
+            0.9915254237288136
+          ],
+          "mean_sim_correct": 0.9238799214363098,
+          "mean_sim_distractor": 0.5790367722511292
+        },
+        "query_negA__correct_negP__distractor_P": {
+          "acc": 0.9915254237288136,
+          "ci95": [
+            0.9745762711864406,
+            1.0
+          ],
+          "mean_sim_correct": 0.918195366859436,
+          "mean_sim_distractor": 0.5790367722511292
+        },
+        "query_negA__correct_negP__distractor_A": {
+          "acc": 0.9830508474576272,
+          "ci95": [
+            0.9576271186440678,
+            1.0
+          ],
+          "mean_sim_correct": 0.918195366859436,
+          "mean_sim_distractor": 0.6152094602584839
+        },
+        "query_negP__correct_negA__distractor_A": {
+          "acc": 0.9915254237288136,
+          "ci95": [
+            0.9745762711864406,
+            1.0
+          ],
+          "mean_sim_correct": 0.918195366859436,
+          "mean_sim_distractor": 0.6003369688987732
+        }
+      },
+      {
+        "system": "multilingual-e5-small-cls",
+        "n": 118,
+        "query_A__correct_P__distractor_negA": {
+          "acc": 0.4322033898305085,
+          "ci95": [
+            0.3474576271186441,
+            0.5254237288135594
+          ],
+          "mean_sim_correct": 0.9885960221290588,
+          "mean_sim_distractor": 0.9913186430931091
+        },
+        "query_A__correct_P__distractor_negP": {
+          "acc": 0.9322033898305084,
+          "ci95": [
+            0.8813559322033898,
+            0.9745762711864406
+          ],
+          "mean_sim_correct": 0.9885960221290588,
+          "mean_sim_distractor": 0.9840863347053528
+        },
+        "query_P__correct_A__distractor_negA": {
+          "acc": 0.9152542372881356,
+          "ci95": [
+            0.864406779661017,
+            0.9576271186440678
+          ],
+          "mean_sim_correct": 0.9885960221290588,
+          "mean_sim_distractor": 0.9832890033721924
+        },
+        "query_negA__correct_negP__distractor_P": {
+          "acc": 0.9491525423728814,
+          "ci95": [
+            0.9067796610169492,
+            0.9830508474576272
+          ],
+          "mean_sim_correct": 0.989128828048706,
+          "mean_sim_distractor": 0.9832890033721924
+        },
+        "query_negA__correct_negP__distractor_A": {
+          "acc": 0.4152542372881356,
+          "ci95": [
+            0.3305084745762712,
+            0.5084745762711864
+          ],
+          "mean_sim_correct": 0.989128828048706,
+          "mean_sim_distractor": 0.9913186430931091
+        },
+        "query_negP__correct_negA__distractor_A": {
+          "acc": 0.9322033898305084,
+          "ci95": [
+            0.8813559322033898,
+            0.9745762711864406
+          ],
+          "mean_sim_correct": 0.989128828048706,
+          "mean_sim_distractor": 0.9840863347053528
+        }
+      },
+      {
+        "system": "multilingual-e5-small",
+        "n": 118,
+        "query_A__correct_P__distractor_negA": {
+          "acc": 0.7288135593220338,
+          "ci95": [
+            0.652542372881356,
+            0.8050847457627118
+          ],
+          "mean_sim_correct": 0.9725726246833801,
+          "mean_sim_distractor": 0.9627323746681213
+        },
+        "query_A__correct_P__distractor_negP": {
+          "acc": 0.940677966101695,
+          "ci95": [
+            0.8983050847457628,
+            0.9830508474576272
+          ],
+          "mean_sim_correct": 0.9725726246833801,
+          "mean_sim_distractor": 0.9492526650428772
+        },
+        "query_P__correct_A__distractor_negA": {
+          "acc": 0.940677966101695,
+          "ci95": [
+            0.8983050847457628,
+            0.9830508474576272
+          ],
+          "mean_sim_correct": 0.9725726246833801,
+          "mean_sim_distractor": 0.9469429850578308
+        },
+        "query_negA__correct_negP__distractor_P": {
+          "acc": 0.9661016949152542,
+          "ci95": [
+            0.9322033898305084,
+            0.9915254237288136
+          ],
+          "mean_sim_correct": 0.976460874080658,
+          "mean_sim_distractor": 0.9469429850578308
+        },
+        "query_negA__correct_negP__distractor_A": {
+          "acc": 0.7711864406779662,
+          "ci95": [
+            0.6949152542372882,
+            0.847457627118644
+          ],
+          "mean_sim_correct": 0.976460874080658,
+          "mean_sim_distractor": 0.9627323746681213
+        },
+        "query_negP__correct_negA__distractor_A": {
+          "acc": 0.9491525423728814,
+          "ci95": [
+            0.9067796610169492,
+            0.9830508474576272
+          ],
+          "mean_sim_correct": 0.976460874080658,
+          "mean_sim_distractor": 0.9492526650428772
+        }
+      }
+    ]
+  },
+  "pooling_agreement": {
+    "zh_templates": {
+      "bge-small-zh": {
+        "n_texts": 354,
+        "mean_cos_cls_vs_mean": 0.9053484201431274
+      },
+      "bge-base-zh": {
+        "n_texts": 354,
+        "mean_cos_cls_vs_mean": 0.8486381769180298
+      },
+      "multilingual-minilm": {
+        "n_texts": 354,
+        "mean_cos_cls_vs_mean": 0.711916446685791
+      },
+      "multilingual-e5-small": {
+        "n_texts": 354,
+        "mean_cos_cls_vs_mean": 0.9034883975982666
+      }
+    },
+    "zh_negminpairs_reviewed": {
+      "bge-small-zh": {
+        "n_texts": 307,
+        "mean_cos_cls_vs_mean": 0.8920155167579651
+      },
+      "bge-base-zh": {
+        "n_texts": 307,
+        "mean_cos_cls_vs_mean": 0.8219406604766846
+      },
+      "multilingual-minilm": {
+        "n_texts": 307,
+        "mean_cos_cls_vs_mean": 0.6949202418327332
+      },
+      "multilingual-e5-small": {
+        "n_texts": 307,
+        "mean_cos_cls_vs_mean": 0.9066376090049744
+      }
+    },
+    "zh_negminpairs_all_candidates": {
+      "bge-small-zh": {
+        "n_texts": 1305,
+        "mean_cos_cls_vs_mean": 0.891342282295227
+      },
+      "bge-base-zh": {
+        "n_texts": 1305,
+        "mean_cos_cls_vs_mean": 0.8208566904067993
+      },
+      "multilingual-minilm": {
+        "n_texts": 1305,
+        "mean_cos_cls_vs_mean": 0.6691591739654541
+      },
+      "multilingual-e5-small": {
+        "n_texts": 1305,
+        "mean_cos_cls_vs_mean": 0.9054571390151978
+      }
+    },
+    "en_jina_negation_test": {
+      "multilingual-minilm": {
+        "n_texts": 1458,
+        "mean_cos_cls_vs_mean": 0.8075295090675354
+      },
+      "multilingual-e5-small": {
+        "n_texts": 1458,
+        "mean_cos_cls_vs_mean": 0.8893426656723022
+      }
+    }
+  },
+  "previous_checks": [
+    {
+      "dataset": "zh_templates",
+      "system": "bge-small-zh",
+      "previous_acc_anchor": 0.7288135593220338,
+      "rerun_acc_anchor": 0.7288135593220338,
+      "previous_acc_para": 0.940677966101695,
+      "rerun_acc_para": 0.940677966101695,
+      "match": true
+    },
+    {
+      "dataset": "zh_templates",
+      "system": "bge-base-zh",
+      "previous_acc_anchor": 0.9576271186440678,
+      "rerun_acc_anchor": 0.9576271186440678,
+      "previous_acc_para": 0.9745762711864406,
+      "rerun_acc_para": 0.9745762711864406,
+      "match": true
+    },
+    {
+      "dataset": "zh_templates",
+      "system": "multilingual-e5-small",
+      "previous_acc_anchor": 0.7288135593220338,
+      "rerun_acc_anchor": 0.7288135593220338,
+      "previous_acc_para": 0.940677966101695,
+      "rerun_acc_para": 0.940677966101695,
+      "match": true
+    },
+    {
+      "dataset": "zh_templates",
+      "system": "multilingual-minilm",
+      "previous_acc_anchor": 0.9661016949152542,
+      "rerun_acc_anchor": 0.9661016949152542,
+      "previous_acc_para": 0.9661016949152542,
+      "rerun_acc_para": 0.9661016949152542,
+      "match": true
+    },
+    {
+      "dataset": "zh_negminpairs_reviewed",
+      "system": "bge-small-zh",
+      "previous_acc_anchor": 0.8504672897196262,
+      "rerun_acc_anchor": 0.8504672897196262,
+      "previous_acc_para": 0.056074766355140186,
+      "rerun_acc_para": 0.056074766355140186,
+      "match": true
+    },
+    {
+      "dataset": "zh_negminpairs_reviewed",
+      "system": "bge-base-zh",
+      "previous_acc_anchor": 0.9345794392523364,
+      "rerun_acc_anchor": 0.9345794392523364,
+      "previous_acc_para": 0.2523364485981308,
+      "rerun_acc_para": 0.2523364485981308,
+      "match": true
+    },
+    {
+      "dataset": "zh_negminpairs_reviewed",
+      "system": "multilingual-e5-small",
+      "previous_acc_anchor": 0.8317757009345794,
+      "rerun_acc_anchor": 0.8317757009345794,
+      "previous_acc_para": 0.037383177570093455,
+      "rerun_acc_para": 0.037383177570093455,
+      "match": true
+    },
+    {
+      "dataset": "zh_negminpairs_reviewed",
+      "system": "multilingual-minilm",
+      "previous_acc_anchor": 0.8691588785046729,
+      "rerun_acc_anchor": 0.8691588785046729,
+      "previous_acc_para": 0.616822429906542,
+      "rerun_acc_para": 0.616822429906542,
+      "match": true
+    },
+    {
+      "dataset": "zh_negminpairs_all_candidates",
+      "system": "bge-small-zh",
+      "previous_acc_anchor": 0.7735042735042735,
+      "rerun_acc_anchor": 0.7735042735042735,
+      "previous_acc_para": 0.03205128205128205,
+      "rerun_acc_para": 0.03205128205128205,
+      "match": true
+    },
+    {
+      "dataset": "zh_negminpairs_all_candidates",
+      "system": "bge-base-zh",
+      "previous_acc_anchor": 0.8162393162393162,
+      "rerun_acc_anchor": 0.8162393162393162,
+      "previous_acc_para": 0.13247863247863248,
+      "rerun_acc_para": 0.13247863247863248,
+      "match": true
+    },
+    {
+      "dataset": "zh_negminpairs_all_candidates",
+      "system": "multilingual-e5-small",
+      "previous_acc_anchor": 0.7350427350427351,
+      "rerun_acc_anchor": 0.7350427350427351,
+      "previous_acc_para": 0.017094017094017096,
+      "rerun_acc_para": 0.017094017094017096,
+      "match": true
+    },
+    {
+      "dataset": "zh_negminpairs_all_candidates",
+      "system": "multilingual-minilm",
+      "previous_acc_anchor": 0.7970085470085471,
+      "rerun_acc_anchor": 0.7970085470085471,
+      "previous_acc_para": 0.36752136752136755,
+      "rerun_acc_para": 0.36752136752136755,
+      "match": true
+    },
+    {
+      "dataset": "en_jina_negation_test",
+      "system": "multilingual-e5-small",
+      "previous_acc_anchor": 0.956,
+      "rerun_acc_anchor": 0.956,
+      "previous_acc_para": 0.166,
+      "rerun_acc_para": 0.166,
+      "match": true
+    },
+    {
+      "dataset": "en_jina_negation_test",
+      "system": "multilingual-minilm",
+      "previous_acc_anchor": 0.946,
+      "rerun_acc_anchor": 0.946,
+      "previous_acc_para": 0.616,
+      "rerun_acc_para": 0.616,
+      "match": true
+    }
+  ],
+  "paired_comparisons": {
+    "zh_templates": {
+      "bge-small-zh": {
+        "default_pooling": "cls",
+        "alt": "bge-small-zh-mean",
+        "acc_anchor": {
+          "diff": 0.00847457627118644,
+          "ci95": [
+            -0.025423728813559324,
+            0.05084745762711865
+          ],
+          "p_boot": 0.8201179882011799
+        },
+        "acc_para": {
+          "diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_boot": 1.0
+        }
+      },
+      "bge-base-zh": {
+        "default_pooling": "cls",
+        "alt": "bge-base-zh-mean",
+        "acc_anchor": {
+          "diff": -0.00847457627118644,
+          "ci95": [
+            -0.025423728813559324,
+            0.0
+          ],
+          "p_boot": 0.6296370362963704
+        },
+        "acc_para": {
+          "diff": 0.00847457627118644,
+          "ci95": [
+            0.0,
+            0.025423728813559324
+          ],
+          "p_boot": 0.6371362863713629
+        }
+      },
+      "multilingual-minilm": {
+        "default_pooling": "mean",
+        "alt": "multilingual-minilm-cls",
+        "acc_anchor": {
+          "diff": -0.0423728813559322,
+          "ci95": [
+            -0.0847457627118644,
+            -0.00847457627118644
+          ],
+          "p_boot": 0.033396660333966606
+        },
+        "acc_para": {
+          "diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_boot": 1.0
+        }
+      },
+      "multilingual-e5-small": {
+        "default_pooling": "mean",
+        "alt": "multilingual-e5-small-cls",
+        "acc_anchor": {
+          "diff": -0.2966101694915254,
+          "ci95": [
+            -0.3813559322033898,
+            -0.211864406779661
+          ],
+          "p_boot": 9.999000099990002e-05
+        },
+        "acc_para": {
+          "diff": -0.025423728813559324,
+          "ci95": [
+            -0.059322033898305086,
+            0.0
+          ],
+          "p_boot": 0.13288671132886712
+        }
+      }
+    },
+    "zh_negminpairs_reviewed": {
+      "bge-small-zh": {
+        "default_pooling": "cls",
+        "alt": "bge-small-zh-mean",
+        "acc_anchor": {
+          "diff": -0.009345794392523364,
+          "ci95": [
+            -0.028037383177570093,
+            0.0
+          ],
+          "p_boot": 0.6371362863713629
+        },
+        "acc_para": {
+          "diff": -0.037383177570093455,
+          "ci95": [
+            -0.07476635514018691,
+            -0.009345794392523364
+          ],
+          "p_boot": 0.0685931406859314
+        }
+      },
+      "bge-base-zh": {
+        "default_pooling": "cls",
+        "alt": "bge-base-zh-mean",
+        "acc_anchor": {
+          "diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_boot": 1.0
+        },
+        "acc_para": {
+          "diff": 0.037383177570093455,
+          "ci95": [
+            0.0,
+            0.08411214953271028
+          ],
+          "p_boot": 0.1436856314368563
+        }
+      },
+      "multilingual-minilm": {
+        "default_pooling": "mean",
+        "alt": "multilingual-minilm-cls",
+        "acc_anchor": {
+          "diff": 0.009345794392523364,
+          "ci95": [
+            -0.037383177570093455,
+            0.056074766355140186
+          ],
+          "p_boot": 0.8507149285071492
+        },
+        "acc_para": {
+          "diff": -0.3364485981308411,
+          "ci95": [
+            -0.42990654205607476,
+            -0.24299065420560748
+          ],
+          "p_boot": 9.999000099990002e-05
+        }
+      },
+      "multilingual-e5-small": {
+        "default_pooling": "mean",
+        "alt": "multilingual-e5-small-cls",
+        "acc_anchor": {
+          "diff": -0.205607476635514,
+          "ci95": [
+            -0.29906542056074764,
+            -0.12149532710280374
+          ],
+          "p_boot": 9.999000099990002e-05
+        },
+        "acc_para": {
+          "diff": -0.028037383177570093,
+          "ci95": [
+            -0.06542056074766354,
+            0.0
+          ],
+          "p_boot": 0.12788721127887212
+        }
+      }
+    },
+    "zh_negminpairs_all_candidates": {
+      "bge-small-zh": {
+        "default_pooling": "cls",
+        "alt": "bge-small-zh-mean",
+        "acc_anchor": {
+          "diff": 0.004273504273504274,
+          "ci95": [
+            -0.014957264957264958,
+            0.023504273504273504
+          ],
+          "p_boot": 0.7322267773222678
+        },
+        "acc_para": {
+          "diff": -0.004273504273504274,
+          "ci95": [
+            -0.014957264957264958,
+            0.00641025641025641
+          ],
+          "p_boot": 0.5261473852614739
+        }
+      },
+      "bge-base-zh": {
+        "default_pooling": "cls",
+        "alt": "bge-base-zh-mean",
+        "acc_anchor": {
+          "diff": 0.002136752136752137,
+          "ci95": [
+            -0.010683760683760684,
+            0.017094017094017096
+          ],
+          "p_boot": 0.8740125987401259
+        },
+        "acc_para": {
+          "diff": 0.008547008547008548,
+          "ci95": [
+            -0.008547008547008548,
+            0.02564102564102564
+          ],
+          "p_boot": 0.3775622437756224
+        }
+      },
+      "multilingual-minilm": {
+        "default_pooling": "mean",
+        "alt": "multilingual-minilm-cls",
+        "acc_anchor": {
+          "diff": 0.004273504273504274,
+          "ci95": [
+            -0.027777777777777776,
+            0.03632478632478633
+          ],
+          "p_boot": 0.8436156384361564
+        },
+        "acc_para": {
+          "diff": -0.19017094017094016,
+          "ci95": [
+            -0.22863247863247863,
+            -0.15384615384615385
+          ],
+          "p_boot": 9.999000099990002e-05
+        }
+      },
+      "multilingual-e5-small": {
+        "default_pooling": "mean",
+        "alt": "multilingual-e5-small-cls",
+        "acc_anchor": {
+          "diff": -0.09188034188034189,
+          "ci95": [
+            -0.13247863247863248,
+            -0.049145299145299144
+          ],
+          "p_boot": 9.999000099990002e-05
+        },
+        "acc_para": {
+          "diff": -0.004273504273504274,
+          "ci95": [
+            -0.014957264957264958,
+            0.00641025641025641
+          ],
+          "p_boot": 0.5282471752824718
+        }
+      }
+    },
+    "en_jina_negation_test": {
+      "multilingual-minilm": {
+        "default_pooling": "mean",
+        "alt": "multilingual-minilm-cls",
+        "acc_anchor": {
+          "diff": -0.004,
+          "ci95": [
+            -0.02,
+            0.012
+          ],
+          "p_boot": 0.7265273472652735
+        },
+        "acc_para": {
+          "diff": -0.212,
+          "ci95": [
+            -0.25,
+            -0.174
+          ],
+          "p_boot": 9.999000099990002e-05
+        }
+      },
+      "multilingual-e5-small": {
+        "default_pooling": "mean",
+        "alt": "multilingual-e5-small-cls",
+        "acc_anchor": {
+          "diff": -0.144,
+          "ci95": [
+            -0.178,
+            -0.11
+          ],
+          "p_boot": 9.999000099990002e-05
+        },
+        "acc_para": {
+          "diff": -0.042,
+          "ci95": [
+            -0.07,
+            -0.014
+          ],
+          "p_boot": 0.004999500049995001
+        }
+      }
+    }
+  }
+}
