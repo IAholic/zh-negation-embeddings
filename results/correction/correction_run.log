@@ -1,0 +1,158 @@
+
+=== model bge-small-zh ===
+  check zh_templates: a=0.7288 p=0.9407 match=True
+  check zh_negminpairs_reviewed: a=0.8505 p=0.0561 match=True
+  [bge-small-zh] fit=zh_templates_pairs -> eval=zh_negminpairs_reviewed  baseline a=0.850 p=0.056 cos(a,p)=0.717 inbatchR@1=0.860
+    chosen add_neg λ=0.5: a=0.804 p=0.589 cos(a,p)=0.705 inbatchR@1=0.785 Δa=-0.047 Δp=+0.533
+    chosen bipolar λ=0.25: a=0.813 p=0.692 cos(a,p)=0.708 inbatchR@1=0.766 Δa=-0.037 Δp=+0.636
+    project_out: a=0.757 p=0.000 Δa=-0.093 Δp=-0.056
+  [bge-small-zh] fit=zh_templates_pairs -> eval=zh_templates  baseline a=0.729 p=0.941 cos(a,p)=0.916 inbatchR@1=1.000
+    chosen add_neg λ=0.5: a=0.958 p=0.949 cos(a,p)=0.908 inbatchR@1=0.949 Δa=+0.229 Δp=+0.008
+    chosen bipolar λ=0.25: a=0.958 p=0.949 cos(a,p)=0.915 inbatchR@1=0.949 Δa=+0.229 Δp=+0.008
+    project_out: a=0.322 p=0.949 Δa=-0.407 Δp=+0.008
+  [bge-small-zh] fit=zh_negminpairs_reviewed_pairs -> eval=zh_templates  baseline a=0.729 p=0.941 cos(a,p)=0.916 inbatchR@1=1.000
+    chosen add_neg λ=3.0: a=0.958 p=0.949 cos(a,p)=0.881 inbatchR@1=0.949 Δa=+0.229 Δp=+0.008
+    chosen bipolar λ=1.0: a=0.958 p=0.949 cos(a,p)=0.908 inbatchR@1=0.949 Δa=+0.229 Δp=+0.008
+    project_out: a=0.458 p=0.949 Δa=-0.271 Δp=+0.008
+  [bge-small-zh] fit=zh_negminpairs_reviewed_pairs -> eval=zh_negminpairs_reviewed  baseline a=0.850 p=0.056 cos(a,p)=0.717 inbatchR@1=0.860
+    chosen add_neg λ=3.0: a=0.794 p=0.804 cos(a,p)=0.631 inbatchR@1=0.701 Δa=-0.056 Δp=+0.748
+    chosen bipolar λ=1.0: a=0.794 p=0.804 cos(a,p)=0.636 inbatchR@1=0.710 Δa=-0.056 Δp=+0.748
+    project_out: a=0.738 p=0.000 Δa=-0.112 Δp=-0.056
+  [bge-small-zh] fit=zh_negminpairs_unreviewed_pairs -> eval=zh_negminpairs_reviewed  baseline a=0.850 p=0.056 cos(a,p)=0.717 inbatchR@1=0.860
+    chosen add_neg λ=3.0: a=0.794 p=0.813 cos(a,p)=0.632 inbatchR@1=0.701 Δa=-0.056 Δp=+0.757
+    chosen bipolar λ=1.0: a=0.794 p=0.813 cos(a,p)=0.636 inbatchR@1=0.701 Δa=-0.056 Δp=+0.757
+    project_out: a=0.748 p=0.000 Δa=-0.103 Δp=-0.056
+  [bge-small-zh] fit=zh_negminpairs_unreviewed_pairs -> eval=zh_templates  baseline a=0.729 p=0.941 cos(a,p)=0.916 inbatchR@1=1.000
+    chosen add_neg λ=3.0: a=0.949 p=0.949 cos(a,p)=0.881 inbatchR@1=0.949 Δa=+0.220 Δp=+0.008
+    chosen bipolar λ=1.0: a=0.958 p=0.949 cos(a,p)=0.908 inbatchR@1=0.949 Δa=+0.229 Δp=+0.008
+    project_out: a=0.424 p=0.932 Δa=-0.305 Δp=-0.008
+  reweight bge-small-zh...
+  [bge-small-zh] reweight w=1.0 eval=zh_templates: a=0.746 p=0.932 cos(a,p)=0.898 R@1=1.000
+  [bge-small-zh] reweight w=2.0 eval=zh_templates: a=0.771 p=0.958 cos(a,p)=0.897 R@1=1.000
+  [bge-small-zh] reweight w=3.0 eval=zh_templates: a=0.788 p=0.958 cos(a,p)=0.897 R@1=1.000
+  [bge-small-zh] reweight w=5.0 eval=zh_templates: a=0.839 p=0.958 cos(a,p)=0.896 R@1=1.000
+  [bge-small-zh] reweight w=8.0 eval=zh_templates: a=0.898 p=0.966 cos(a,p)=0.895 R@1=0.992
+  [bge-small-zh] reweight w=1.0 eval=zh_negminpairs_reviewed: a=0.850 p=0.019 cos(a,p)=0.702 R@1=0.860
+  [bge-small-zh] reweight w=2.0 eval=zh_negminpairs_reviewed: a=0.850 p=0.047 cos(a,p)=0.702 R@1=0.860
+  [bge-small-zh] reweight w=3.0 eval=zh_negminpairs_reviewed: a=0.850 p=0.084 cos(a,p)=0.701 R@1=0.860
+  [bge-small-zh] reweight w=5.0 eval=zh_negminpairs_reviewed: a=0.832 p=0.103 cos(a,p)=0.698 R@1=0.860
+  [bge-small-zh] reweight w=8.0 eval=zh_negminpairs_reviewed: a=0.822 p=0.131 cos(a,p)=0.695 R@1=0.850
+
+=== model bge-base-zh ===
+  check zh_templates: a=0.9576 p=0.9746 match=True
+  check zh_negminpairs_reviewed: a=0.9346 p=0.2523 match=True
+  [bge-base-zh] fit=zh_templates_pairs -> eval=zh_negminpairs_reviewed  baseline a=0.935 p=0.252 cos(a,p)=0.704 inbatchR@1=0.907
+    chosen add_neg λ=0.5: a=0.841 p=0.738 cos(a,p)=0.696 inbatchR@1=0.869 Δa=-0.093 Δp=+0.486
+    chosen bipolar λ=0.25: a=0.860 p=0.776 cos(a,p)=0.701 inbatchR@1=0.879 Δa=-0.075 Δp=+0.523
+    project_out: a=0.869 p=0.065 Δa=-0.065 Δp=-0.187
+  [bge-base-zh] fit=zh_templates_pairs -> eval=zh_templates  baseline a=0.958 p=0.975 cos(a,p)=0.937 inbatchR@1=1.000
+    chosen add_neg λ=0.5: a=0.975 p=0.949 cos(a,p)=0.930 inbatchR@1=0.983 Δa=+0.017 Δp=-0.025
+    chosen bipolar λ=0.25: a=0.975 p=0.949 cos(a,p)=0.936 inbatchR@1=0.958 Δa=+0.017 Δp=-0.025
+    project_out: a=0.864 p=0.975 Δa=-0.093 Δp=+0.000
+  [bge-base-zh] fit=zh_negminpairs_reviewed_pairs -> eval=zh_templates  baseline a=0.958 p=0.975 cos(a,p)=0.937 inbatchR@1=1.000
+    chosen add_neg λ=2.0: a=0.966 p=0.949 cos(a,p)=0.906 inbatchR@1=0.949 Δa=+0.008 Δp=-0.025
+    chosen bipolar λ=1.0: a=0.975 p=0.949 cos(a,p)=0.920 inbatchR@1=0.949 Δa=+0.017 Δp=-0.025
+    project_out: a=0.915 p=0.975 Δa=-0.042 Δp=+0.000
+  [bge-base-zh] fit=zh_negminpairs_reviewed_pairs -> eval=zh_negminpairs_reviewed  baseline a=0.935 p=0.252 cos(a,p)=0.704 inbatchR@1=0.907
+    chosen add_neg λ=2.0: a=0.804 p=0.869 cos(a,p)=0.634 inbatchR@1=0.748 Δa=-0.131 Δp=+0.617
+    chosen bipolar λ=1.0: a=0.804 p=0.869 cos(a,p)=0.636 inbatchR@1=0.738 Δa=-0.131 Δp=+0.617
+    project_out: a=0.860 p=0.093 Δa=-0.075 Δp=-0.159
+  [bge-base-zh] fit=zh_negminpairs_unreviewed_pairs -> eval=zh_negminpairs_reviewed  baseline a=0.935 p=0.252 cos(a,p)=0.704 inbatchR@1=0.907
+    chosen add_neg λ=3.0: a=0.794 p=0.850 cos(a,p)=0.619 inbatchR@1=0.738 Δa=-0.140 Δp=+0.598
+    chosen bipolar λ=1.0: a=0.794 p=0.869 cos(a,p)=0.636 inbatchR@1=0.738 Δa=-0.140 Δp=+0.617
+    project_out: a=0.860 p=0.075 Δa=-0.075 Δp=-0.178
+  [bge-base-zh] fit=zh_negminpairs_unreviewed_pairs -> eval=zh_templates  baseline a=0.958 p=0.975 cos(a,p)=0.937 inbatchR@1=1.000
+    chosen add_neg λ=3.0: a=0.958 p=0.949 cos(a,p)=0.900 inbatchR@1=0.949 Δa=+0.000 Δp=-0.025
+    chosen bipolar λ=1.0: a=0.975 p=0.949 cos(a,p)=0.920 inbatchR@1=0.949 Δa=+0.017 Δp=-0.025
+    project_out: a=0.898 p=0.975 Δa=-0.059 Δp=+0.000
+  reweight bge-base-zh...
+  [bge-base-zh] reweight w=1.0 eval=zh_templates: a=0.949 p=0.983 cos(a,p)=0.930 R@1=1.000
+  [bge-base-zh] reweight w=2.0 eval=zh_templates: a=0.958 p=0.983 cos(a,p)=0.930 R@1=1.000
+  [bge-base-zh] reweight w=3.0 eval=zh_templates: a=0.966 p=0.983 cos(a,p)=0.929 R@1=1.000
+  [bge-base-zh] reweight w=5.0 eval=zh_templates: a=0.975 p=0.983 cos(a,p)=0.929 R@1=1.000
+  [bge-base-zh] reweight w=8.0 eval=zh_templates: a=0.975 p=0.983 cos(a,p)=0.928 R@1=1.000
+  [bge-base-zh] reweight w=1.0 eval=zh_negminpairs_reviewed: a=0.935 p=0.299 cos(a,p)=0.713 R@1=0.907
+  [bge-base-zh] reweight w=2.0 eval=zh_negminpairs_reviewed: a=0.953 p=0.327 cos(a,p)=0.711 R@1=0.916
+  [bge-base-zh] reweight w=3.0 eval=zh_negminpairs_reviewed: a=0.944 p=0.383 cos(a,p)=0.710 R@1=0.916
+  [bge-base-zh] reweight w=5.0 eval=zh_negminpairs_reviewed: a=0.935 p=0.421 cos(a,p)=0.708 R@1=0.897
+  [bge-base-zh] reweight w=8.0 eval=zh_negminpairs_reviewed: a=0.925 p=0.467 cos(a,p)=0.704 R@1=0.888
+
+=== model multilingual-e5-small ===
+  check zh_templates: a=0.7288 p=0.9407 match=True
+  check zh_negminpairs_reviewed: a=0.8318 p=0.0374 match=True
+  [multilingual-e5-small] fit=zh_templates_pairs -> eval=zh_negminpairs_reviewed  baseline a=0.832 p=0.037 cos(a,p)=0.925 inbatchR@1=0.907
+    chosen add_neg λ=1.0: a=0.785 p=0.850 cos(a,p)=0.871 inbatchR@1=0.720 Δa=-0.047 Δp=+0.813
+    chosen bipolar λ=0.25: a=0.785 p=0.813 cos(a,p)=0.900 inbatchR@1=0.720 Δa=-0.047 Δp=+0.776
+    project_out: a=0.579 p=0.000 Δa=-0.252 Δp=-0.037
+  [multilingual-e5-small] fit=zh_templates_pairs -> eval=zh_templates  baseline a=0.729 p=0.941 cos(a,p)=0.973 inbatchR@1=0.983
+    chosen add_neg λ=1.0: a=0.975 p=0.949 cos(a,p)=0.956 inbatchR@1=0.932 Δa=+0.246 Δp=+0.008
+    chosen bipolar λ=0.25: a=0.975 p=0.949 cos(a,p)=0.966 inbatchR@1=0.932 Δa=+0.246 Δp=+0.008
+    project_out: a=0.246 p=0.814 Δa=-0.483 Δp=-0.127
+  [multilingual-e5-small] fit=zh_negminpairs_reviewed_pairs -> eval=zh_templates  baseline a=0.729 p=0.941 cos(a,p)=0.973 inbatchR@1=0.983
+    chosen add_neg λ=1.5: a=0.966 p=0.949 cos(a,p)=0.950 inbatchR@1=0.932 Δa=+0.237 Δp=+0.008
+    chosen bipolar λ=1.0: a=0.975 p=0.949 cos(a,p)=0.933 inbatchR@1=0.941 Δa=+0.246 Δp=+0.008
+    project_out: a=0.390 p=0.890 Δa=-0.339 Δp=-0.051
+  [multilingual-e5-small] fit=zh_negminpairs_reviewed_pairs -> eval=zh_negminpairs_reviewed  baseline a=0.832 p=0.037 cos(a,p)=0.925 inbatchR@1=0.907
+    chosen add_neg λ=1.5: a=0.785 p=0.850 cos(a,p)=0.844 inbatchR@1=0.729 Δa=-0.047 Δp=+0.813
+    chosen bipolar λ=1.0: a=0.785 p=0.860 cos(a,p)=0.735 inbatchR@1=0.729 Δa=-0.047 Δp=+0.822
+    project_out: a=0.589 p=0.000 Δa=-0.243 Δp=-0.037
+  [multilingual-e5-small] fit=zh_negminpairs_unreviewed_pairs -> eval=zh_negminpairs_reviewed  baseline a=0.832 p=0.037 cos(a,p)=0.925 inbatchR@1=0.907
+    chosen add_neg λ=3.0: a=0.785 p=0.813 cos(a,p)=0.798 inbatchR@1=0.729 Δa=-0.047 Δp=+0.776
+    chosen bipolar λ=1.0: a=0.785 p=0.869 cos(a,p)=0.735 inbatchR@1=0.720 Δa=-0.047 Δp=+0.832
+    project_out: a=0.589 p=0.000 Δa=-0.243 Δp=-0.037
+  [multilingual-e5-small] fit=zh_negminpairs_unreviewed_pairs -> eval=zh_templates  baseline a=0.729 p=0.941 cos(a,p)=0.973 inbatchR@1=0.983
+    chosen add_neg λ=3.0: a=0.966 p=0.949 cos(a,p)=0.938 inbatchR@1=0.932 Δa=+0.237 Δp=+0.008
+    chosen bipolar λ=1.0: a=0.975 p=0.949 cos(a,p)=0.933 inbatchR@1=0.941 Δa=+0.246 Δp=+0.008
+    project_out: a=0.390 p=0.890 Δa=-0.339 Δp=-0.051
+  reweight multilingual-e5-small...
+  [multilingual-e5-small] reweight w=1.0 eval=zh_templates: a=0.746 p=0.941 cos(a,p)=0.969 R@1=0.992
+  [multilingual-e5-small] reweight w=2.0 eval=zh_templates: a=0.797 p=0.941 cos(a,p)=0.969 R@1=0.992
+  [multilingual-e5-small] reweight w=3.0 eval=zh_templates: a=0.831 p=0.949 cos(a,p)=0.968 R@1=0.983
+  [multilingual-e5-small] reweight w=5.0 eval=zh_templates: a=0.881 p=0.958 cos(a,p)=0.968 R@1=0.983
+  [multilingual-e5-small] reweight w=8.0 eval=zh_templates: a=0.898 p=0.958 cos(a,p)=0.967 R@1=0.983
+  [multilingual-e5-small] reweight w=1.0 eval=zh_negminpairs_reviewed: a=0.841 p=0.037 cos(a,p)=0.919 R@1=0.907
+  [multilingual-e5-small] reweight w=2.0 eval=zh_negminpairs_reviewed: a=0.822 p=0.047 cos(a,p)=0.919 R@1=0.897
+  [multilingual-e5-small] reweight w=3.0 eval=zh_negminpairs_reviewed: a=0.822 p=0.047 cos(a,p)=0.919 R@1=0.897
+  [multilingual-e5-small] reweight w=5.0 eval=zh_negminpairs_reviewed: a=0.822 p=0.093 cos(a,p)=0.917 R@1=0.897
+  [multilingual-e5-small] reweight w=8.0 eval=zh_negminpairs_reviewed: a=0.822 p=0.159 cos(a,p)=0.916 R@1=0.897
+
+=== model multilingual-minilm ===
+  check zh_templates: a=0.9661 p=0.9661 match=True
+  check zh_negminpairs_reviewed: a=0.8692 p=0.6168 match=True
+  [multilingual-minilm] fit=zh_templates_pairs -> eval=zh_negminpairs_reviewed  baseline a=0.869 p=0.617 cos(a,p)=0.680 inbatchR@1=0.897
+    chosen add_neg λ=0.25: a=0.879 p=0.720 cos(a,p)=0.679 inbatchR@1=0.888 Δa=+0.009 Δp=+0.103
+    chosen bipolar λ=0.25: a=0.879 p=0.869 cos(a,p)=0.679 inbatchR@1=0.879 Δa=+0.009 Δp=+0.252
+    project_out: a=0.850 p=0.364 Δa=-0.019 Δp=-0.252
+  [multilingual-minilm] fit=zh_templates_pairs -> eval=zh_templates  baseline a=0.966 p=0.966 cos(a,p)=0.924 inbatchR@1=0.992
+    chosen add_neg λ=0.25: a=0.983 p=0.958 cos(a,p)=0.921 inbatchR@1=0.992 Δa=+0.017 Δp=-0.008
+    chosen bipolar λ=0.25: a=0.975 p=0.958 cos(a,p)=0.923 inbatchR@1=0.975 Δa=+0.008 Δp=-0.008
+    project_out: a=0.890 p=0.975 Δa=-0.076 Δp=+0.008
+  [multilingual-minilm] fit=zh_negminpairs_reviewed_pairs -> eval=zh_templates  baseline a=0.966 p=0.966 cos(a,p)=0.924 inbatchR@1=0.992
+    chosen add_neg λ=3.0: a=0.983 p=0.949 cos(a,p)=0.896 inbatchR@1=0.949 Δa=+0.017 Δp=-0.017
+    chosen bipolar λ=1.0: a=0.975 p=0.949 cos(a,p)=0.913 inbatchR@1=0.941 Δa=+0.008 Δp=-0.017
+    project_out: a=0.907 p=0.966 Δa=-0.059 Δp=+0.000
+  [multilingual-minilm] fit=zh_negminpairs_reviewed_pairs -> eval=zh_negminpairs_reviewed  baseline a=0.869 p=0.617 cos(a,p)=0.680 inbatchR@1=0.897
+    chosen add_neg λ=3.0: a=0.813 p=0.897 cos(a,p)=0.613 inbatchR@1=0.748 Δa=-0.056 Δp=+0.280
+    chosen bipolar λ=1.0: a=0.794 p=0.897 cos(a,p)=0.624 inbatchR@1=0.729 Δa=-0.075 Δp=+0.280
+    project_out: a=0.897 p=0.290 Δa=+0.028 Δp=-0.327
+  [multilingual-minilm] fit=zh_negminpairs_unreviewed_pairs -> eval=zh_negminpairs_reviewed  baseline a=0.869 p=0.617 cos(a,p)=0.680 inbatchR@1=0.897
+    chosen add_neg λ=3.0: a=0.813 p=0.888 cos(a,p)=0.614 inbatchR@1=0.748 Δa=-0.056 Δp=+0.271
+    chosen bipolar λ=1.0: a=0.794 p=0.897 cos(a,p)=0.624 inbatchR@1=0.720 Δa=-0.075 Δp=+0.280
+    project_out: a=0.897 p=0.308 Δa=+0.028 Δp=-0.308
+  [multilingual-minilm] fit=zh_negminpairs_unreviewed_pairs -> eval=zh_templates  baseline a=0.966 p=0.966 cos(a,p)=0.924 inbatchR@1=0.992
+    chosen add_neg λ=3.0: a=0.975 p=0.949 cos(a,p)=0.896 inbatchR@1=0.949 Δa=+0.008 Δp=-0.017
+    chosen bipolar λ=1.0: a=0.975 p=0.949 cos(a,p)=0.913 inbatchR@1=0.941 Δa=+0.008 Δp=-0.017
+    project_out: a=0.907 p=0.966 Δa=-0.059 Δp=+0.000
+  reweight multilingual-minilm...
+  [multilingual-minilm] reweight w=1.0 eval=zh_templates: a=0.958 p=0.975 cos(a,p)=0.921 R@1=0.992
+  [multilingual-minilm] reweight w=2.0 eval=zh_templates: a=0.975 p=0.983 cos(a,p)=0.919 R@1=0.992
+  [multilingual-minilm] reweight w=3.0 eval=zh_templates: a=0.975 p=0.983 cos(a,p)=0.918 R@1=0.992
+  [multilingual-minilm] reweight w=5.0 eval=zh_templates: a=0.983 p=0.983 cos(a,p)=0.916 R@1=0.992
+  [multilingual-minilm] reweight w=8.0 eval=zh_templates: a=0.983 p=0.992 cos(a,p)=0.914 R@1=0.992
+  [multilingual-minilm] reweight w=1.0 eval=zh_negminpairs_reviewed: a=0.860 p=0.607 cos(a,p)=0.677 R@1=0.907
+  [multilingual-minilm] reweight w=2.0 eval=zh_negminpairs_reviewed: a=0.860 p=0.654 cos(a,p)=0.672 R@1=0.897
+  [multilingual-minilm] reweight w=3.0 eval=zh_negminpairs_reviewed: a=0.860 p=0.701 cos(a,p)=0.668 R@1=0.897
+  [multilingual-minilm] reweight w=5.0 eval=zh_negminpairs_reviewed: a=0.850 p=0.748 cos(a,p)=0.659 R@1=0.888
+  [multilingual-minilm] reweight w=8.0 eval=zh_negminpairs_reviewed: a=0.841 p=0.813 cos(a,p)=0.648 R@1=0.869
+
+wrote /workspace/github-research/zh-negation-embeddings/results/correction/correction_results.json in 72.2s
