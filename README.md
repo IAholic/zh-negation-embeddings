@@ -2,7 +2,7 @@
 
 研究问题：常用的小型中文句子向量模型，能不能区分一个句子和它的否定形式？当查询或候选句本身带否定词时，相似度排序会不会出错？
 
-本仓库记录一个 CPU 上可复现的诊断实验。目前完成了基线、多模型对比、池化方式对照，以及一轮训练无关的否定方向修正（含副作用对照）。
+本仓库记录一个 CPU 上可复现的诊断实验。目前完成了基线、多模型对比、池化方式对照、一轮训练无关的否定方向修正（含副作用对照），以及在抽样的真实中文检索语料（T2Retrieval 子集）上的普通检索、构造否定查询评测和修正副作用测量。
 
 ## 背景与已有研究
 
@@ -52,6 +52,7 @@
 | 自建改写句的否定形式 data/templates/zh_negation_templates_negated_paraphrase.txt | 中文 | 118 | 本仓库自写 | 全部提交 |
 | [negationminpairs](https://github.com/mahartmann/negationminpairs) 的 XNLI 中文最小对 | 中文 | 候选 468，审核保留 107 | 仓库未声明许可证；底层 XNLI 标为 NOASSERTION | 只提交下载脚本、构造脚本、审核决定（pair_id）和分数 |
 | [jinaai/negation-dataset](https://huggingface.co/datasets/jinaai/negation-dataset) test | 英文 | 500 | Apache-2.0 | 只提交下载脚本和分数 |
+| [C-MTEB/T2Retrieval](https://huggingface.co/datasets/C-MTEB/T2Retrieval)（源自 T2Ranking）dev | 中文 | 子集：段落 4000，查询 3489；构造极性项 139 | T2Ranking 声明 Apache-2.0 | 只提交下载脚本、抽样脚本、子集 id、构造项和审核记录 |
 
 自建模板覆盖 7 类否定：不（23）、没/没有（20）、不是（18）、无（15）、未（15）、情态否定（15）、并非（12）。最初写了 127 条，逐条检查后删去 9 条：1 条用反义词而不是否定标记，8 条是祈使句、疑问句、反问句、锚句本身为否定或含两个否定。审核记录在 data/templates/zh_negation_templates_review.tsv。改写句的否定形式也逐条检查过，修正了 2 处。这些检查由本项目执行者完成，没有第二位标注者。
 
@@ -79,6 +80,12 @@ python scripts/summarize_more_models.py
 # 池化方式对照
 python scripts/evaluate_pooling.py
 python scripts/summarize_pooling.py
+# 中文检索语料上的否定查询与修正副作用
+bash scripts/download_retrieval.sh
+python scripts/prepare_retrieval.py
+python scripts/evaluate_retrieval.py
+python scripts/summarize_retrieval.py
+python scripts/evaluate_retrieval_sensitivity.py
 ~~~
 
 ## 目前结果
@@ -193,14 +200,61 @@ python scripts/evaluate_correction.py
 python scripts/summarize_correction.py
 ~~~
 
+## 中文检索语料上的否定查询与修正副作用（2026-12-17）
+
+在 C-MTEB/T2Retrieval 的抽样子集（4000 段，30–300 字；3489 个普通查询）上测普通检索，并用规则从相关段落中的陈述句构造 139 个极性检索项（自动筛出 169 个，人工剔除 30 个）。每个极性项有肯定查询 Q+、否定查询 Q-、原段落 D+ 和把其中一句改为否定的 D-。数字来自 results/retrieval/retrieval_run.log（CPU，约 8.6 分钟，含编码），完整表格见 results/retrieval/retrieval_summary.md，说明见 results/retrieval/README.md。
+
+普通检索（无修正）：
+
+| 系统 | nDCG@10 | Recall@10 | MRR@10 |
+|---|---|---|---|
+| bge-small-zh（查询加检索指令） | 0.882 | 0.944 | 0.870 |
+| bge-base-zh（查询加检索指令） | 0.934 | 0.976 | 0.925 |
+| multilingual-e5-small | 0.848 | 0.926 | 0.832 |
+| multilingual-minilm | 0.528 | 0.664 | 0.496 |
+
+极性检索（139 项，pair_ok = Q+ 选对 D+ 且 Q- 选对 D-）：
+
+| 系统 | Q+ 选对 D+ | Q- 选对 D- | pair_ok |
+|---|---|---|---|
+| 字符二元组 Dice | 0.993 | 0.996 | 0.993 |
+| bge-small-zh | 0.245 | 0.993 | 0.237 |
+| bge-base-zh | 0.209 | 0.993 | 0.201 |
+| multilingual-e5-small | 0.237 | 0.964 | 0.201 |
+| multilingual-minilm | 0.835 | 0.856 | 0.691 |
+
+否定方向修正（方向来自 361 条未审核候选）：
+
+| 模型 | 设置 | 普通 nDCG@10 | pair_ok |
+|---|---|---|---|
+| bge-small-zh | 无修正 | 0.882 | 0.237 |
+| bge-small-zh | 查询和文档都修正，add_neg λ=0.25 | 0.868 | 0.612 |
+| bge-small-zh | 查询和文档都修正，bipolar λ=0.25 | 0.687 | 0.770 |
+| bge-small-zh | 只修正查询，bipolar λ=0.5 | 0.851 | 0.770 |
+| bge-small-zh | 只修正查询，bipolar λ=1.0 | 0.777 | 0.914 |
+| bge-base-zh | 无修正 | 0.934 | 0.201 |
+| bge-base-zh | 查询和文档都修正，add_neg λ=0.25 | 0.927 | 0.496 |
+| bge-base-zh | 只修正查询，bipolar λ=1.0 | 0.874 | 0.676 |
+| multilingual-minilm | 无修正 | 0.528 | 0.691 |
+| multilingual-minilm | 查询和文档都修正，add_neg λ=0.25 | 0.507 | 0.871 |
+| multilingual-minilm | 只修正查询，add_neg λ=0.5 | 0.521 | 0.791 |
+
+观察：
+
+1. 在真实段落上，BGE 和 e5 的表现不对称：否定查询几乎总能选对否定段落，但肯定查询多数时候把否定改写的段落排在原段落前面。pair_ok 约 0.20–0.24，远低于字符二元组 Dice 的 0.993。
+2. multilingual-minilm 的 pair_ok 为 0.691，明显高于 BGE，但普通检索 nDCG@10 只有 0.528。否定敏感性较好不等于检索质量好。
+3. 原来对查询和文档都做的修正能提高极性检索，但普通检索代价很大：bge-small-zh 上 bipolar λ=0.25 时 nDCG@10 从 0.882 降到 0.687，λ≥0.5 时约 0.32。子语料中 74.7% 的段落被原线索表判为含否定线索，文档侧的修正因此影响了大多数段落。
+4. 只修正查询时代价小得多：bge-small-zh 上 bipolar λ=0.5 时 pair_ok 0.770、nDCG@10 0.851。只修正查询是看到结果后补的对照。排除部分非否定用法的线索表只能略微减轻文档侧的副作用。
+5. 子集小且只含短段落，绝对 nDCG 不能与完整 T2Retrieval 的公开结果比较。极性项是规则构造的，审核只有一人。
+
 ## 局限
 
 - 已加入两个多语言小模型和 bge-base-zh，但仍没有测更大的模型或更新的多语言模型。
 - 自建模板是短句，题材有限，审核只有一人。
 - negationminpairs 基于 XNLI 译文，部分句子翻译生硬；审核只覆盖 112 条候选。
 - 中英文数据构造方式不同，不能直接用两列数字比较中英文模型的强弱。
-- 这里只做三元组排序，还没有做真实检索库上的 nDCG 评测。
-- 训练无关修正已做第一轮（见上），但仓库内仍无普通中文检索语料，副作用只用批内改写检索与 cos(anchor, paraphrase) 近似。
+- 检索评测（2026-12-17）只在一个数据集的 4000 段短段落子集上做，qrels 只保留子集内的段落；极性项由规则构造，查询是段落中的一句话。
+- 训练无关修正的副作用已在该检索子集上用 nDCG@10 测量（见上），但只覆盖一个数据集。
 - 池化对照中，非默认池化的模型没有按那种池化训练过。方向修正依赖否定线索检测，审核子集上约 25% 的 negative 匹配不到本仓库词表。
 
 ## 下一步
@@ -208,6 +262,6 @@ python scripts/summarize_correction.py
 - 多模型对比已完成第一轮（见上）。可以再加入更新的多语言或多尺寸中文模型，并测量各模型在普通中文检索上的质量，判断否定敏感性是否以牺牲普通检索为代价。
 - 池化方式对照已完成（见上）：换池化不能修复 bge-small-zh，但 multilingual-minilm 的否定敏感性部分依赖平均池化。
 - 训练无关修正已完成第一轮（见上）。可以再试：在真正的中文检索库上测修正后的 nDCG；更稳的否定线索检测；或把方向修正做成可选后处理并报告精度–副作用曲线。
-- 在抽样的中文检索语料上评估否定查询（以及修正后）的检索效果。
+- 检索语料评测已完成第一轮（见上）。可以再做：在完整语料或更多中文检索数据集（如 MMarcoRetrieval、DuRetrieval）上复核；用真实的否定查询而不是规则构造的极性查询；把“只修正查询”作为预先指定的设置重新验证；改进文档侧的否定判断，例如按句子而不是按整段判断是否定。
 - 比较训练目标，例如同一模型的句子相似度版本与检索版本。
 - 请第二位标注者复核自建样本和 negationminpairs 子集。

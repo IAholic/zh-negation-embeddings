@@ -1,0 +1,7 @@
+bge-small-zh {'all_auto': (169, 0.237, 0.988, 0.225), 'rejected': (30, 0.2, 0.967, 0.167)}
+bge-small-zh-noinstr {'all_auto': (169, 0.296, 0.982, 0.278), 'rejected': (30, 0.233, 0.967, 0.2)}
+bge-base-zh {'all_auto': (169, 0.219, 0.982, 0.201), 'rejected': (30, 0.267, 0.933, 0.2)}
+multilingual-minilm {'all_auto': (169, 0.811, 0.864, 0.675), 'rejected': (30, 0.7, 0.9, 0.6)}
+multilingual-e5-small {'all_auto': (169, 0.29, 0.959, 0.249), 'rejected': (30, 0.533, 0.933, 0.467)}
+jaccard all 0.7189349112426036
+dice all 0.9940828402366864
