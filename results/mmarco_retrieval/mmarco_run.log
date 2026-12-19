@@ -1,0 +1,615 @@
+corpus=32000 queries=2193 negation items auto=91 rejected=23 kept=68
+polarity cue flags: {'Qp': 0, 'Qn': 68, 'Dp': 25, 'Dn': 68} of 68
+ordinary: queries with cue 98 strict 10 docs with cue 13872
+strict detector: {'queries_strict_detector': 49, 'docs_strict_detector': 10732, 'polarity_strict_flags': {'Qp': 0, 'Qn': 68, 'Dp': 20, 'Dn': 68}}
+== bge-small-zh
+  encoded bge-small-zh-docs: 32000 texts in 127.3s
+  encoded bge-small-zh-queries: 2193 texts in 5.0s
+  encoded bge-small-zh-polQp: 68 texts in 0.3s
+  encoded bge-small-zh-polQn: 68 texts in 0.2s
+  encoded bge-small-zh-polDn: 68 texts in 0.7s
+  encoded bge-small-zh-polQp-all: 91 texts in 0.3s
+  encoded bge-small-zh-polQn-all: 91 texts in 0.3s
+  encoded bge-small-zh-polDn-all: 91 texts in 0.9s
+  encoded dir-unreviewed361-bge-small-zh-query-pos: 361 texts in 1.1s
+  encoded dir-unreviewed361-bge-small-zh-query-neg: 361 texts in 1.1s
+  encoded dir-unreviewed361-bge-small-zh-doc-pos: 361 texts in 0.9s
+  encoded dir-unreviewed361-bge-small-zh-doc-neg: 361 texts in 0.8s
+  unreviewed361 [both/orig] baseline λ=0.0: nDCG@10=0.7189 pair=0.456 pos=0.456 neg=1.000
+  unreviewed361 [both/orig] add_neg λ=0.25: nDCG@10=0.7044 pair=0.926 pos=0.926 neg=1.000
+  unreviewed361 [both/orig] add_neg λ=0.5: nDCG@10=0.6439 pair=0.956 pos=0.956 neg=1.000
+  unreviewed361 [both/orig] add_neg λ=1.0: nDCG@10=0.4824 pair=0.956 pos=0.956 neg=1.000
+  unreviewed361 [both/orig] bipolar λ=0.25: nDCG@10=0.5820 pair=0.971 pos=0.971 neg=1.000
+  unreviewed361 [both/orig] bipolar λ=0.5: nDCG@10=0.4678 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [both/orig] bipolar λ=1.0: nDCG@10=0.4645 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [both/orig] project_out λ=0.0: nDCG@10=0.7204 pair=0.147 pos=0.147 neg=1.000
+  unreviewed361 [query_only/orig] baseline λ=0.0: nDCG@10=0.7189 pair=0.456 pos=0.456 neg=1.000
+  unreviewed361 [query_only/orig] add_neg λ=0.25: nDCG@10=0.7182 pair=0.456 pos=0.456 neg=1.000
+  unreviewed361 [query_only/orig] add_neg λ=0.5: nDCG@10=0.7157 pair=0.456 pos=0.456 neg=1.000
+  unreviewed361 [query_only/orig] add_neg λ=1.0: nDCG@10=0.7055 pair=0.456 pos=0.456 neg=1.000
+  unreviewed361 [query_only/orig] bipolar λ=0.25: nDCG@10=0.7052 pair=0.912 pos=0.912 neg=1.000
+  unreviewed361 [query_only/orig] bipolar λ=0.5: nDCG@10=0.6804 pair=0.971 pos=0.971 neg=1.000
+  unreviewed361 [query_only/orig] bipolar λ=1.0: nDCG@10=0.5924 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [query_only/orig] project_out λ=0.0: nDCG@10=0.7209 pair=0.162 pos=0.191 neg=0.971
+  unreviewed361 [doc_only/orig] baseline λ=0.0: nDCG@10=0.7189 pair=0.456 pos=0.456 neg=1.000
+  unreviewed361 [doc_only/orig] add_neg λ=0.25: nDCG@10=0.7048 pair=0.647 pos=0.926 neg=0.721
+  unreviewed361 [doc_only/orig] add_neg λ=0.5: nDCG@10=0.6433 pair=0.221 pos=0.956 neg=0.265
+  unreviewed361 [doc_only/orig] add_neg λ=1.0: nDCG@10=0.4648 pair=0.044 pos=0.956 neg=0.088
+  unreviewed361 [doc_only/orig] bipolar λ=0.25: nDCG@10=0.7086 pair=0.809 pos=0.897 neg=0.912
+  unreviewed361 [doc_only/orig] bipolar λ=0.5: nDCG@10=0.6854 pair=0.721 pos=0.956 neg=0.765
+  unreviewed361 [doc_only/orig] bipolar λ=1.0: nDCG@10=0.6025 pair=0.618 pos=0.956 neg=0.662
+  unreviewed361 [doc_only/orig] project_out λ=0.0: nDCG@10=0.7194 pair=0.176 pos=0.176 neg=1.000
+  unreviewed361 [both/strict] baseline λ=0.0: nDCG@10=0.7189 pair=0.456 pos=0.456 neg=1.000
+  unreviewed361 [both/strict] add_neg λ=0.25: nDCG@10=0.7061 pair=0.926 pos=0.926 neg=1.000
+  unreviewed361 [both/strict] add_neg λ=0.5: nDCG@10=0.6579 pair=0.956 pos=0.956 neg=1.000
+  unreviewed361 [both/strict] add_neg λ=1.0: nDCG@10=0.5339 pair=0.956 pos=0.956 neg=1.000
+  unreviewed361 [both/strict] bipolar λ=0.25: nDCG@10=0.6063 pair=0.971 pos=0.971 neg=1.000
+  unreviewed361 [both/strict] bipolar λ=0.5: nDCG@10=0.5233 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [both/strict] bipolar λ=1.0: nDCG@10=0.5181 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [both/strict] project_out λ=0.0: nDCG@10=0.7204 pair=0.147 pos=0.147 neg=1.000
+  unreviewed361 [query_only/strict] baseline λ=0.0: nDCG@10=0.7189 pair=0.456 pos=0.456 neg=1.000
+  unreviewed361 [query_only/strict] add_neg λ=0.25: nDCG@10=0.7186 pair=0.456 pos=0.456 neg=1.000
+  unreviewed361 [query_only/strict] add_neg λ=0.5: nDCG@10=0.7179 pair=0.456 pos=0.456 neg=1.000
+  unreviewed361 [query_only/strict] add_neg λ=1.0: nDCG@10=0.7132 pair=0.456 pos=0.456 neg=1.000
+  unreviewed361 [query_only/strict] bipolar λ=0.25: nDCG@10=0.7054 pair=0.912 pos=0.912 neg=1.000
+  unreviewed361 [query_only/strict] bipolar λ=0.5: nDCG@10=0.6816 pair=0.971 pos=0.971 neg=1.000
+  unreviewed361 [query_only/strict] bipolar λ=1.0: nDCG@10=0.5969 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [query_only/strict] project_out λ=0.0: nDCG@10=0.7209 pair=0.162 pos=0.191 neg=0.971
+  encoded dir-templates-bge-small-zh-query-pos: 236 texts in 0.4s
+  encoded dir-templates-bge-small-zh-query-neg: 236 texts in 0.4s
+  encoded dir-templates-bge-small-zh-doc-pos: 236 texts in 0.2s
+  encoded dir-templates-bge-small-zh-doc-neg: 236 texts in 0.2s
+  templates [both/orig] baseline λ=0.0: nDCG@10=0.7189 pair=0.456 pos=0.456 neg=1.000
+  templates [both/orig] add_neg λ=0.25: nDCG@10=0.7055 pair=0.926 pos=0.926 neg=1.000
+  templates [both/orig] add_neg λ=0.5: nDCG@10=0.6457 pair=0.956 pos=0.956 neg=1.000
+  templates [both/orig] add_neg λ=1.0: nDCG@10=0.4838 pair=0.956 pos=0.956 neg=1.000
+  templates [both/orig] bipolar λ=0.25: nDCG@10=0.5827 pair=0.971 pos=0.971 neg=1.000
+  templates [both/orig] bipolar λ=0.5: nDCG@10=0.4678 pair=0.985 pos=0.985 neg=1.000
+  templates [both/orig] bipolar λ=1.0: nDCG@10=0.4640 pair=0.985 pos=0.985 neg=1.000
+  templates [both/orig] project_out λ=0.0: nDCG@10=0.7200 pair=0.147 pos=0.147 neg=1.000
+  templates [query_only/orig] baseline λ=0.0: nDCG@10=0.7189 pair=0.456 pos=0.456 neg=1.000
+  templates [query_only/orig] add_neg λ=0.25: nDCG@10=0.7183 pair=0.456 pos=0.456 neg=1.000
+  templates [query_only/orig] add_neg λ=0.5: nDCG@10=0.7152 pair=0.456 pos=0.456 neg=1.000
+  templates [query_only/orig] add_neg λ=1.0: nDCG@10=0.7047 pair=0.456 pos=0.456 neg=1.000
+  templates [query_only/orig] bipolar λ=0.25: nDCG@10=0.7073 pair=0.897 pos=0.897 neg=1.000
+  templates [query_only/orig] bipolar λ=0.5: nDCG@10=0.6802 pair=0.971 pos=0.971 neg=1.000
+  templates [query_only/orig] bipolar λ=1.0: nDCG@10=0.5901 pair=0.985 pos=0.985 neg=1.000
+  templates [query_only/orig] project_out λ=0.0: nDCG@10=0.7199 pair=0.265 pos=0.309 neg=0.956
+  templates [doc_only/orig] baseline λ=0.0: nDCG@10=0.7189 pair=0.456 pos=0.456 neg=1.000
+  templates [doc_only/orig] add_neg λ=0.25: nDCG@10=0.7061 pair=0.662 pos=0.926 neg=0.735
+  templates [doc_only/orig] add_neg λ=0.5: nDCG@10=0.6456 pair=0.235 pos=0.956 neg=0.279
+  templates [doc_only/orig] add_neg λ=1.0: nDCG@10=0.4682 pair=0.029 pos=0.956 neg=0.074
+  templates [doc_only/orig] bipolar λ=0.25: nDCG@10=0.7105 pair=0.794 pos=0.882 neg=0.912
+  templates [doc_only/orig] bipolar λ=0.5: nDCG@10=0.6898 pair=0.691 pos=0.926 neg=0.765
+  templates [doc_only/orig] bipolar λ=1.0: nDCG@10=0.6223 pair=0.647 pos=0.941 neg=0.706
+  templates [doc_only/orig] project_out λ=0.0: nDCG@10=0.7194 pair=0.176 pos=0.176 neg=1.000
+  templates [both/strict] baseline λ=0.0: nDCG@10=0.7189 pair=0.456 pos=0.456 neg=1.000
+  templates [both/strict] add_neg λ=0.25: nDCG@10=0.7072 pair=0.926 pos=0.926 neg=1.000
+  templates [both/strict] add_neg λ=0.5: nDCG@10=0.6594 pair=0.956 pos=0.956 neg=1.000
+  templates [both/strict] add_neg λ=1.0: nDCG@10=0.5353 pair=0.956 pos=0.956 neg=1.000
+  templates [both/strict] bipolar λ=0.25: nDCG@10=0.6073 pair=0.971 pos=0.971 neg=1.000
+  templates [both/strict] bipolar λ=0.5: nDCG@10=0.5231 pair=0.985 pos=0.985 neg=1.000
+  templates [both/strict] bipolar λ=1.0: nDCG@10=0.5160 pair=0.985 pos=0.985 neg=1.000
+  templates [both/strict] project_out λ=0.0: nDCG@10=0.7200 pair=0.147 pos=0.147 neg=1.000
+  templates [query_only/strict] baseline λ=0.0: nDCG@10=0.7189 pair=0.456 pos=0.456 neg=1.000
+  templates [query_only/strict] add_neg λ=0.25: nDCG@10=0.7185 pair=0.456 pos=0.456 neg=1.000
+  templates [query_only/strict] add_neg λ=0.5: nDCG@10=0.7172 pair=0.456 pos=0.456 neg=1.000
+  templates [query_only/strict] add_neg λ=1.0: nDCG@10=0.7126 pair=0.456 pos=0.456 neg=1.000
+  templates [query_only/strict] bipolar λ=0.25: nDCG@10=0.7074 pair=0.897 pos=0.897 neg=1.000
+  templates [query_only/strict] bipolar λ=0.5: nDCG@10=0.6811 pair=0.971 pos=0.971 neg=1.000
+  templates [query_only/strict] bipolar λ=1.0: nDCG@10=0.5941 pair=0.985 pos=0.985 neg=1.000
+  templates [query_only/strict] project_out λ=0.0: nDCG@10=0.7199 pair=0.265 pos=0.309 neg=0.956
+  baseline ordinary nDCG@10=0.7189 polarity pair=0.456 pos=0.456 neg=1.000 all-auto pair=0.473
+== bge-small-zh-noinstr
+  encoded bge-small-zh-noinstr-docs: 32000 texts in 122.3s
+  encoded bge-small-zh-noinstr-queries: 2193 texts in 1.4s
+  encoded bge-small-zh-noinstr-polQp: 68 texts in 0.1s
+  encoded bge-small-zh-noinstr-polQn: 68 texts in 0.1s
+  encoded bge-small-zh-noinstr-polDn: 68 texts in 0.4s
+  encoded bge-small-zh-noinstr-polQp-all: 91 texts in 0.2s
+  encoded bge-small-zh-noinstr-polQn-all: 91 texts in 0.1s
+  encoded bge-small-zh-noinstr-polDn-all: 91 texts in 0.5s
+  baseline ordinary nDCG@10=0.7268 polarity pair=0.544 pos=0.544 neg=1.000 all-auto pair=0.538
+== bge-base-zh
+  encoded bge-base-zh-docs: 32000 texts in 667.8s
+  encoded bge-base-zh-queries: 2193 texts in 15.0s
+  encoded bge-base-zh-polQp: 68 texts in 0.8s
+  encoded bge-base-zh-polQn: 68 texts in 0.9s
+  encoded bge-base-zh-polDn: 68 texts in 1.9s
+  encoded bge-base-zh-polQp-all: 91 texts in 1.1s
+  encoded bge-base-zh-polQn-all: 91 texts in 1.0s
+  encoded bge-base-zh-polDn-all: 91 texts in 2.7s
+  encoded dir-unreviewed361-bge-base-zh-query-pos: 361 texts in 3.0s
+  encoded dir-unreviewed361-bge-base-zh-query-neg: 361 texts in 3.1s
+  encoded dir-unreviewed361-bge-base-zh-doc-pos: 361 texts in 1.9s
+  encoded dir-unreviewed361-bge-base-zh-doc-neg: 361 texts in 2.0s
+  unreviewed361 [both/orig] baseline λ=0.0: nDCG@10=0.8550 pair=0.588 pos=0.632 neg=0.956
+  unreviewed361 [both/orig] add_neg λ=0.25: nDCG@10=0.8498 pair=0.897 pos=0.897 neg=1.000
+  unreviewed361 [both/orig] add_neg λ=0.5: nDCG@10=0.8055 pair=0.926 pos=0.926 neg=1.000
+  unreviewed361 [both/orig] add_neg λ=1.0: nDCG@10=0.6278 pair=0.941 pos=0.941 neg=1.000
+  unreviewed361 [both/orig] bipolar λ=0.25: nDCG@10=0.7422 pair=0.971 pos=0.971 neg=1.000
+  unreviewed361 [both/orig] bipolar λ=0.5: nDCG@10=0.5574 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [both/orig] bipolar λ=1.0: nDCG@10=0.5550 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/orig] project_out λ=0.0: nDCG@10=0.8543 pair=0.412 pos=0.500 neg=0.912
+  unreviewed361 [query_only/orig] baseline λ=0.0: nDCG@10=0.8550 pair=0.588 pos=0.632 neg=0.956
+  unreviewed361 [query_only/orig] add_neg λ=0.25: nDCG@10=0.8547 pair=0.603 pos=0.632 neg=0.971
+  unreviewed361 [query_only/orig] add_neg λ=0.5: nDCG@10=0.8536 pair=0.618 pos=0.632 neg=0.985
+  unreviewed361 [query_only/orig] add_neg λ=1.0: nDCG@10=0.8466 pair=0.632 pos=0.632 neg=1.000
+  unreviewed361 [query_only/orig] bipolar λ=0.25: nDCG@10=0.8500 pair=0.824 pos=0.853 neg=0.971
+  unreviewed361 [query_only/orig] bipolar λ=0.5: nDCG@10=0.8350 pair=0.926 pos=0.941 neg=0.985
+  unreviewed361 [query_only/orig] bipolar λ=1.0: nDCG@10=0.7686 pair=0.971 pos=0.971 neg=1.000
+  unreviewed361 [query_only/orig] project_out λ=0.0: nDCG@10=0.8540 pair=0.353 pos=0.441 neg=0.912
+  unreviewed361 [doc_only/orig] baseline λ=0.0: nDCG@10=0.8550 pair=0.588 pos=0.632 neg=0.956
+  unreviewed361 [doc_only/orig] add_neg λ=0.25: nDCG@10=0.8498 pair=0.838 pos=0.897 neg=0.941
+  unreviewed361 [doc_only/orig] add_neg λ=0.5: nDCG@10=0.8089 pair=0.618 pos=0.926 neg=0.691
+  unreviewed361 [doc_only/orig] add_neg λ=1.0: nDCG@10=0.6177 pair=0.294 pos=0.941 neg=0.353
+  unreviewed361 [doc_only/orig] bipolar λ=0.25: nDCG@10=0.8512 pair=0.824 pos=0.853 neg=0.971
+  unreviewed361 [doc_only/orig] bipolar λ=0.5: nDCG@10=0.8360 pair=0.838 pos=0.868 neg=0.971
+  unreviewed361 [doc_only/orig] bipolar λ=1.0: nDCG@10=0.7708 pair=0.853 pos=0.941 neg=0.912
+  unreviewed361 [doc_only/orig] project_out λ=0.0: nDCG@10=0.8546 pair=0.426 pos=0.515 neg=0.912
+  unreviewed361 [both/strict] baseline λ=0.0: nDCG@10=0.8550 pair=0.588 pos=0.632 neg=0.956
+  unreviewed361 [both/strict] add_neg λ=0.25: nDCG@10=0.8510 pair=0.912 pos=0.912 neg=1.000
+  unreviewed361 [both/strict] add_neg λ=0.5: nDCG@10=0.8152 pair=0.941 pos=0.941 neg=1.000
+  unreviewed361 [both/strict] add_neg λ=1.0: nDCG@10=0.6799 pair=0.956 pos=0.956 neg=1.000
+  unreviewed361 [both/strict] bipolar λ=0.25: nDCG@10=0.7625 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [both/strict] bipolar λ=0.5: nDCG@10=0.6252 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [both/strict] bipolar λ=1.0: nDCG@10=0.6228 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/strict] project_out λ=0.0: nDCG@10=0.8543 pair=0.412 pos=0.500 neg=0.912
+  unreviewed361 [query_only/strict] baseline λ=0.0: nDCG@10=0.8550 pair=0.588 pos=0.632 neg=0.956
+  unreviewed361 [query_only/strict] add_neg λ=0.25: nDCG@10=0.8547 pair=0.603 pos=0.632 neg=0.971
+  unreviewed361 [query_only/strict] add_neg λ=0.5: nDCG@10=0.8543 pair=0.618 pos=0.632 neg=0.985
+  unreviewed361 [query_only/strict] add_neg λ=1.0: nDCG@10=0.8505 pair=0.632 pos=0.632 neg=1.000
+  unreviewed361 [query_only/strict] bipolar λ=0.25: nDCG@10=0.8499 pair=0.824 pos=0.853 neg=0.971
+  unreviewed361 [query_only/strict] bipolar λ=0.5: nDCG@10=0.8354 pair=0.926 pos=0.941 neg=0.985
+  unreviewed361 [query_only/strict] bipolar λ=1.0: nDCG@10=0.7709 pair=0.971 pos=0.971 neg=1.000
+  unreviewed361 [query_only/strict] project_out λ=0.0: nDCG@10=0.8540 pair=0.353 pos=0.441 neg=0.912
+  encoded dir-templates-bge-base-zh-query-pos: 236 texts in 1.5s
+  encoded dir-templates-bge-base-zh-query-neg: 236 texts in 1.5s
+  encoded dir-templates-bge-base-zh-doc-pos: 236 texts in 0.6s
+  encoded dir-templates-bge-base-zh-doc-neg: 236 texts in 0.7s
+  templates [both/orig] baseline λ=0.0: nDCG@10=0.8550 pair=0.588 pos=0.632 neg=0.956
+  templates [both/orig] add_neg λ=0.25: nDCG@10=0.8473 pair=0.912 pos=0.912 neg=1.000
+  templates [both/orig] add_neg λ=0.5: nDCG@10=0.8042 pair=0.941 pos=0.941 neg=1.000
+  templates [both/orig] add_neg λ=1.0: nDCG@10=0.6313 pair=0.941 pos=0.941 neg=1.000
+  templates [both/orig] bipolar λ=0.25: nDCG@10=0.7337 pair=0.985 pos=0.985 neg=1.000
+  templates [both/orig] bipolar λ=0.5: nDCG@10=0.5572 pair=1.000 pos=1.000 neg=1.000
+  templates [both/orig] bipolar λ=1.0: nDCG@10=0.5549 pair=1.000 pos=1.000 neg=1.000
+  templates [both/orig] project_out λ=0.0: nDCG@10=0.8553 pair=0.368 pos=0.456 neg=0.912
+  templates [query_only/orig] baseline λ=0.0: nDCG@10=0.8550 pair=0.588 pos=0.632 neg=0.956
+  templates [query_only/orig] add_neg λ=0.25: nDCG@10=0.8543 pair=0.603 pos=0.632 neg=0.971
+  templates [query_only/orig] add_neg λ=0.5: nDCG@10=0.8533 pair=0.603 pos=0.632 neg=0.971
+  templates [query_only/orig] add_neg λ=1.0: nDCG@10=0.8458 pair=0.632 pos=0.632 neg=1.000
+  templates [query_only/orig] bipolar λ=0.25: nDCG@10=0.8492 pair=0.824 pos=0.853 neg=0.971
+  templates [query_only/orig] bipolar λ=0.5: nDCG@10=0.8319 pair=0.897 pos=0.926 neg=0.971
+  templates [query_only/orig] bipolar λ=1.0: nDCG@10=0.7638 pair=0.985 pos=0.985 neg=1.000
+  templates [query_only/orig] project_out λ=0.0: nDCG@10=0.8542 pair=0.382 pos=0.471 neg=0.912
+  templates [doc_only/orig] baseline λ=0.0: nDCG@10=0.8550 pair=0.588 pos=0.632 neg=0.956
+  templates [doc_only/orig] add_neg λ=0.25: nDCG@10=0.8476 pair=0.868 pos=0.912 neg=0.956
+  templates [doc_only/orig] add_neg λ=0.5: nDCG@10=0.8066 pair=0.662 pos=0.941 neg=0.721
+  templates [doc_only/orig] add_neg λ=1.0: nDCG@10=0.6231 pair=0.279 pos=0.941 neg=0.338
+  templates [doc_only/orig] bipolar λ=0.25: nDCG@10=0.8481 pair=0.853 pos=0.882 neg=0.971
+  templates [doc_only/orig] bipolar λ=0.5: nDCG@10=0.8305 pair=0.838 pos=0.882 neg=0.956
+  templates [doc_only/orig] bipolar λ=1.0: nDCG@10=0.7730 pair=0.765 pos=0.882 neg=0.882
+  templates [doc_only/orig] project_out λ=0.0: nDCG@10=0.8550 pair=0.382 pos=0.471 neg=0.912
+  templates [both/strict] baseline λ=0.0: nDCG@10=0.8550 pair=0.588 pos=0.632 neg=0.956
+  templates [both/strict] add_neg λ=0.25: nDCG@10=0.8488 pair=0.926 pos=0.926 neg=1.000
+  templates [both/strict] add_neg λ=0.5: nDCG@10=0.8140 pair=0.956 pos=0.956 neg=1.000
+  templates [both/strict] add_neg λ=1.0: nDCG@10=0.6830 pair=0.956 pos=0.956 neg=1.000
+  templates [both/strict] bipolar λ=0.25: nDCG@10=0.7556 pair=0.985 pos=0.985 neg=1.000
+  templates [both/strict] bipolar λ=0.5: nDCG@10=0.6247 pair=1.000 pos=1.000 neg=1.000
+  templates [both/strict] bipolar λ=1.0: nDCG@10=0.6215 pair=1.000 pos=1.000 neg=1.000
+  templates [both/strict] project_out λ=0.0: nDCG@10=0.8553 pair=0.368 pos=0.456 neg=0.912
+  templates [query_only/strict] baseline λ=0.0: nDCG@10=0.8550 pair=0.588 pos=0.632 neg=0.956
+  templates [query_only/strict] add_neg λ=0.25: nDCG@10=0.8545 pair=0.603 pos=0.632 neg=0.971
+  templates [query_only/strict] add_neg λ=0.5: nDCG@10=0.8541 pair=0.603 pos=0.632 neg=0.971
+  templates [query_only/strict] add_neg λ=1.0: nDCG@10=0.8499 pair=0.632 pos=0.632 neg=1.000
+  templates [query_only/strict] bipolar λ=0.25: nDCG@10=0.8491 pair=0.824 pos=0.853 neg=0.971
+  templates [query_only/strict] bipolar λ=0.5: nDCG@10=0.8323 pair=0.897 pos=0.926 neg=0.971
+  templates [query_only/strict] bipolar λ=1.0: nDCG@10=0.7657 pair=0.985 pos=0.985 neg=1.000
+  templates [query_only/strict] project_out λ=0.0: nDCG@10=0.8542 pair=0.382 pos=0.471 neg=0.912
+  baseline ordinary nDCG@10=0.8550 polarity pair=0.588 pos=0.632 neg=0.956 all-auto pair=0.615
+== multilingual-minilm
+  encoded multilingual-minilm-docs: 32000 texts in 179.7s
+  encoded multilingual-minilm-queries: 2193 texts in 2.4s
+  encoded multilingual-minilm-polQp: 68 texts in 0.2s
+  encoded multilingual-minilm-polQn: 68 texts in 0.2s
+  encoded multilingual-minilm-polDn: 68 texts in 0.6s
+  encoded multilingual-minilm-polQp-all: 91 texts in 0.3s
+  encoded multilingual-minilm-polQn-all: 91 texts in 0.2s
+  encoded multilingual-minilm-polDn-all: 91 texts in 0.6s
+  encoded dir-unreviewed361-multilingual-minilm-query-pos: 361 texts in 0.7s
+  encoded dir-unreviewed361-multilingual-minilm-query-neg: 361 texts in 0.6s
+  encoded dir-unreviewed361-multilingual-minilm-doc-pos: 361 texts in 0.7s
+  encoded dir-unreviewed361-multilingual-minilm-doc-neg: 361 texts in 0.6s
+  unreviewed361 [both/orig] baseline λ=0.0: nDCG@10=0.5691 pair=0.882 pos=0.912 neg=0.971
+  unreviewed361 [both/orig] add_neg λ=0.25: nDCG@10=0.5536 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/orig] add_neg λ=0.5: nDCG@10=0.4914 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/orig] add_neg λ=1.0: nDCG@10=0.3994 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/orig] bipolar λ=0.25: nDCG@10=0.4501 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/orig] bipolar λ=0.5: nDCG@10=0.3831 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/orig] bipolar λ=1.0: nDCG@10=0.3816 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/orig] project_out λ=0.0: nDCG@10=0.5739 pair=0.824 pos=0.868 neg=0.956
+  unreviewed361 [query_only/orig] baseline λ=0.0: nDCG@10=0.5691 pair=0.882 pos=0.912 neg=0.971
+  unreviewed361 [query_only/orig] add_neg λ=0.25: nDCG@10=0.5685 pair=0.897 pos=0.912 neg=0.985
+  unreviewed361 [query_only/orig] add_neg λ=0.5: nDCG@10=0.5674 pair=0.897 pos=0.912 neg=0.985
+  unreviewed361 [query_only/orig] add_neg λ=1.0: nDCG@10=0.5619 pair=0.897 pos=0.912 neg=0.985
+  unreviewed361 [query_only/orig] bipolar λ=0.25: nDCG@10=0.5482 pair=0.971 pos=0.985 neg=0.985
+  unreviewed361 [query_only/orig] bipolar λ=0.5: nDCG@10=0.5073 pair=0.985 pos=1.000 neg=0.985
+  unreviewed361 [query_only/orig] bipolar λ=1.0: nDCG@10=0.3740 pair=0.985 pos=1.000 neg=0.985
+  unreviewed361 [query_only/orig] project_out λ=0.0: nDCG@10=0.5756 pair=0.809 pos=0.838 neg=0.971
+  unreviewed361 [doc_only/orig] baseline λ=0.0: nDCG@10=0.5691 pair=0.882 pos=0.912 neg=0.971
+  unreviewed361 [doc_only/orig] add_neg λ=0.25: nDCG@10=0.5505 pair=0.897 pos=1.000 neg=0.897
+  unreviewed361 [doc_only/orig] add_neg λ=0.5: nDCG@10=0.4848 pair=0.632 pos=1.000 neg=0.632
+  unreviewed361 [doc_only/orig] add_neg λ=1.0: nDCG@10=0.3805 pair=0.368 pos=1.000 neg=0.368
+  unreviewed361 [doc_only/orig] bipolar λ=0.25: nDCG@10=0.5478 pair=0.897 pos=0.956 neg=0.941
+  unreviewed361 [doc_only/orig] bipolar λ=0.5: nDCG@10=0.5034 pair=0.809 pos=0.956 neg=0.853
+  unreviewed361 [doc_only/orig] bipolar λ=1.0: nDCG@10=0.4350 pair=0.750 pos=0.971 neg=0.779
+  unreviewed361 [doc_only/orig] project_out λ=0.0: nDCG@10=0.5739 pair=0.824 pos=0.868 neg=0.956
+  unreviewed361 [both/strict] baseline λ=0.0: nDCG@10=0.5691 pair=0.882 pos=0.912 neg=0.971
+  unreviewed361 [both/strict] add_neg λ=0.25: nDCG@10=0.5551 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/strict] add_neg λ=0.5: nDCG@10=0.5044 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/strict] add_neg λ=1.0: nDCG@10=0.4373 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/strict] bipolar λ=0.25: nDCG@10=0.4701 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/strict] bipolar λ=0.5: nDCG@10=0.4230 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/strict] bipolar λ=1.0: nDCG@10=0.4208 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/strict] project_out λ=0.0: nDCG@10=0.5739 pair=0.824 pos=0.868 neg=0.956
+  unreviewed361 [query_only/strict] baseline λ=0.0: nDCG@10=0.5691 pair=0.882 pos=0.912 neg=0.971
+  unreviewed361 [query_only/strict] add_neg λ=0.25: nDCG@10=0.5690 pair=0.897 pos=0.912 neg=0.985
+  unreviewed361 [query_only/strict] add_neg λ=0.5: nDCG@10=0.5679 pair=0.897 pos=0.912 neg=0.985
+  unreviewed361 [query_only/strict] add_neg λ=1.0: nDCG@10=0.5655 pair=0.897 pos=0.912 neg=0.985
+  unreviewed361 [query_only/strict] bipolar λ=0.25: nDCG@10=0.5482 pair=0.971 pos=0.985 neg=0.985
+  unreviewed361 [query_only/strict] bipolar λ=0.5: nDCG@10=0.5068 pair=0.985 pos=1.000 neg=0.985
+  unreviewed361 [query_only/strict] bipolar λ=1.0: nDCG@10=0.3725 pair=0.985 pos=1.000 neg=0.985
+  unreviewed361 [query_only/strict] project_out λ=0.0: nDCG@10=0.5756 pair=0.809 pos=0.838 neg=0.971
+  encoded dir-templates-multilingual-minilm-query-pos: 236 texts in 0.3s
+  encoded dir-templates-multilingual-minilm-query-neg: 236 texts in 0.3s
+  encoded dir-templates-multilingual-minilm-doc-pos: 236 texts in 0.3s
+  encoded dir-templates-multilingual-minilm-doc-neg: 236 texts in 0.2s
+  templates [both/orig] baseline λ=0.0: nDCG@10=0.5691 pair=0.882 pos=0.912 neg=0.971
+  templates [both/orig] add_neg λ=0.25: nDCG@10=0.5572 pair=1.000 pos=1.000 neg=1.000
+  templates [both/orig] add_neg λ=0.5: nDCG@10=0.5012 pair=1.000 pos=1.000 neg=1.000
+  templates [both/orig] add_neg λ=1.0: nDCG@10=0.4054 pair=1.000 pos=1.000 neg=1.000
+  templates [both/orig] bipolar λ=0.25: nDCG@10=0.4555 pair=1.000 pos=1.000 neg=1.000
+  templates [both/orig] bipolar λ=0.5: nDCG@10=0.3833 pair=1.000 pos=1.000 neg=1.000
+  templates [both/orig] bipolar λ=1.0: nDCG@10=0.3833 pair=1.000 pos=1.000 neg=1.000
+  templates [both/orig] project_out λ=0.0: nDCG@10=0.5695 pair=0.809 pos=0.882 neg=0.926
+  templates [query_only/orig] baseline λ=0.0: nDCG@10=0.5691 pair=0.882 pos=0.912 neg=0.971
+  templates [query_only/orig] add_neg λ=0.25: nDCG@10=0.5687 pair=0.897 pos=0.912 neg=0.985
+  templates [query_only/orig] add_neg λ=0.5: nDCG@10=0.5665 pair=0.897 pos=0.912 neg=0.985
+  templates [query_only/orig] add_neg λ=1.0: nDCG@10=0.5599 pair=0.897 pos=0.912 neg=0.985
+  templates [query_only/orig] bipolar λ=0.25: nDCG@10=0.5512 pair=0.971 pos=0.985 neg=0.985
+  templates [query_only/orig] bipolar λ=0.5: nDCG@10=0.5155 pair=0.985 pos=1.000 neg=0.985
+  templates [query_only/orig] bipolar λ=1.0: nDCG@10=0.4057 pair=0.985 pos=0.985 neg=0.985
+  templates [query_only/orig] project_out λ=0.0: nDCG@10=0.5700 pair=0.794 pos=0.868 neg=0.926
+  templates [doc_only/orig] baseline λ=0.0: nDCG@10=0.5691 pair=0.882 pos=0.912 neg=0.971
+  templates [doc_only/orig] add_neg λ=0.25: nDCG@10=0.5558 pair=0.897 pos=1.000 neg=0.897
+  templates [doc_only/orig] add_neg λ=0.5: nDCG@10=0.4968 pair=0.647 pos=1.000 neg=0.647
+  templates [doc_only/orig] add_neg λ=1.0: nDCG@10=0.3896 pair=0.368 pos=1.000 neg=0.368
+  templates [doc_only/orig] bipolar λ=0.25: nDCG@10=0.5537 pair=0.853 pos=0.941 neg=0.912
+  templates [doc_only/orig] bipolar λ=0.5: nDCG@10=0.5188 pair=0.765 pos=0.941 neg=0.824
+  templates [doc_only/orig] bipolar λ=1.0: nDCG@10=0.4551 pair=0.676 pos=0.926 neg=0.750
+  templates [doc_only/orig] project_out λ=0.0: nDCG@10=0.5695 pair=0.809 pos=0.882 neg=0.926
+  templates [both/strict] baseline λ=0.0: nDCG@10=0.5691 pair=0.882 pos=0.912 neg=0.971
+  templates [both/strict] add_neg λ=0.25: nDCG@10=0.5590 pair=1.000 pos=1.000 neg=1.000
+  templates [both/strict] add_neg λ=0.5: nDCG@10=0.5136 pair=1.000 pos=1.000 neg=1.000
+  templates [both/strict] add_neg λ=1.0: nDCG@10=0.4404 pair=1.000 pos=1.000 neg=1.000
+  templates [both/strict] bipolar λ=0.25: nDCG@10=0.4760 pair=1.000 pos=1.000 neg=1.000
+  templates [both/strict] bipolar λ=0.5: nDCG@10=0.4233 pair=1.000 pos=1.000 neg=1.000
+  templates [both/strict] bipolar λ=1.0: nDCG@10=0.4229 pair=1.000 pos=1.000 neg=1.000
+  templates [both/strict] project_out λ=0.0: nDCG@10=0.5695 pair=0.809 pos=0.882 neg=0.926
+  templates [query_only/strict] baseline λ=0.0: nDCG@10=0.5691 pair=0.882 pos=0.912 neg=0.971
+  templates [query_only/strict] add_neg λ=0.25: nDCG@10=0.5689 pair=0.897 pos=0.912 neg=0.985
+  templates [query_only/strict] add_neg λ=0.5: nDCG@10=0.5677 pair=0.897 pos=0.912 neg=0.985
+  templates [query_only/strict] add_neg λ=1.0: nDCG@10=0.5646 pair=0.897 pos=0.912 neg=0.985
+  templates [query_only/strict] bipolar λ=0.25: nDCG@10=0.5510 pair=0.971 pos=0.985 neg=0.985
+  templates [query_only/strict] bipolar λ=0.5: nDCG@10=0.5150 pair=0.985 pos=1.000 neg=0.985
+  templates [query_only/strict] bipolar λ=1.0: nDCG@10=0.4064 pair=0.985 pos=0.985 neg=0.985
+  templates [query_only/strict] project_out λ=0.0: nDCG@10=0.5700 pair=0.794 pos=0.868 neg=0.926
+  baseline ordinary nDCG@10=0.5691 polarity pair=0.882 pos=0.912 neg=0.971 all-auto pair=0.901
+retrieval part done in 2083.4s
+corpus 32000 queries 2193 items 68
+stats {'n_sentences_docs': 115861, 'mean_sentences_per_doc': 3.62065625, 'docs_passage_flag': 13872, 'docs_sent_frac_zero': 18128, 'docs_sent_frac_one': 1509, 'docs_sent_frac_between': 12363, 'mean_sent_frac_docs': 0.19034427404403687, 'Dp_passage_flag': 25, 'Dn_passage_flag': 68, 'mean_sent_frac_Dp': 0.11907588690519333, 'mean_sent_frac_Dn': 0.39539971947669983, 'consistency_passage_vs_any_sentence': 32000}
+== bge-small-zh
+  encoded sent-bge-small-zh-docs: 115861 texts in 132.0s
+  encoded sent-bge-small-zh-polDn: 308 texts in 0.4s
+  matched stats {'ordinary_pairs_matched_sentence_neg_rate': 0.192, 'ordinary_top1_doc_matched_sentence_neg_rate': 0.151, 'Dp_matched_by_Qp_neg_rate': 0.0, 'Dn_matched_by_Qp_neg_rate': 0.985, 'Dp_matched_by_Qn_neg_rate': 0.0, 'Dn_matched_by_Qn_neg_rate': 1.0}
+  baseline passage nDCG@10=0.7189 pair=0.456; sent_pool nDCG@10=0.6219 pair=0.926; cos=0.905
+  unreviewed361 [both/passage] add_neg λ=0.25: nDCG@10=0.7044 pair=0.926 pos=0.926 neg=1.000
+  unreviewed361 [both/passage] add_neg λ=0.5: nDCG@10=0.6439 pair=0.956 pos=0.956 neg=1.000
+  unreviewed361 [both/passage] add_neg λ=1.0: nDCG@10=0.4824 pair=0.956 pos=0.956 neg=1.000
+  unreviewed361 [both/passage] bipolar λ=0.25: nDCG@10=0.5820 pair=0.971 pos=0.971 neg=1.000
+  unreviewed361 [both/passage] bipolar λ=0.5: nDCG@10=0.4678 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [both/passage] bipolar λ=1.0: nDCG@10=0.4645 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [both/sent_frac] add_neg λ=0.25: nDCG@10=0.7130 pair=0.809 pos=0.809 neg=1.000
+  unreviewed361 [both/sent_frac] add_neg λ=0.5: nDCG@10=0.6946 pair=0.941 pos=0.941 neg=1.000
+  unreviewed361 [both/sent_frac] add_neg λ=1.0: nDCG@10=0.6402 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [both/sent_frac] bipolar λ=0.25: nDCG@10=0.6802 pair=0.971 pos=0.971 neg=1.000
+  unreviewed361 [both/sent_frac] bipolar λ=0.5: nDCG@10=0.5864 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_frac] bipolar λ=1.0: nDCG@10=0.4805 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_match] add_neg λ=0.25: nDCG@10=0.7118 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_match] add_neg λ=0.5: nDCG@10=0.6809 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_match] add_neg λ=1.0: nDCG@10=0.6267 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_match] bipolar λ=0.25: nDCG@10=0.6598 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_match] bipolar λ=0.5: nDCG@10=0.6193 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_match] bipolar λ=1.0: nDCG@10=0.6113 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_pool] add_neg λ=0.25: nDCG@10=0.6185 pair=0.971 pos=0.985 neg=0.985
+  unreviewed361 [both/sent_pool] add_neg λ=0.5: nDCG@10=0.5950 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [both/sent_pool] add_neg λ=1.0: nDCG@10=0.5344 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_pool] bipolar λ=0.25: nDCG@10=0.5781 pair=0.971 pos=0.971 neg=1.000
+  unreviewed361 [both/sent_pool] bipolar λ=0.5: nDCG@10=0.4971 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [both/sent_pool] bipolar λ=1.0: nDCG@10=0.4207 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [doc_only/passage] add_neg λ=0.25: nDCG@10=0.7048 pair=0.647 pos=0.926 neg=0.721
+  unreviewed361 [doc_only/passage] add_neg λ=0.5: nDCG@10=0.6433 pair=0.221 pos=0.956 neg=0.265
+  unreviewed361 [doc_only/passage] add_neg λ=1.0: nDCG@10=0.4648 pair=0.044 pos=0.956 neg=0.088
+  unreviewed361 [doc_only/passage] bipolar λ=0.25: nDCG@10=0.7086 pair=0.809 pos=0.897 neg=0.912
+  unreviewed361 [doc_only/passage] bipolar λ=0.5: nDCG@10=0.6854 pair=0.721 pos=0.956 neg=0.765
+  unreviewed361 [doc_only/passage] bipolar λ=1.0: nDCG@10=0.6025 pair=0.618 pos=0.956 neg=0.662
+  unreviewed361 [doc_only/sent_frac] add_neg λ=0.25: nDCG@10=0.7137 pair=0.662 pos=0.809 neg=0.853
+  unreviewed361 [doc_only/sent_frac] add_neg λ=0.5: nDCG@10=0.6994 pair=0.647 pos=0.941 neg=0.706
+  unreviewed361 [doc_only/sent_frac] add_neg λ=1.0: nDCG@10=0.6532 pair=0.397 pos=0.985 neg=0.412
+  unreviewed361 [doc_only/sent_frac] bipolar λ=0.25: nDCG@10=0.7162 pair=0.206 pos=0.250 neg=0.956
+  unreviewed361 [doc_only/sent_frac] bipolar λ=0.5: nDCG@10=0.6847 pair=0.103 pos=0.191 neg=0.912
+  unreviewed361 [doc_only/sent_frac] bipolar λ=1.0: nDCG@10=0.4907 pair=0.044 pos=0.162 neg=0.882
+  unreviewed361 [doc_only/sent_match] add_neg λ=0.25: nDCG@10=0.7129 pair=0.632 pos=1.000 neg=0.632
+  unreviewed361 [doc_only/sent_match] add_neg λ=0.5: nDCG@10=0.6865 pair=0.162 pos=1.000 neg=0.162
+  unreviewed361 [doc_only/sent_match] add_neg λ=1.0: nDCG@10=0.6215 pair=0.000 pos=1.000 neg=0.000
+  unreviewed361 [doc_only/sent_match] bipolar λ=0.25: nDCG@10=0.7143 pair=0.926 pos=0.956 neg=0.971
+  unreviewed361 [doc_only/sent_match] bipolar λ=0.5: nDCG@10=0.7030 pair=0.941 pos=0.985 neg=0.956
+  unreviewed361 [doc_only/sent_match] bipolar λ=1.0: nDCG@10=0.6675 pair=0.868 pos=0.985 neg=0.882
+  unreviewed361 [doc_only/sent_pool] add_neg λ=0.25: nDCG@10=0.6177 pair=0.824 pos=0.985 neg=0.838
+  unreviewed361 [doc_only/sent_pool] add_neg λ=0.5: nDCG@10=0.5996 pair=0.676 pos=0.985 neg=0.691
+  unreviewed361 [doc_only/sent_pool] add_neg λ=1.0: nDCG@10=0.5423 pair=0.412 pos=1.000 neg=0.412
+  unreviewed361 [doc_only/sent_pool] bipolar λ=0.25: nDCG@10=0.6043 pair=0.191 pos=0.250 neg=0.941
+  unreviewed361 [doc_only/sent_pool] bipolar λ=0.5: nDCG@10=0.5349 pair=0.059 pos=0.162 neg=0.897
+  unreviewed361 [doc_only/sent_pool] bipolar λ=1.0: nDCG@10=0.3035 pair=0.059 pos=0.162 neg=0.897
+  templates [both/passage] add_neg λ=0.25: nDCG@10=0.7055 pair=0.926 pos=0.926 neg=1.000
+  templates [both/passage] add_neg λ=0.5: nDCG@10=0.6457 pair=0.956 pos=0.956 neg=1.000
+  templates [both/passage] add_neg λ=1.0: nDCG@10=0.4838 pair=0.956 pos=0.956 neg=1.000
+  templates [both/passage] bipolar λ=0.25: nDCG@10=0.5827 pair=0.971 pos=0.971 neg=1.000
+  templates [both/passage] bipolar λ=0.5: nDCG@10=0.4678 pair=0.985 pos=0.985 neg=1.000
+  templates [both/passage] bipolar λ=1.0: nDCG@10=0.4640 pair=0.985 pos=0.985 neg=1.000
+  templates [both/sent_frac] add_neg λ=0.25: nDCG@10=0.7129 pair=0.809 pos=0.809 neg=1.000
+  templates [both/sent_frac] add_neg λ=0.5: nDCG@10=0.6957 pair=0.941 pos=0.941 neg=1.000
+  templates [both/sent_frac] add_neg λ=1.0: nDCG@10=0.6421 pair=0.985 pos=0.985 neg=1.000
+  templates [both/sent_frac] bipolar λ=0.25: nDCG@10=0.6797 pair=0.971 pos=0.971 neg=1.000
+  templates [both/sent_frac] bipolar λ=0.5: nDCG@10=0.5877 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_frac] bipolar λ=1.0: nDCG@10=0.4802 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_match] add_neg λ=0.25: nDCG@10=0.7124 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_match] add_neg λ=0.5: nDCG@10=0.6817 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_match] add_neg λ=1.0: nDCG@10=0.6271 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_match] bipolar λ=0.25: nDCG@10=0.6597 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_match] bipolar λ=0.5: nDCG@10=0.6184 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_match] bipolar λ=1.0: nDCG@10=0.6100 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_pool] add_neg λ=0.25: nDCG@10=0.6176 pair=0.971 pos=0.985 neg=0.985
+  templates [both/sent_pool] add_neg λ=0.5: nDCG@10=0.5929 pair=0.985 pos=0.985 neg=1.000
+  templates [both/sent_pool] add_neg λ=1.0: nDCG@10=0.5340 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_pool] bipolar λ=0.25: nDCG@10=0.5777 pair=0.985 pos=0.985 neg=1.000
+  templates [both/sent_pool] bipolar λ=0.5: nDCG@10=0.4968 pair=0.985 pos=0.985 neg=1.000
+  templates [both/sent_pool] bipolar λ=1.0: nDCG@10=0.4221 pair=1.000 pos=1.000 neg=1.000
+  templates [doc_only/passage] add_neg λ=0.25: nDCG@10=0.7061 pair=0.662 pos=0.926 neg=0.735
+  templates [doc_only/passage] add_neg λ=0.5: nDCG@10=0.6456 pair=0.235 pos=0.956 neg=0.279
+  templates [doc_only/passage] add_neg λ=1.0: nDCG@10=0.4682 pair=0.029 pos=0.956 neg=0.074
+  templates [doc_only/passage] bipolar λ=0.25: nDCG@10=0.7105 pair=0.794 pos=0.882 neg=0.912
+  templates [doc_only/passage] bipolar λ=0.5: nDCG@10=0.6898 pair=0.691 pos=0.926 neg=0.765
+  templates [doc_only/passage] bipolar λ=1.0: nDCG@10=0.6223 pair=0.647 pos=0.941 neg=0.706
+  templates [doc_only/sent_frac] add_neg λ=0.25: nDCG@10=0.7139 pair=0.662 pos=0.809 neg=0.853
+  templates [doc_only/sent_frac] add_neg λ=0.5: nDCG@10=0.7011 pair=0.676 pos=0.941 neg=0.735
+  templates [doc_only/sent_frac] add_neg λ=1.0: nDCG@10=0.6551 pair=0.412 pos=0.985 neg=0.426
+  templates [doc_only/sent_frac] bipolar λ=0.25: nDCG@10=0.7177 pair=0.206 pos=0.250 neg=0.956
+  templates [doc_only/sent_frac] bipolar λ=0.5: nDCG@10=0.6822 pair=0.103 pos=0.191 neg=0.912
+  templates [doc_only/sent_frac] bipolar λ=1.0: nDCG@10=0.4765 pair=0.059 pos=0.162 neg=0.897
+  templates [doc_only/sent_match] add_neg λ=0.25: nDCG@10=0.7144 pair=0.647 pos=1.000 neg=0.647
+  templates [doc_only/sent_match] add_neg λ=0.5: nDCG@10=0.6878 pair=0.162 pos=1.000 neg=0.162
+  templates [doc_only/sent_match] add_neg λ=1.0: nDCG@10=0.6238 pair=0.000 pos=1.000 neg=0.000
+  templates [doc_only/sent_match] bipolar λ=0.25: nDCG@10=0.7145 pair=0.926 pos=0.941 neg=0.985
+  templates [doc_only/sent_match] bipolar λ=0.5: nDCG@10=0.7013 pair=0.941 pos=0.956 neg=0.985
+  templates [doc_only/sent_match] bipolar λ=1.0: nDCG@10=0.6718 pair=0.941 pos=0.971 neg=0.971
+  templates [doc_only/sent_pool] add_neg λ=0.25: nDCG@10=0.6170 pair=0.824 pos=0.985 neg=0.838
+  templates [doc_only/sent_pool] add_neg λ=0.5: nDCG@10=0.5975 pair=0.662 pos=0.985 neg=0.676
+  templates [doc_only/sent_pool] add_neg λ=1.0: nDCG@10=0.5420 pair=0.382 pos=1.000 neg=0.382
+  templates [doc_only/sent_pool] bipolar λ=0.25: nDCG@10=0.6044 pair=0.191 pos=0.265 neg=0.926
+  templates [doc_only/sent_pool] bipolar λ=0.5: nDCG@10=0.5311 pair=0.074 pos=0.176 neg=0.897
+  templates [doc_only/sent_pool] bipolar λ=1.0: nDCG@10=0.2935 pair=0.059 pos=0.162 neg=0.897
+== bge-base-zh
+  encoded sent-bge-base-zh-docs: 115861 texts in 8407.3s
+  encoded sent-bge-base-zh-polDn: 308 texts in 2.1s
+  matched stats {'ordinary_pairs_matched_sentence_neg_rate': 0.185, 'ordinary_top1_doc_matched_sentence_neg_rate': 0.149, 'Dp_matched_by_Qp_neg_rate': 0.0, 'Dn_matched_by_Qp_neg_rate': 0.971, 'Dp_matched_by_Qn_neg_rate': 0.0, 'Dn_matched_by_Qn_neg_rate': 1.0}
+  baseline passage nDCG@10=0.8550 pair=0.588; sent_pool nDCG@10=0.7192 pair=0.985; cos=0.858
+  unreviewed361 [both/passage] add_neg λ=0.25: nDCG@10=0.8498 pair=0.897 pos=0.897 neg=1.000
+  unreviewed361 [both/passage] add_neg λ=0.5: nDCG@10=0.8055 pair=0.926 pos=0.926 neg=1.000
+  unreviewed361 [both/passage] add_neg λ=1.0: nDCG@10=0.6278 pair=0.941 pos=0.941 neg=1.000
+  unreviewed361 [both/passage] bipolar λ=0.25: nDCG@10=0.7422 pair=0.971 pos=0.971 neg=1.000
+  unreviewed361 [both/passage] bipolar λ=0.5: nDCG@10=0.5574 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [both/passage] bipolar λ=1.0: nDCG@10=0.5550 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_frac] add_neg λ=0.25: nDCG@10=0.8522 pair=0.838 pos=0.838 neg=1.000
+  unreviewed361 [both/sent_frac] add_neg λ=0.5: nDCG@10=0.8372 pair=0.926 pos=0.926 neg=1.000
+  unreviewed361 [both/sent_frac] add_neg λ=1.0: nDCG@10=0.7872 pair=0.971 pos=0.971 neg=1.000
+  unreviewed361 [both/sent_frac] bipolar λ=0.25: nDCG@10=0.8239 pair=0.971 pos=0.971 neg=1.000
+  unreviewed361 [both/sent_frac] bipolar λ=0.5: nDCG@10=0.7217 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [both/sent_frac] bipolar λ=1.0: nDCG@10=0.5949 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_match] add_neg λ=0.25: nDCG@10=0.8510 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [both/sent_match] add_neg λ=0.5: nDCG@10=0.8248 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_match] add_neg λ=1.0: nDCG@10=0.7583 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_match] bipolar λ=0.25: nDCG@10=0.8036 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_match] bipolar λ=0.5: nDCG@10=0.7369 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_match] bipolar λ=1.0: nDCG@10=0.7337 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_pool] add_neg λ=0.25: nDCG@10=0.7135 pair=0.956 pos=0.956 neg=1.000
+  unreviewed361 [both/sent_pool] add_neg λ=0.5: nDCG@10=0.6995 pair=0.956 pos=0.956 neg=1.000
+  unreviewed361 [both/sent_pool] add_neg λ=1.0: nDCG@10=0.6446 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [both/sent_pool] bipolar λ=0.25: nDCG@10=0.6851 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_pool] bipolar λ=0.5: nDCG@10=0.5995 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_pool] bipolar λ=1.0: nDCG@10=0.5131 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [doc_only/passage] add_neg λ=0.25: nDCG@10=0.8498 pair=0.838 pos=0.897 neg=0.941
+  unreviewed361 [doc_only/passage] add_neg λ=0.5: nDCG@10=0.8089 pair=0.618 pos=0.926 neg=0.691
+  unreviewed361 [doc_only/passage] add_neg λ=1.0: nDCG@10=0.6177 pair=0.294 pos=0.941 neg=0.353
+  unreviewed361 [doc_only/passage] bipolar λ=0.25: nDCG@10=0.8512 pair=0.824 pos=0.853 neg=0.971
+  unreviewed361 [doc_only/passage] bipolar λ=0.5: nDCG@10=0.8360 pair=0.838 pos=0.868 neg=0.971
+  unreviewed361 [doc_only/passage] bipolar λ=1.0: nDCG@10=0.7708 pair=0.853 pos=0.941 neg=0.912
+  unreviewed361 [doc_only/sent_frac] add_neg λ=0.25: nDCG@10=0.8529 pair=0.750 pos=0.838 neg=0.912
+  unreviewed361 [doc_only/sent_frac] add_neg λ=0.5: nDCG@10=0.8438 pair=0.765 pos=0.926 neg=0.838
+  unreviewed361 [doc_only/sent_frac] add_neg λ=1.0: nDCG@10=0.8067 pair=0.588 pos=0.971 neg=0.618
+  unreviewed361 [doc_only/sent_frac] bipolar λ=0.25: nDCG@10=0.8535 pair=0.368 pos=0.412 neg=0.956
+  unreviewed361 [doc_only/sent_frac] bipolar λ=0.5: nDCG@10=0.8335 pair=0.176 pos=0.235 neg=0.941
+  unreviewed361 [doc_only/sent_frac] bipolar λ=1.0: nDCG@10=0.6968 pair=0.059 pos=0.162 neg=0.897
+  unreviewed361 [doc_only/sent_match] add_neg λ=0.25: nDCG@10=0.8512 pair=0.868 pos=0.985 neg=0.882
+  unreviewed361 [doc_only/sent_match] add_neg λ=0.5: nDCG@10=0.8311 pair=0.485 pos=1.000 neg=0.485
+  unreviewed361 [doc_only/sent_match] add_neg λ=1.0: nDCG@10=0.7579 pair=0.118 pos=1.000 neg=0.118
+  unreviewed361 [doc_only/sent_match] bipolar λ=0.25: nDCG@10=0.8534 pair=0.868 pos=0.897 neg=0.971
+  unreviewed361 [doc_only/sent_match] bipolar λ=0.5: nDCG@10=0.8440 pair=0.868 pos=0.897 neg=0.971
+  unreviewed361 [doc_only/sent_match] bipolar λ=1.0: nDCG@10=0.8127 pair=0.912 pos=0.971 neg=0.941
+  unreviewed361 [doc_only/sent_pool] add_neg λ=0.25: nDCG@10=0.7167 pair=0.912 pos=0.956 neg=0.956
+  unreviewed361 [doc_only/sent_pool] add_neg λ=0.5: nDCG@10=0.7093 pair=0.838 pos=0.956 neg=0.882
+  unreviewed361 [doc_only/sent_pool] add_neg λ=1.0: nDCG@10=0.6622 pair=0.676 pos=0.985 neg=0.691
+  unreviewed361 [doc_only/sent_pool] bipolar λ=0.25: nDCG@10=0.7015 pair=0.368 pos=0.397 neg=0.971
+  unreviewed361 [doc_only/sent_pool] bipolar λ=0.5: nDCG@10=0.6512 pair=0.118 pos=0.191 neg=0.926
+  unreviewed361 [doc_only/sent_pool] bipolar λ=1.0: nDCG@10=0.4568 pair=0.059 pos=0.147 neg=0.912
+  templates [both/passage] add_neg λ=0.25: nDCG@10=0.8473 pair=0.912 pos=0.912 neg=1.000
+  templates [both/passage] add_neg λ=0.5: nDCG@10=0.8042 pair=0.941 pos=0.941 neg=1.000
+  templates [both/passage] add_neg λ=1.0: nDCG@10=0.6313 pair=0.941 pos=0.941 neg=1.000
+  templates [both/passage] bipolar λ=0.25: nDCG@10=0.7337 pair=0.985 pos=0.985 neg=1.000
+  templates [both/passage] bipolar λ=0.5: nDCG@10=0.5572 pair=1.000 pos=1.000 neg=1.000
+  templates [both/passage] bipolar λ=1.0: nDCG@10=0.5549 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_frac] add_neg λ=0.25: nDCG@10=0.8512 pair=0.853 pos=0.853 neg=1.000
+  templates [both/sent_frac] add_neg λ=0.5: nDCG@10=0.8362 pair=0.941 pos=0.941 neg=1.000
+  templates [both/sent_frac] add_neg λ=1.0: nDCG@10=0.7848 pair=0.971 pos=0.971 neg=1.000
+  templates [both/sent_frac] bipolar λ=0.25: nDCG@10=0.8197 pair=0.956 pos=0.956 neg=1.000
+  templates [both/sent_frac] bipolar λ=0.5: nDCG@10=0.7119 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_frac] bipolar λ=1.0: nDCG@10=0.5845 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_match] add_neg λ=0.25: nDCG@10=0.8493 pair=0.985 pos=0.985 neg=1.000
+  templates [both/sent_match] add_neg λ=0.5: nDCG@10=0.8242 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_match] add_neg λ=1.0: nDCG@10=0.7587 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_match] bipolar λ=0.25: nDCG@10=0.8008 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_match] bipolar λ=0.5: nDCG@10=0.7365 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_match] bipolar λ=1.0: nDCG@10=0.7320 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_pool] add_neg λ=0.25: nDCG@10=0.7120 pair=0.971 pos=0.971 neg=1.000
+  templates [both/sent_pool] add_neg λ=0.5: nDCG@10=0.6956 pair=0.971 pos=0.971 neg=1.000
+  templates [both/sent_pool] add_neg λ=1.0: nDCG@10=0.6395 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_pool] bipolar λ=0.25: nDCG@10=0.6774 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_pool] bipolar λ=0.5: nDCG@10=0.5841 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_pool] bipolar λ=1.0: nDCG@10=0.4940 pair=1.000 pos=1.000 neg=1.000
+  templates [doc_only/passage] add_neg λ=0.25: nDCG@10=0.8476 pair=0.868 pos=0.912 neg=0.956
+  templates [doc_only/passage] add_neg λ=0.5: nDCG@10=0.8066 pair=0.662 pos=0.941 neg=0.721
+  templates [doc_only/passage] add_neg λ=1.0: nDCG@10=0.6231 pair=0.279 pos=0.941 neg=0.338
+  templates [doc_only/passage] bipolar λ=0.25: nDCG@10=0.8481 pair=0.853 pos=0.882 neg=0.971
+  templates [doc_only/passage] bipolar λ=0.5: nDCG@10=0.8305 pair=0.838 pos=0.882 neg=0.956
+  templates [doc_only/passage] bipolar λ=1.0: nDCG@10=0.7730 pair=0.765 pos=0.882 neg=0.882
+  templates [doc_only/sent_frac] add_neg λ=0.25: nDCG@10=0.8519 pair=0.779 pos=0.853 neg=0.926
+  templates [doc_only/sent_frac] add_neg λ=0.5: nDCG@10=0.8430 pair=0.809 pos=0.941 neg=0.868
+  templates [doc_only/sent_frac] add_neg λ=1.0: nDCG@10=0.8035 pair=0.588 pos=0.971 neg=0.618
+  templates [doc_only/sent_frac] bipolar λ=0.25: nDCG@10=0.8521 pair=0.368 pos=0.412 neg=0.956
+  templates [doc_only/sent_frac] bipolar λ=0.5: nDCG@10=0.8329 pair=0.176 pos=0.235 neg=0.941
+  templates [doc_only/sent_frac] bipolar λ=1.0: nDCG@10=0.6858 pair=0.088 pos=0.176 neg=0.912
+  templates [doc_only/sent_match] add_neg λ=0.25: nDCG@10=0.8497 pair=0.882 pos=0.985 neg=0.897
+  templates [doc_only/sent_match] add_neg λ=0.5: nDCG@10=0.8307 pair=0.544 pos=1.000 neg=0.544
+  templates [doc_only/sent_match] add_neg λ=1.0: nDCG@10=0.7600 pair=0.132 pos=1.000 neg=0.132
+  templates [doc_only/sent_match] bipolar λ=0.25: nDCG@10=0.8521 pair=0.926 pos=0.941 neg=0.985
+  templates [doc_only/sent_match] bipolar λ=0.5: nDCG@10=0.8407 pair=0.882 pos=0.912 neg=0.971
+  templates [doc_only/sent_match] bipolar λ=1.0: nDCG@10=0.8130 pair=0.882 pos=0.912 neg=0.971
+  templates [doc_only/sent_pool] add_neg λ=0.25: nDCG@10=0.7142 pair=0.926 pos=0.971 neg=0.956
+  templates [doc_only/sent_pool] add_neg λ=0.5: nDCG@10=0.7036 pair=0.809 pos=0.971 neg=0.838
+  templates [doc_only/sent_pool] add_neg λ=1.0: nDCG@10=0.6552 pair=0.647 pos=1.000 neg=0.647
+  templates [doc_only/sent_pool] bipolar λ=0.25: nDCG@10=0.7052 pair=0.441 pos=0.471 neg=0.971
+  templates [doc_only/sent_pool] bipolar λ=0.5: nDCG@10=0.6546 pair=0.118 pos=0.191 neg=0.926
+  templates [doc_only/sent_pool] bipolar λ=1.0: nDCG@10=0.4555 pair=0.059 pos=0.147 neg=0.912
+== multilingual-minilm
+  encoded sent-multilingual-minilm-docs: 115861 texts in 241.3s
+  encoded sent-multilingual-minilm-polDn: 308 texts in 0.7s
+  matched stats {'ordinary_pairs_matched_sentence_neg_rate': 0.155, 'ordinary_top1_doc_matched_sentence_neg_rate': 0.155, 'Dp_matched_by_Qp_neg_rate': 0.0, 'Dn_matched_by_Qp_neg_rate': 0.868, 'Dp_matched_by_Qn_neg_rate': 0.0, 'Dn_matched_by_Qn_neg_rate': 1.0}
+  baseline passage nDCG@10=0.5691 pair=0.882; sent_pool nDCG@10=0.4682 pair=0.971; cos=0.908
+  unreviewed361 [both/passage] add_neg λ=0.25: nDCG@10=0.5536 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/passage] add_neg λ=0.5: nDCG@10=0.4914 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/passage] add_neg λ=1.0: nDCG@10=0.3994 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/passage] bipolar λ=0.25: nDCG@10=0.4501 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/passage] bipolar λ=0.5: nDCG@10=0.3831 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/passage] bipolar λ=1.0: nDCG@10=0.3816 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_frac] add_neg λ=0.25: nDCG@10=0.5647 pair=0.971 pos=0.971 neg=1.000
+  unreviewed361 [both/sent_frac] add_neg λ=0.5: nDCG@10=0.5502 pair=0.971 pos=0.971 neg=1.000
+  unreviewed361 [both/sent_frac] add_neg λ=1.0: nDCG@10=0.4987 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_frac] bipolar λ=0.25: nDCG@10=0.5336 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_frac] bipolar λ=0.5: nDCG@10=0.4639 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_frac] bipolar λ=1.0: nDCG@10=0.3948 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_match] add_neg λ=0.25: nDCG@10=0.5636 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_match] add_neg λ=0.5: nDCG@10=0.5394 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_match] add_neg λ=1.0: nDCG@10=0.5066 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_match] bipolar λ=0.25: nDCG@10=0.5231 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_match] bipolar λ=0.5: nDCG@10=0.4968 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_match] bipolar λ=1.0: nDCG@10=0.4958 pair=1.000 pos=1.000 neg=1.000
+  unreviewed361 [both/sent_pool] add_neg λ=0.25: nDCG@10=0.4602 pair=0.956 pos=0.956 neg=1.000
+  unreviewed361 [both/sent_pool] add_neg λ=0.5: nDCG@10=0.4430 pair=0.956 pos=0.956 neg=1.000
+  unreviewed361 [both/sent_pool] add_neg λ=1.0: nDCG@10=0.3994 pair=0.985 pos=0.985 neg=1.000
+  unreviewed361 [both/sent_pool] bipolar λ=0.25: nDCG@10=0.4353 pair=0.956 pos=0.956 neg=1.000
+  unreviewed361 [both/sent_pool] bipolar λ=0.5: nDCG@10=0.3895 pair=0.956 pos=0.956 neg=1.000
+  unreviewed361 [both/sent_pool] bipolar λ=1.0: nDCG@10=0.3462 pair=0.971 pos=0.971 neg=1.000
+  unreviewed361 [doc_only/passage] add_neg λ=0.25: nDCG@10=0.5505 pair=0.897 pos=1.000 neg=0.897
+  unreviewed361 [doc_only/passage] add_neg λ=0.5: nDCG@10=0.4848 pair=0.632 pos=1.000 neg=0.632
+  unreviewed361 [doc_only/passage] add_neg λ=1.0: nDCG@10=0.3805 pair=0.368 pos=1.000 neg=0.368
+  unreviewed361 [doc_only/passage] bipolar λ=0.25: nDCG@10=0.5478 pair=0.897 pos=0.956 neg=0.941
+  unreviewed361 [doc_only/passage] bipolar λ=0.5: nDCG@10=0.5034 pair=0.809 pos=0.956 neg=0.853
+  unreviewed361 [doc_only/passage] bipolar λ=1.0: nDCG@10=0.4350 pair=0.750 pos=0.971 neg=0.779
+  unreviewed361 [doc_only/sent_frac] add_neg λ=0.25: nDCG@10=0.5631 pair=0.897 pos=0.971 neg=0.926
+  unreviewed361 [doc_only/sent_frac] add_neg λ=0.5: nDCG@10=0.5474 pair=0.853 pos=0.971 neg=0.882
+  unreviewed361 [doc_only/sent_frac] add_neg λ=1.0: nDCG@10=0.5039 pair=0.676 pos=1.000 neg=0.676
+  unreviewed361 [doc_only/sent_frac] bipolar λ=0.25: nDCG@10=0.5660 pair=0.647 pos=0.676 neg=0.971
+  unreviewed361 [doc_only/sent_frac] bipolar λ=0.5: nDCG@10=0.5524 pair=0.250 pos=0.309 neg=0.941
+  unreviewed361 [doc_only/sent_frac] bipolar λ=1.0: nDCG@10=0.4535 pair=0.132 pos=0.221 neg=0.912
+  unreviewed361 [doc_only/sent_match] add_neg λ=0.25: nDCG@10=0.5610 pair=0.926 pos=1.000 neg=0.926
+  unreviewed361 [doc_only/sent_match] add_neg λ=0.5: nDCG@10=0.5358 pair=0.588 pos=1.000 neg=0.588
+  unreviewed361 [doc_only/sent_match] add_neg λ=1.0: nDCG@10=0.4972 pair=0.250 pos=1.000 neg=0.250
+  unreviewed361 [doc_only/sent_match] bipolar λ=0.25: nDCG@10=0.5600 pair=0.926 pos=0.926 neg=1.000
+  unreviewed361 [doc_only/sent_match] bipolar λ=0.5: nDCG@10=0.5457 pair=0.824 pos=0.853 neg=0.971
+  unreviewed361 [doc_only/sent_match] bipolar λ=1.0: nDCG@10=0.5169 pair=0.809 pos=0.838 neg=0.971
+  unreviewed361 [doc_only/sent_pool] add_neg λ=0.25: nDCG@10=0.4600 pair=0.926 pos=0.956 neg=0.971
+  unreviewed361 [doc_only/sent_pool] add_neg λ=0.5: nDCG@10=0.4423 pair=0.853 pos=0.956 neg=0.897
+  unreviewed361 [doc_only/sent_pool] add_neg λ=1.0: nDCG@10=0.4008 pair=0.647 pos=0.985 neg=0.662
+  unreviewed361 [doc_only/sent_pool] bipolar λ=0.25: nDCG@10=0.4634 pair=0.368 pos=0.397 neg=0.971
+  unreviewed361 [doc_only/sent_pool] bipolar λ=0.5: nDCG@10=0.4268 pair=0.162 pos=0.221 neg=0.941
+  unreviewed361 [doc_only/sent_pool] bipolar λ=1.0: nDCG@10=0.2924 pair=0.074 pos=0.162 neg=0.912
+  templates [both/passage] add_neg λ=0.25: nDCG@10=0.5572 pair=1.000 pos=1.000 neg=1.000
+  templates [both/passage] add_neg λ=0.5: nDCG@10=0.5012 pair=1.000 pos=1.000 neg=1.000
+  templates [both/passage] add_neg λ=1.0: nDCG@10=0.4054 pair=1.000 pos=1.000 neg=1.000
+  templates [both/passage] bipolar λ=0.25: nDCG@10=0.4555 pair=1.000 pos=1.000 neg=1.000
+  templates [both/passage] bipolar λ=0.5: nDCG@10=0.3833 pair=1.000 pos=1.000 neg=1.000
+  templates [both/passage] bipolar λ=1.0: nDCG@10=0.3833 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_frac] add_neg λ=0.25: nDCG@10=0.5652 pair=0.956 pos=0.971 neg=0.985
+  templates [both/sent_frac] add_neg λ=0.5: nDCG@10=0.5513 pair=0.971 pos=0.971 neg=1.000
+  templates [both/sent_frac] add_neg λ=1.0: nDCG@10=0.5053 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_frac] bipolar λ=0.25: nDCG@10=0.5367 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_frac] bipolar λ=0.5: nDCG@10=0.4650 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_frac] bipolar λ=1.0: nDCG@10=0.3960 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_match] add_neg λ=0.25: nDCG@10=0.5647 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_match] add_neg λ=0.5: nDCG@10=0.5423 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_match] add_neg λ=1.0: nDCG@10=0.5073 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_match] bipolar λ=0.25: nDCG@10=0.5246 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_match] bipolar λ=0.5: nDCG@10=0.4962 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_match] bipolar λ=1.0: nDCG@10=0.4961 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_pool] add_neg λ=0.25: nDCG@10=0.4614 pair=0.971 pos=0.971 neg=1.000
+  templates [both/sent_pool] add_neg λ=0.5: nDCG@10=0.4435 pair=0.971 pos=0.971 neg=1.000
+  templates [both/sent_pool] add_neg λ=1.0: nDCG@10=0.3998 pair=1.000 pos=1.000 neg=1.000
+  templates [both/sent_pool] bipolar λ=0.25: nDCG@10=0.4378 pair=0.956 pos=0.956 neg=1.000
+  templates [both/sent_pool] bipolar λ=0.5: nDCG@10=0.3910 pair=0.956 pos=0.956 neg=1.000
+  templates [both/sent_pool] bipolar λ=1.0: nDCG@10=0.3449 pair=0.985 pos=0.985 neg=1.000
+  templates [doc_only/passage] add_neg λ=0.25: nDCG@10=0.5558 pair=0.897 pos=1.000 neg=0.897
+  templates [doc_only/passage] add_neg λ=0.5: nDCG@10=0.4968 pair=0.647 pos=1.000 neg=0.647
+  templates [doc_only/passage] add_neg λ=1.0: nDCG@10=0.3896 pair=0.368 pos=1.000 neg=0.368
+  templates [doc_only/passage] bipolar λ=0.25: nDCG@10=0.5537 pair=0.853 pos=0.941 neg=0.912
+  templates [doc_only/passage] bipolar λ=0.5: nDCG@10=0.5188 pair=0.765 pos=0.941 neg=0.824
+  templates [doc_only/passage] bipolar λ=1.0: nDCG@10=0.4551 pair=0.676 pos=0.926 neg=0.750
+  templates [doc_only/sent_frac] add_neg λ=0.25: nDCG@10=0.5638 pair=0.912 pos=0.971 neg=0.941
+  templates [doc_only/sent_frac] add_neg λ=0.5: nDCG@10=0.5509 pair=0.868 pos=0.971 neg=0.897
+  templates [doc_only/sent_frac] add_neg λ=1.0: nDCG@10=0.5120 pair=0.735 pos=1.000 neg=0.735
+  templates [doc_only/sent_frac] bipolar λ=0.25: nDCG@10=0.5667 pair=0.574 pos=0.603 neg=0.971
+  templates [doc_only/sent_frac] bipolar λ=0.5: nDCG@10=0.5476 pair=0.235 pos=0.294 neg=0.941
+  templates [doc_only/sent_frac] bipolar λ=1.0: nDCG@10=0.4230 pair=0.132 pos=0.221 neg=0.912
+  templates [doc_only/sent_match] add_neg λ=0.25: nDCG@10=0.5630 pair=0.956 pos=1.000 neg=0.956
+  templates [doc_only/sent_match] add_neg λ=0.5: nDCG@10=0.5407 pair=0.691 pos=1.000 neg=0.691
+  templates [doc_only/sent_match] add_neg λ=1.0: nDCG@10=0.5001 pair=0.338 pos=1.000 neg=0.338
+  templates [doc_only/sent_match] bipolar λ=0.25: nDCG@10=0.5606 pair=0.897 pos=0.912 neg=0.985
+  templates [doc_only/sent_match] bipolar λ=0.5: nDCG@10=0.5476 pair=0.824 pos=0.838 neg=0.985
+  templates [doc_only/sent_match] bipolar λ=1.0: nDCG@10=0.5200 pair=0.721 pos=0.750 neg=0.971
+  templates [doc_only/sent_pool] add_neg λ=0.25: nDCG@10=0.4611 pair=0.926 pos=0.971 neg=0.956
+  templates [doc_only/sent_pool] add_neg λ=0.5: nDCG@10=0.4435 pair=0.853 pos=0.971 neg=0.882
+  templates [doc_only/sent_pool] add_neg λ=1.0: nDCG@10=0.4018 pair=0.721 pos=1.000 neg=0.721
+  templates [doc_only/sent_pool] bipolar λ=0.25: nDCG@10=0.4621 pair=0.426 pos=0.456 neg=0.971
+  templates [doc_only/sent_pool] bipolar λ=0.5: nDCG@10=0.4174 pair=0.176 pos=0.221 neg=0.956
+  templates [doc_only/sent_pool] bipolar λ=1.0: nDCG@10=0.2708 pair=0.088 pos=0.162 neg=0.926
+sentence-doc part done in 10442.2s
