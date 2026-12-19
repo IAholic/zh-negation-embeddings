@@ -2,7 +2,7 @@
 
 研究问题：常用的小型中文句子向量模型，能不能区分一个句子和它的否定形式？当查询或候选句本身带否定词时，相似度排序会不会出错？
 
-本仓库记录一个 CPU 上可复现的诊断实验。目前完成了基线、多模型对比、池化方式对照、一轮训练无关的否定方向修正（含副作用对照），以及在抽样的真实中文检索语料（T2Retrieval 子集）上的普通检索、构造否定查询评测和修正副作用测量。
+本仓库记录一个 CPU 上可复现的诊断实验。目前完成了基线、多模型对比、池化方式对照、一轮训练无关的否定方向修正（含副作用对照）、在抽样的真实中文检索语料（T2Retrieval 子集）上的普通检索、构造否定查询评测和修正副作用测量，以及把文档侧否定判断改为按句子的对照。
 
 ## 背景与已有研究
 
@@ -86,6 +86,9 @@ python scripts/prepare_retrieval.py
 python scripts/evaluate_retrieval.py
 python scripts/summarize_retrieval.py
 python scripts/evaluate_retrieval_sensitivity.py
+# 文档侧否定判断改为按句子
+python scripts/evaluate_sentence_doc_negation.py
+python scripts/summarize_sentence_doc_negation.py
 ~~~
 
 ## 目前结果
@@ -247,6 +250,63 @@ python scripts/summarize_correction.py
 4. 只修正查询时代价小得多：bge-small-zh 上 bipolar λ=0.5 时 pair_ok 0.770、nDCG@10 0.851。只修正查询是看到结果后补的对照。排除部分非否定用法的线索表只能略微减轻文档侧的副作用。
 5. 子集小且只含短段落，绝对 nDCG 不能与完整 T2Retrieval 的公开结果比较。极性项是规则构造的，审核只有一人。
 
+## 文档侧否定判断改为按句子（2026-12-18）
+
+2026-12-17 的结果里，对查询和文档都做修正时普通检索下降很多，原因之一是文档侧按整段判断否定：4000 段中 2987 段（74.7%）被判为含否定线索。这一轮按 README“下一步”的建议，把文档侧的否定判断改成按句子，在同一子集和同一批 139 个极性项上比较四种文档侧判断。查询侧始终用原来的整句判断。
+
+- passage：整段含线索则记为否定，作为对照。
+- sent_frac：按含线索句子数占全段句子数的比例修正。切句后平均每段 4.53 句；1013 段没有任何句子含线索，562 段每句都含线索，2425 段介于两者之间。
+- sent_match：找与查询最相似的那一句，用这一句是否含线索来判断。
+- sent_pool：文档向量改为各句向量的平均，只修正含线索的句子。这会改变文档表示本身，所以和它自己的无修正基线比较。
+
+脚本：scripts/evaluate_sentence_doc_negation.py，汇总：scripts/summarize_sentence_doc_negation.py。完整表格见 results/sentence_doc_negation/sentence_doc_summary.md。
+
+无修正时，把文档向量换成各句向量的平均，本身就明显改变了极性检索：
+
+| 模型 | 文档表示 | 普通 nDCG@10 | pair_ok |
+|---|---|---|---|
+| bge-small-zh | 整段向量 | 0.882 | 0.237 |
+| bge-small-zh | 各句向量平均 | 0.812 | 0.763 |
+| bge-base-zh | 整段向量 | 0.934 | 0.201 |
+| bge-base-zh | 各句向量平均 | 0.863 | 0.496 |
+| multilingual-minilm | 整段向量 | 0.528 | 0.691 |
+| multilingual-minilm | 各句向量平均 | 0.498 | 0.964 |
+
+修正结果（方向来自 361 条未审核候选，查询和文档都修正）：
+
+| 模型 | 文档侧判断 | 方法与 λ | 普通 nDCG@10 | pair_ok |
+|---|---|---|---|---|
+| bge-small-zh | passage | add_neg λ=0.25 | 0.868 | 0.612 |
+| bge-small-zh | sent_frac | add_neg λ=0.25 | 0.871 | 0.784 |
+| bge-small-zh | sent_frac | add_neg λ=0.5 | 0.832 | 0.950 |
+| bge-small-zh | passage | bipolar λ=0.25 | 0.687 | 0.770 |
+| bge-small-zh | sent_frac | bipolar λ=0.25 | 0.799 | 1.000 |
+| bge-small-zh | sent_match | add_neg λ=0.25 | 0.866 | 1.000 |
+| bge-small-zh | sent_pool | add_neg λ=0.25 | 0.795 | 0.950 |
+| bge-base-zh | passage | add_neg λ=0.5 | 0.881 | 0.518 |
+| bge-base-zh | sent_frac | add_neg λ=0.5 | 0.893 | 0.863 |
+| bge-base-zh | passage | bipolar λ=0.25 | 0.785 | 0.568 |
+| bge-base-zh | sent_frac | bipolar λ=0.25 | 0.868 | 0.921 |
+| multilingual-minilm | passage | add_neg λ=0.25 | 0.507 | 0.871 |
+| multilingual-minilm | sent_frac | add_neg λ=0.25 | 0.517 | 0.921 |
+
+只修正文档时（bge-small-zh，方向同上）：
+
+| 文档侧判断 | 方法与 λ | 普通 nDCG@10 | pair_ok |
+|---|---|---|---|
+| passage | bipolar λ=0.25 | 0.868 | 0.504 |
+| sent_frac | add_neg λ=0.25 | 0.874 | 0.547 |
+| sent_match | bipolar λ=0.25 | 0.870 | 0.878 |
+| sent_match | bipolar λ=0.5 | 0.844 | 0.849 |
+
+观察：
+
+1. 按句子比例判断比按整段判断更好：在相近或更高的普通检索质量下，极性检索更高。bge-small-zh 上查询和文档都用 add_neg λ=0.25 修正时，pair_ok 从整段判断的 0.612 升到 0.784，nDCG@10 从 0.868 变为 0.871。bge-base-zh 和 multilingual-minilm 上也是同一方向。
+2. 只修正文档、并用与查询最相似的那一句来判断时，bge-small-zh 上 bipolar λ=0.25 的 pair_ok 为 0.878，nDCG@10 为 0.870，比 2026-12-17 只修正查询的 bipolar λ=0.5（pair_ok 0.770，nDCG@10 0.851）两项都高。
+3. sent_match 的高分要谨慎看。极性项的查询本来就是段落中的一句话，所以匹配几乎总能找到对应的那一句：bge-small-zh 上，D+ 被匹配到的句子含否定线索的比例为 0，D- 为 1。换成不是从段落里取出的真实查询时，这个优势可能变小。
+4. 把文档向量换成各句向量的平均，不做任何修正，bge-small-zh 的 pair_ok 就从 0.237 升到 0.763，但 nDCG@10 从 0.882 降到 0.812。这说明 BGE 在整段向量里对句级否定不敏感，一部分问题出在整段表示上，而不只在修正方法上。
+5. 这些设置都是在同一批数据上看结果后比较的，没有预先指定，也没有在别的数据集上复核。
+
 ## 局限
 
 - 已加入两个多语言小模型和 bge-base-zh，但仍没有测更大的模型或更新的多语言模型。
@@ -255,6 +315,7 @@ python scripts/summarize_correction.py
 - 中英文数据构造方式不同，不能直接用两列数字比较中英文模型的强弱。
 - 检索评测（2026-12-17）只在一个数据集的 4000 段短段落子集上做，qrels 只保留子集内的段落；极性项由规则构造，查询是段落中的一句话。
 - 训练无关修正的副作用已在该检索子集上用 nDCG@10 测量（见上），但只覆盖一个数据集。
+- 按句子判断否定（2026-12-18）同样只在这一个子集上做，sent_match 依赖极性查询是段落中的原句这一构造方式。
 - 池化对照中，非默认池化的模型没有按那种池化训练过。方向修正依赖否定线索检测，审核子集上约 25% 的 negative 匹配不到本仓库词表。
 
 ## 下一步
@@ -262,6 +323,6 @@ python scripts/summarize_correction.py
 - 多模型对比已完成第一轮（见上）。可以再加入更新的多语言或多尺寸中文模型，并测量各模型在普通中文检索上的质量，判断否定敏感性是否以牺牲普通检索为代价。
 - 池化方式对照已完成（见上）：换池化不能修复 bge-small-zh，但 multilingual-minilm 的否定敏感性部分依赖平均池化。
 - 训练无关修正已完成第一轮（见上）。可以再试：在真正的中文检索库上测修正后的 nDCG；更稳的否定线索检测；或把方向修正做成可选后处理并报告精度–副作用曲线。
-- 检索语料评测已完成第一轮（见上）。可以再做：在完整语料或更多中文检索数据集（如 MMarcoRetrieval、DuRetrieval）上复核；用真实的否定查询而不是规则构造的极性查询；把“只修正查询”作为预先指定的设置重新验证；改进文档侧的否定判断，例如按句子而不是按整段判断是否定。
+- 检索语料评测已完成第一轮（见上）。可以再做：在完整语料或更多中文检索数据集（如 MMarcoRetrieval、DuRetrieval）上复核；用真实的否定查询而不是规则构造的极性查询；把“只修正查询”作为预先指定的设置重新验证；~~改进文档侧的否定判断，例如按句子而不是按整段判断是否定。~~ 已完成第一轮（见上）：按句子比例判断优于按整段判断；只修正文档并按与查询最相似的句子判断时，bge-small-zh 上 pair_ok 0.878、nDCG@10 0.870。
 - 比较训练目标，例如同一模型的句子相似度版本与检索版本。
 - 请第二位标注者复核自建样本和 negationminpairs 子集。
